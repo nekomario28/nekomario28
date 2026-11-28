@@ -1,6 +1,6 @@
 {
   "owner": "nekomario28",
-  "generatedAt": "2026-11-28T09:25:55.696Z",
+  "generatedAt": "2026-11-28T21:18:25.787Z",
   "repositoryCount": 30,
   "groupCount": 8,
   "nodes": [
@@ -2244,12 +2244,12 @@
       "description": "llama.cpp fork with additional SOTA quants and improved performance",
       "language": "C++",
       "topics": [],
-      "stars": 3428,
-      "forks": 523,
+      "stars": 3430,
+      "forks": 525,
       "fork": false,
       "archived": false,
       "createdAt": "2024-06-27T06:01:47Z",
-      "updatedAt": "2026-11-28T01:13:23Z",
+      "updatedAt": "2026-11-28T20:40:28Z",
       "contribution": {
         "commits": 10,
         "pullRequests": 10,
@@ -2466,12 +2466,12 @@
         "styleguide",
         "ruff"
       ],
-      "stars": 51483,
-      "forks": 2821,
+      "stars": 51478,
+      "forks": 2826,
       "fork": false,
       "archived": false,
       "createdAt": "2022-08-09T17:17:44Z",
-      "updatedAt": "2026-11-28T08:54:26Z",
+      "updatedAt": "2026-11-28T21:16:20Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 3,
@@ -2510,12 +2510,12 @@
         "step",
         "wasm"
       ],
-      "stars": 18837,
-      "forks": 2668,
+      "stars": 18927,
+      "forks": 2679,
       "fork": false,
       "archived": false,
       "createdAt": "2026-10-07T18:57:48Z",
-      "updatedAt": "2026-11-28T09:18:22Z",
+      "updatedAt": "2026-11-28T21:17:39Z",
       "contribution": {
         "commits": 0,
         "pullRequests": 7,
@@ -2592,12 +2592,12 @@
       "description": "Beautiful, Modern & Opinionated Linux",
       "language": "Shell",
       "topics": [],
-      "stars": 47715,
-      "forks": 6329,
+      "stars": 47737,
+      "forks": 6334,
       "fork": false,
       "archived": false,
       "createdAt": "2025-06-01T07:26:22Z",
-      "updatedAt": "2026-11-28T09:24:33Z",
+      "updatedAt": "2026-11-28T21:09:41Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 19,
@@ -2706,11 +2706,11 @@
         "arm64"
       ],
       "stars": 3020,
-      "forks": 177,
+      "forks": 178,
       "fork": false,
       "archived": false,
       "createdAt": "2026-08-23T21:55:30Z",
-      "updatedAt": "2026-11-28T00:10:59Z",
+      "updatedAt": "2026-11-28T20:23:29Z",
       "contribution": {
         "commits": 1,
         "pullRequests": 1,
@@ -3405,8 +3405,8 @@
   "contributedRepositoryCount": 12,
   "externalContributions": {
     "window": {
-      "from": "2025-11-28T09:25:47.433Z",
-      "to": "2026-11-28T09:25:47.433Z"
+      "from": "2025-11-28T21:18:17.613Z",
+      "to": "2026-11-28T21:18:17.613Z"
     },
     "cap": 12,
     "candidateRepositories": 25,
