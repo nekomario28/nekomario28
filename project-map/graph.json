@@ -1,6 +1,6 @@
 {
   "owner": "nekomario28",
-  "generatedAt": "2026-11-29T09:24:14.333Z",
+  "generatedAt": "2026-11-29T21:27:04.797Z",
   "repositoryCount": 30,
   "groupCount": 8,
   "nodes": [
@@ -2244,12 +2244,12 @@
       "description": "llama.cpp fork with additional SOTA quants and improved performance",
       "language": "C++",
       "topics": [],
-      "stars": 3432,
+      "stars": 3439,
       "forks": 525,
       "fork": false,
       "archived": false,
       "createdAt": "2024-06-27T06:01:47Z",
-      "updatedAt": "2026-11-29T07:11:37Z",
+      "updatedAt": "2026-11-29T20:42:26Z",
       "contribution": {
         "commits": 10,
         "pullRequests": 10,
@@ -2466,12 +2466,12 @@
         "styleguide",
         "ruff"
       ],
-      "stars": 51562,
-      "forks": 2833,
+      "stars": 51582,
+      "forks": 2842,
       "fork": false,
       "archived": false,
       "createdAt": "2022-08-09T17:17:44Z",
-      "updatedAt": "2026-11-29T08:51:46Z",
+      "updatedAt": "2026-11-29T20:24:13Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 3,
@@ -2510,12 +2510,12 @@
         "step",
         "wasm"
       ],
-      "stars": 19031,
-      "forks": 2696,
+      "stars": 19124,
+      "forks": 2708,
       "fork": false,
       "archived": false,
       "createdAt": "2026-10-07T18:57:48Z",
-      "updatedAt": "2026-11-29T09:22:58Z",
+      "updatedAt": "2026-11-29T21:23:07Z",
       "contribution": {
         "commits": 0,
         "pullRequests": 7,
@@ -2592,12 +2592,12 @@
       "description": "Beautiful, Modern & Opinionated Linux",
       "language": "Shell",
       "topics": [],
-      "stars": 47765,
-      "forks": 6347,
+      "stars": 47785,
+      "forks": 6357,
       "fork": false,
       "archived": false,
       "createdAt": "2025-06-01T07:26:22Z",
-      "updatedAt": "2026-11-29T09:01:28Z",
+      "updatedAt": "2026-11-29T21:01:24Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 19,
@@ -2626,12 +2626,12 @@
       "description": "Omarchy installer aka Gunner",
       "language": "Shell",
       "topics": [],
-      "stars": 303,
+      "stars": 304,
       "forks": 218,
       "fork": false,
       "archived": false,
       "createdAt": "2025-07-27T13:21:00Z",
-      "updatedAt": "2026-11-28T07:44:57Z",
+      "updatedAt": "2026-11-29T20:52:57Z",
       "contribution": {
         "commits": 1,
         "pullRequests": 4,
@@ -2705,12 +2705,12 @@
         "arm",
         "arm64"
       ],
-      "stars": 3024,
+      "stars": 3025,
       "forks": 178,
       "fork": false,
       "archived": false,
       "createdAt": "2026-08-23T21:55:30Z",
-      "updatedAt": "2026-11-29T08:35:03Z",
+      "updatedAt": "2026-11-29T13:53:40Z",
       "contribution": {
         "commits": 1,
         "pullRequests": 1,
@@ -3018,7 +3018,7 @@
   "classificationVersion": 1,
   "taxonomy": {
     "schemaVersion": 1,
-    "corpusFingerprint": "924f6684fd7cb88cdbfc4c031b1f07935bdb3c0f126c9a1dd3667c161d138368",
+    "corpusFingerprint": "30e8bc41ab768707bd191ed27c517fa4f6f87c99eeca5625a0d9a178c91a3f51",
     "repositories": [
       {
         "repoId": 1286897302,
@@ -3168,7 +3168,7 @@
       {
         "repoId": 1468228899,
         "name": "megu-mc",
-        "contentHash": "1ae8725cb558cd62d141703925a8d1355224f788bfd5036af706c2fd5da44972"
+        "contentHash": "f9ceabc6e25722f9fc31da7e656c785c0bcc51e108adaa64ef7f922e020847ce"
       }
     ],
     "categories": [
@@ -3405,8 +3405,8 @@
   "contributedRepositoryCount": 12,
   "externalContributions": {
     "window": {
-      "from": "2025-11-29T09:24:05.337Z",
-      "to": "2026-11-29T09:24:05.337Z"
+      "from": "2025-11-29T21:26:56.501Z",
+      "to": "2026-11-29T21:26:56.501Z"
     },
     "cap": 12,
     "candidateRepositories": 25,
