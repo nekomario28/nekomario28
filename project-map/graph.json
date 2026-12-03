@@ -1,6 +1,6 @@
 {
   "owner": "nekomario28",
-  "generatedAt": "2026-12-02T11:58:38.353Z",
+  "generatedAt": "2026-12-03T16:04:23.794Z",
   "repositoryCount": 30,
   "groupCount": 8,
   "nodes": [
@@ -10,7 +10,7 @@
       "type": "owner",
       "url": "https://github.com/nekomario28",
       "profileStats": {
-        "ownedStars": 17,
+        "ownedStars": 18,
         "originalRepositories": 13,
         "followers": 13,
         "contributedRepositories": 12,
@@ -45,12 +45,12 @@
         "vulkan",
         "wgpu"
       ],
-      "stars": 4,
+      "stars": 5,
       "forks": 0,
       "fork": false,
       "archived": false,
       "createdAt": "2026-11-23T03:13:51Z",
-      "updatedAt": "2026-11-27T15:04:46Z",
+      "updatedAt": "2026-12-03T06:37:12Z",
       "groupId": "game-modding",
       "groupLabel": "Game Modding",
       "classification": {
@@ -59,7 +59,7 @@
         "secondaryTags": [
           "minecraft"
         ],
-        "confidence": 0.862,
+        "confidence": 0.908,
         "method": "deterministic",
         "evidence": [
           {
@@ -72,12 +72,6 @@
             "categoryId": "ai-ml",
             "source": "readme",
             "value": "ai",
-            "weight": 0.7
-          },
-          {
-            "categoryId": "hardware",
-            "source": "readme",
-            "value": "embedded",
             "weight": 0.7
           },
           {
@@ -119,12 +113,6 @@
           {
             "categoryId": "web-apps",
             "source": "readme",
-            "value": "web",
-            "weight": 0.7
-          },
-          {
-            "categoryId": "web-apps",
-            "source": "readme",
             "value": "website",
             "weight": 0.7
           }
@@ -137,20 +125,18 @@
           "artifact:game-mod",
           "platform:game",
           "ecosystem:minecraft",
-          "platform:web",
           "platform:desktop",
           "platform:cli",
-          "platform:server",
-          "platform:embedded"
+          "platform:server"
         ],
-        "confidence": 0.923,
+        "confidence": 0.925,
         "method": "deterministic",
         "evidence": [
           {
             "categoryId": "game-modding",
             "source": "description",
             "value": "P1 exact taxonomy category game-modding",
-            "weight": 0.923
+            "weight": 0.925
           }
         ]
       }
@@ -2244,12 +2230,12 @@
       "description": "llama.cpp fork with additional SOTA quants and improved performance",
       "language": "C++",
       "topics": [],
-      "stars": 3460,
-      "forks": 528,
+      "stars": 3463,
+      "forks": 532,
       "fork": false,
       "archived": false,
       "createdAt": "2024-06-27T06:01:47Z",
-      "updatedAt": "2026-12-02T11:58:04Z",
+      "updatedAt": "2026-12-03T13:03:28Z",
       "contribution": {
         "commits": 10,
         "pullRequests": 10,
@@ -2466,12 +2452,12 @@
         "styleguide",
         "ruff"
       ],
-      "stars": 51693,
-      "forks": 2844,
+      "stars": 51753,
+      "forks": 2845,
       "fork": false,
       "archived": false,
       "createdAt": "2022-08-09T17:17:44Z",
-      "updatedAt": "2026-12-02T10:56:43Z",
+      "updatedAt": "2026-12-03T15:57:25Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 3,
@@ -2510,12 +2496,12 @@
         "step",
         "wasm"
       ],
-      "stars": 19563,
-      "forks": 2790,
+      "stars": 19702,
+      "forks": 2827,
       "fork": false,
       "archived": false,
       "createdAt": "2026-10-07T18:57:48Z",
-      "updatedAt": "2026-12-02T11:33:44Z",
+      "updatedAt": "2026-12-03T16:01:42Z",
       "contribution": {
         "commits": 0,
         "pullRequests": 7,
@@ -2592,12 +2578,12 @@
       "description": "Beautiful, Modern & Opinionated Linux",
       "language": "Shell",
       "topics": [],
-      "stars": 47963,
-      "forks": 6402,
+      "stars": 48039,
+      "forks": 6435,
       "fork": false,
       "archived": false,
       "createdAt": "2025-06-01T07:26:22Z",
-      "updatedAt": "2026-12-02T11:55:06Z",
+      "updatedAt": "2026-12-03T15:48:51Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 19,
@@ -2627,11 +2613,11 @@
       "language": "Shell",
       "topics": [],
       "stars": 306,
-      "forks": 218,
+      "forks": 219,
       "fork": false,
       "archived": false,
       "createdAt": "2025-07-27T13:21:00Z",
-      "updatedAt": "2026-12-01T20:37:24Z",
+      "updatedAt": "2026-12-03T09:02:30Z",
       "contribution": {
         "commits": 1,
         "pullRequests": 4,
@@ -2705,12 +2691,12 @@
         "arm",
         "arm64"
       ],
-      "stars": 3035,
-      "forks": 179,
+      "stars": 3040,
+      "forks": 180,
       "fork": false,
       "archived": false,
       "createdAt": "2026-08-23T21:55:30Z",
-      "updatedAt": "2026-12-01T23:22:14Z",
+      "updatedAt": "2026-12-03T12:22:36Z",
       "contribution": {
         "commits": 1,
         "pullRequests": 1,
@@ -3018,7 +3004,7 @@
   "classificationVersion": 1,
   "taxonomy": {
     "schemaVersion": 1,
-    "corpusFingerprint": "735b5a3ceb9095bb771f0e46002e31351f8e460bb6746b604b5d5137f5642903",
+    "corpusFingerprint": "67e9f7b777fa3cf9b0e48398fc6a22e87c4f21534e3d268835602365114420c4",
     "repositories": [
       {
         "repoId": 1286897302,
@@ -3073,7 +3059,7 @@
       {
         "repoId": 1337983299,
         "name": "interactive-project-map",
-        "contentHash": "470bd107f4d33d13033c2cce2a237dfd5b6a9d26c59514bcdde80d75d55ae69c"
+        "contentHash": "187a6df36ee8df8a30d1864f1060ca1b50a055eed90c31fa2e16eb9b29950a62"
       },
       {
         "repoId": 1340711269,
@@ -3168,7 +3154,7 @@
       {
         "repoId": 1468228899,
         "name": "megu-mc",
-        "contentHash": "f9ceabc6e25722f9fc31da7e656c785c0bcc51e108adaa64ef7f922e020847ce"
+        "contentHash": "8cc2516ef172b73516f5cdd888e26f9483f0c780bb583bb7fe3594b1ad2e8cc4"
       }
     ],
     "categories": [
@@ -3405,8 +3391,8 @@
   "contributedRepositoryCount": 12,
   "externalContributions": {
     "window": {
-      "from": "2025-12-02T11:58:27.607Z",
-      "to": "2026-12-02T11:58:27.607Z"
+      "from": "2025-12-03T16:04:12.316Z",
+      "to": "2026-12-03T16:04:12.316Z"
     },
     "cap": 12,
     "candidateRepositories": 25,
