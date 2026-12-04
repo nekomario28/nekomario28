@@ -1,6 +1,6 @@
 {
   "owner": "nekomario28",
-  "generatedAt": "2026-12-03T16:04:23.794Z",
+  "generatedAt": "2026-12-04T13:36:55.378Z",
   "repositoryCount": 30,
   "groupCount": 8,
   "nodes": [
@@ -10,7 +10,7 @@
       "type": "owner",
       "url": "https://github.com/nekomario28",
       "profileStats": {
-        "ownedStars": 18,
+        "ownedStars": 19,
         "originalRepositories": 13,
         "followers": 13,
         "contributedRepositories": 12,
@@ -1659,12 +1659,12 @@
       "description": "Melba — native Linux Apple Music client",
       "language": "Rust",
       "topics": [],
-      "stars": 8,
+      "stars": 9,
       "forks": 0,
       "fork": false,
       "archived": false,
       "createdAt": "2026-10-26T06:21:09Z",
-      "updatedAt": "2026-11-25T10:01:58Z",
+      "updatedAt": "2026-12-03T20:44:38Z",
       "groupId": "hardware-embedded",
       "groupLabel": "Hardware & Embedded",
       "classification": {
@@ -2230,12 +2230,12 @@
       "description": "llama.cpp fork with additional SOTA quants and improved performance",
       "language": "C++",
       "topics": [],
-      "stars": 3463,
-      "forks": 532,
+      "stars": 3466,
+      "forks": 534,
       "fork": false,
       "archived": false,
       "createdAt": "2024-06-27T06:01:47Z",
-      "updatedAt": "2026-12-03T13:03:28Z",
+      "updatedAt": "2026-12-04T07:31:01Z",
       "contribution": {
         "commits": 10,
         "pullRequests": 10,
@@ -2352,12 +2352,12 @@
         "gazebo",
         "gazebosim"
       ],
-      "stars": 555,
+      "stars": 554,
       "forks": 241,
       "fork": false,
       "archived": false,
       "createdAt": "2018-08-01T22:42:46Z",
-      "updatedAt": "2026-12-02T11:32:06Z",
+      "updatedAt": "2026-12-04T06:05:06Z",
       "contribution": {
         "commits": 4,
         "pullRequests": 5,
@@ -2452,12 +2452,12 @@
         "styleguide",
         "ruff"
       ],
-      "stars": 51753,
-      "forks": 2845,
+      "stars": 51783,
+      "forks": 2850,
       "fork": false,
       "archived": false,
       "createdAt": "2022-08-09T17:17:44Z",
-      "updatedAt": "2026-12-03T15:57:25Z",
+      "updatedAt": "2026-12-04T13:13:05Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 3,
@@ -2496,12 +2496,12 @@
         "step",
         "wasm"
       ],
-      "stars": 19702,
-      "forks": 2827,
+      "stars": 19796,
+      "forks": 2843,
       "fork": false,
       "archived": false,
       "createdAt": "2026-10-07T18:57:48Z",
-      "updatedAt": "2026-12-03T16:01:42Z",
+      "updatedAt": "2026-12-04T13:36:09Z",
       "contribution": {
         "commits": 0,
         "pullRequests": 7,
@@ -2578,12 +2578,12 @@
       "description": "Beautiful, Modern & Opinionated Linux",
       "language": "Shell",
       "topics": [],
-      "stars": 48039,
-      "forks": 6435,
+      "stars": 48093,
+      "forks": 6451,
       "fork": false,
       "archived": false,
       "createdAt": "2025-06-01T07:26:22Z",
-      "updatedAt": "2026-12-03T15:48:51Z",
+      "updatedAt": "2026-12-04T13:30:27Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 19,
@@ -2613,7 +2613,7 @@
       "language": "Shell",
       "topics": [],
       "stars": 306,
-      "forks": 219,
+      "forks": 218,
       "fork": false,
       "archived": false,
       "createdAt": "2025-07-27T13:21:00Z",
@@ -2691,12 +2691,12 @@
         "arm",
         "arm64"
       ],
-      "stars": 3040,
+      "stars": 3043,
       "forks": 180,
       "fork": false,
       "archived": false,
       "createdAt": "2026-08-23T21:55:30Z",
-      "updatedAt": "2026-12-03T12:22:36Z",
+      "updatedAt": "2026-12-04T12:39:11Z",
       "contribution": {
         "commits": 1,
         "pullRequests": 1,
@@ -3004,7 +3004,7 @@
   "classificationVersion": 1,
   "taxonomy": {
     "schemaVersion": 1,
-    "corpusFingerprint": "67e9f7b777fa3cf9b0e48398fc6a22e87c4f21534e3d268835602365114420c4",
+    "corpusFingerprint": "9c051010e4135f749f2dd020468fbcb16272a5cd505535cb75c3bf9b53de7764",
     "repositories": [
       {
         "repoId": 1286897302,
@@ -3059,7 +3059,7 @@
       {
         "repoId": 1337983299,
         "name": "interactive-project-map",
-        "contentHash": "187a6df36ee8df8a30d1864f1060ca1b50a055eed90c31fa2e16eb9b29950a62"
+        "contentHash": "a3e36db37c8b4022ecd2962d617ae633d2f7c3d57e4d75c3158c4fb44d14df82"
       },
       {
         "repoId": 1340711269,
@@ -3391,8 +3391,8 @@
   "contributedRepositoryCount": 12,
   "externalContributions": {
     "window": {
-      "from": "2025-12-03T16:04:12.316Z",
-      "to": "2026-12-03T16:04:12.316Z"
+      "from": "2025-12-04T13:36:45.156Z",
+      "to": "2026-12-04T13:36:45.156Z"
     },
     "cap": 12,
     "candidateRepositories": 25,
