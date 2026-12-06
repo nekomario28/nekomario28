@@ -1,6 +1,6 @@
 {
   "owner": "nekomario28",
-  "generatedAt": "2026-12-06T09:27:44.096Z",
+  "generatedAt": "2026-12-06T21:28:58.404Z",
   "repositoryCount": 30,
   "groupCount": 8,
   "nodes": [
@@ -2223,12 +2223,12 @@
       "description": "llama.cpp fork with additional SOTA quants and improved performance",
       "language": "C++",
       "topics": [],
-      "stars": 3476,
+      "stars": 3479,
       "forks": 537,
       "fork": false,
       "archived": false,
       "createdAt": "2024-06-27T06:01:47Z",
-      "updatedAt": "2026-12-06T06:41:10Z",
+      "updatedAt": "2026-12-06T20:26:41Z",
       "contribution": {
         "commits": 10,
         "pullRequests": 10,
@@ -2445,12 +2445,12 @@
         "styleguide",
         "ruff"
       ],
-      "stars": 51855,
-      "forks": 2860,
+      "stars": 51886,
+      "forks": 2859,
       "fork": false,
       "archived": false,
       "createdAt": "2022-08-09T17:17:44Z",
-      "updatedAt": "2026-12-06T09:15:05Z",
+      "updatedAt": "2026-12-06T21:21:26Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 3,
@@ -2489,12 +2489,12 @@
         "step",
         "wasm"
       ],
-      "stars": 20093,
-      "forks": 2885,
+      "stars": 20168,
+      "forks": 2897,
       "fork": false,
       "archived": false,
       "createdAt": "2026-10-07T18:57:48Z",
-      "updatedAt": "2026-12-06T09:23:40Z",
+      "updatedAt": "2026-12-06T21:28:41Z",
       "contribution": {
         "commits": 0,
         "pullRequests": 7,
@@ -2571,12 +2571,12 @@
       "description": "Beautiful, Modern & Opinionated Linux",
       "language": "Shell",
       "topics": [],
-      "stars": 48166,
-      "forks": 6500,
+      "stars": 48207,
+      "forks": 6513,
       "fork": false,
       "archived": false,
       "createdAt": "2025-06-01T07:26:22Z",
-      "updatedAt": "2026-12-06T09:03:11Z",
+      "updatedAt": "2026-12-06T19:57:08Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 19,
@@ -2606,7 +2606,7 @@
       "language": "Shell",
       "topics": [],
       "stars": 308,
-      "forks": 219,
+      "forks": 222,
       "fork": false,
       "archived": false,
       "createdAt": "2025-07-27T13:21:00Z",
@@ -2684,12 +2684,12 @@
         "arm",
         "arm64"
       ],
-      "stars": 3048,
-      "forks": 180,
+      "stars": 3052,
+      "forks": 179,
       "fork": false,
       "archived": false,
       "createdAt": "2026-08-23T21:55:30Z",
-      "updatedAt": "2026-12-06T03:34:06Z",
+      "updatedAt": "2026-12-06T21:03:13Z",
       "contribution": {
         "commits": 1,
         "pullRequests": 1,
@@ -2997,7 +2997,7 @@
   "classificationVersion": 1,
   "taxonomy": {
     "schemaVersion": 1,
-    "corpusFingerprint": "b3e519d790caa9e65d0a3756b2ef19e8037bb4d665052f63f4e07db60ab58d29",
+    "corpusFingerprint": "00607dab48e010e431f293e738345eede1fa800838497eaf3efb307ea51bcb86",
     "repositories": [
       {
         "repoId": 1286897302,
@@ -3147,7 +3147,7 @@
       {
         "repoId": 1468228899,
         "name": "megu-mc",
-        "contentHash": "6733b9771bc4e97a742dd28bb4fcaa54390630a2a9b6545711484b196aba2035"
+        "contentHash": "03fe042e20a0a5aff3c95b837d3f10f678dbcce9b125a7973acd04adb844a666"
       }
     ],
     "categories": [
@@ -3384,8 +3384,8 @@
   "contributedRepositoryCount": 12,
   "externalContributions": {
     "window": {
-      "from": "2025-12-06T09:27:33.157Z",
-      "to": "2026-12-06T09:27:33.157Z"
+      "from": "2025-12-06T21:28:49.800Z",
+      "to": "2026-12-06T21:28:49.800Z"
     },
     "cap": 12,
     "candidateRepositories": 25,
