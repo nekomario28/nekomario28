@@ -1,6 +1,6 @@
 {
   "owner": "nekomario28",
-  "generatedAt": "2026-12-06T21:28:58.404Z",
+  "generatedAt": "2026-12-07T10:30:47.505Z",
   "repositoryCount": 30,
   "groupCount": 8,
   "nodes": [
@@ -2223,12 +2223,12 @@
       "description": "llama.cpp fork with additional SOTA quants and improved performance",
       "language": "C++",
       "topics": [],
-      "stars": 3479,
-      "forks": 537,
+      "stars": 3480,
+      "forks": 538,
       "fork": false,
       "archived": false,
       "createdAt": "2024-06-27T06:01:47Z",
-      "updatedAt": "2026-12-06T20:26:41Z",
+      "updatedAt": "2026-12-07T05:35:23Z",
       "contribution": {
         "commits": 10,
         "pullRequests": 10,
@@ -2345,12 +2345,12 @@
         "gazebo",
         "gazebosim"
       ],
-      "stars": 554,
+      "stars": 555,
       "forks": 241,
       "fork": false,
       "archived": false,
       "createdAt": "2018-08-01T22:42:46Z",
-      "updatedAt": "2026-12-04T06:05:06Z",
+      "updatedAt": "2026-12-07T04:45:27Z",
       "contribution": {
         "commits": 4,
         "pullRequests": 5,
@@ -2445,12 +2445,12 @@
         "styleguide",
         "ruff"
       ],
-      "stars": 51886,
-      "forks": 2859,
+      "stars": 51942,
+      "forks": 2853,
       "fork": false,
       "archived": false,
       "createdAt": "2022-08-09T17:17:44Z",
-      "updatedAt": "2026-12-06T21:21:26Z",
+      "updatedAt": "2026-12-07T10:02:34Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 3,
@@ -2489,12 +2489,12 @@
         "step",
         "wasm"
       ],
-      "stars": 20168,
-      "forks": 2897,
+      "stars": 20251,
+      "forks": 2911,
       "fork": false,
       "archived": false,
       "createdAt": "2026-10-07T18:57:48Z",
-      "updatedAt": "2026-12-06T21:28:41Z",
+      "updatedAt": "2026-12-07T10:29:26Z",
       "contribution": {
         "commits": 0,
         "pullRequests": 7,
@@ -2571,12 +2571,12 @@
       "description": "Beautiful, Modern & Opinionated Linux",
       "language": "Shell",
       "topics": [],
-      "stars": 48207,
-      "forks": 6513,
+      "stars": 48237,
+      "forks": 6526,
       "fork": false,
       "archived": false,
       "createdAt": "2025-06-01T07:26:22Z",
-      "updatedAt": "2026-12-06T19:57:08Z",
+      "updatedAt": "2026-12-07T10:19:11Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 19,
@@ -2684,12 +2684,12 @@
         "arm",
         "arm64"
       ],
-      "stars": 3052,
+      "stars": 3054,
       "forks": 179,
       "fork": false,
       "archived": false,
       "createdAt": "2026-08-23T21:55:30Z",
-      "updatedAt": "2026-12-06T21:03:13Z",
+      "updatedAt": "2026-12-07T10:23:34Z",
       "contribution": {
         "commits": 1,
         "pullRequests": 1,
@@ -2997,7 +2997,7 @@
   "classificationVersion": 1,
   "taxonomy": {
     "schemaVersion": 1,
-    "corpusFingerprint": "00607dab48e010e431f293e738345eede1fa800838497eaf3efb307ea51bcb86",
+    "corpusFingerprint": "df98d235da162ea6a37647c6a07348436e218ca6c448dd6e61817406c758c904",
     "repositories": [
       {
         "repoId": 1286897302,
@@ -3052,7 +3052,7 @@
       {
         "repoId": 1337983299,
         "name": "interactive-project-map",
-        "contentHash": "e45b75a8c4706d96382116752606cb93eab019bc88924fe3e6408b9f86e8e854"
+        "contentHash": "2555faa8c9db1625f2d8dff3e3bb3e8de101c6fd0cb748282ff3a9480fd14bbf"
       },
       {
         "repoId": 1340711269,
@@ -3147,7 +3147,7 @@
       {
         "repoId": 1468228899,
         "name": "megu-mc",
-        "contentHash": "03fe042e20a0a5aff3c95b837d3f10f678dbcce9b125a7973acd04adb844a666"
+        "contentHash": "ff065fc01df85821645eb18fb8ae1cde2d5696ea12f8bacd46a4c31665efc9fc"
       }
     ],
     "categories": [
@@ -3384,8 +3384,8 @@
   "contributedRepositoryCount": 12,
   "externalContributions": {
     "window": {
-      "from": "2025-12-06T21:28:49.800Z",
-      "to": "2026-12-06T21:28:49.800Z"
+      "from": "2025-12-07T10:30:38.156Z",
+      "to": "2026-12-07T10:30:38.156Z"
     },
     "cap": 12,
     "candidateRepositories": 25,
