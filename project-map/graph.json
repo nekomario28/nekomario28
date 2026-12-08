@@ -1,7 +1,7 @@
 {
   "owner": "nekomario28",
-  "generatedAt": "2026-12-07T10:30:47.505Z",
-  "repositoryCount": 30,
+  "generatedAt": "2026-12-08T03:09:51.460Z",
+  "repositoryCount": 31,
   "groupCount": 8,
   "nodes": [
     {
@@ -11,7 +11,7 @@
       "url": "https://github.com/nekomario28",
       "profileStats": {
         "ownedStars": 19,
-        "originalRepositories": 13,
+        "originalRepositories": 14,
         "followers": 13,
         "contributedRepositories": 12,
         "mergedPullRequests": 37,
@@ -1121,7 +1121,7 @@
       "id": "group:robotics-automation",
       "label": "Robotics & Automation",
       "type": "group",
-      "repositoryCount": 6
+      "repositoryCount": 7
     },
     {
       "id": "repository:lime_tidyup",
@@ -1220,6 +1220,185 @@
             "source": "description",
             "value": "P1 exact taxonomy category robotics-automation",
             "weight": 0.96
+          }
+        ]
+      }
+    },
+    {
+      "id": "repository:isaac-radeon-bridge",
+      "label": "isaac-radeon-bridge",
+      "type": "repository",
+      "url": "https://github.com/nekomario28/isaac-radeon-bridge",
+      "description": "Clean-room compatibility bridge for running NVIDIA Isaac Sim 6.0.1 / Kit 110 on AMD Radeon Linux (Hydra Storm dynamic shadows, Newton GPU physics/cloth/fluid/RL, Vulkan ray/LiDAR, ROS 2).",
+      "language": "Python",
+      "topics": [
+        "amd",
+        "isaac-sim",
+        "openusd",
+        "radeon",
+        "robotics",
+        "rocm",
+        "ros2",
+        "simulation",
+        "vulkan"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "createdAt": "2026-12-08T00:52:35Z",
+      "updatedAt": "2026-12-08T00:52:49Z",
+      "groupId": "robotics-automation",
+      "groupLabel": "Robotics & Automation",
+      "classification": {
+        "categoryId": "robotics",
+        "categoryLabel": "Robotics / ROS 2",
+        "secondaryTags": [
+          "robotics",
+          "ros2"
+        ],
+        "confidence": 0.97,
+        "method": "deterministic",
+        "evidence": [
+          {
+            "categoryId": "robotics",
+            "source": "topic",
+            "value": "robotics",
+            "weight": 1
+          },
+          {
+            "categoryId": "robotics",
+            "source": "topic",
+            "value": "ros2",
+            "weight": 1
+          },
+          {
+            "categoryId": "ai-ml",
+            "source": "readme",
+            "value": "vla",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "hardware",
+            "source": "readme",
+            "value": "hardware",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "hardware",
+            "source": "readme",
+            "value": "sensor",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "robotics",
+            "source": "description",
+            "value": "isaac",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "robotics",
+            "source": "description",
+            "value": "lidar",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "robotics",
+            "source": "description",
+            "value": "ros",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "robotics",
+            "source": "description",
+            "value": "ros-2",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "robotics",
+            "source": "readme",
+            "value": "isaac",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "robotics",
+            "source": "readme",
+            "value": "lidar",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "robotics",
+            "source": "readme",
+            "value": "moveit",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "robotics",
+            "source": "readme",
+            "value": "nav2",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "robotics",
+            "source": "readme",
+            "value": "rclpy",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "robotics",
+            "source": "readme",
+            "value": "robot",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "robotics",
+            "source": "readme",
+            "value": "ros",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "robotics",
+            "source": "readme",
+            "value": "ros-2",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "robotics",
+            "source": "readme",
+            "value": "ros2",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "backend",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "robotics",
+            "source": "name",
+            "value": "isaac",
+            "weight": 0.5
+          }
+        ]
+      },
+      "taxonomyAssignment": {
+        "categoryId": "robotics-automation",
+        "categoryLabel": "Robotics & Automation",
+        "secondaryTags": [
+          "artifact:application",
+          "ecosystem:ros2",
+          "topic:manipulation",
+          "platform:cli"
+        ],
+        "confidence": 0.99,
+        "method": "deterministic",
+        "evidence": [
+          {
+            "categoryId": "robotics-automation",
+            "source": "description",
+            "value": "P1 exact taxonomy category robotics-automation",
+            "weight": 0.99
           }
         ]
       }
@@ -2223,12 +2402,12 @@
       "description": "llama.cpp fork with additional SOTA quants and improved performance",
       "language": "C++",
       "topics": [],
-      "stars": 3480,
-      "forks": 538,
+      "stars": 3490,
+      "forks": 537,
       "fork": false,
       "archived": false,
       "createdAt": "2024-06-27T06:01:47Z",
-      "updatedAt": "2026-12-07T05:35:23Z",
+      "updatedAt": "2026-12-08T01:43:12Z",
       "contribution": {
         "commits": 10,
         "pullRequests": 10,
@@ -2350,7 +2529,7 @@
       "fork": false,
       "archived": false,
       "createdAt": "2018-08-01T22:42:46Z",
-      "updatedAt": "2026-12-07T04:45:27Z",
+      "updatedAt": "2026-12-08T02:05:32Z",
       "contribution": {
         "commits": 4,
         "pullRequests": 5,
@@ -2445,12 +2624,12 @@
         "styleguide",
         "ruff"
       ],
-      "stars": 51942,
-      "forks": 2853,
+      "stars": 51947,
+      "forks": 2839,
       "fork": false,
       "archived": false,
       "createdAt": "2022-08-09T17:17:44Z",
-      "updatedAt": "2026-12-07T10:02:34Z",
+      "updatedAt": "2026-12-08T02:49:54Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 3,
@@ -2489,12 +2668,12 @@
         "step",
         "wasm"
       ],
-      "stars": 20251,
-      "forks": 2911,
+      "stars": 20394,
+      "forks": 2929,
       "fork": false,
       "archived": false,
       "createdAt": "2026-10-07T18:57:48Z",
-      "updatedAt": "2026-12-07T10:29:26Z",
+      "updatedAt": "2026-12-08T03:06:00Z",
       "contribution": {
         "commits": 0,
         "pullRequests": 7,
@@ -2571,12 +2750,12 @@
       "description": "Beautiful, Modern & Opinionated Linux",
       "language": "Shell",
       "topics": [],
-      "stars": 48237,
-      "forks": 6526,
+      "stars": 48275,
+      "forks": 6553,
       "fork": false,
       "archived": false,
       "createdAt": "2025-06-01T07:26:22Z",
-      "updatedAt": "2026-12-07T10:19:11Z",
+      "updatedAt": "2026-12-08T03:01:01Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 19,
@@ -2605,12 +2784,12 @@
       "description": "Omarchy installer aka Gunner",
       "language": "Shell",
       "topics": [],
-      "stars": 308,
-      "forks": 222,
+      "stars": 309,
+      "forks": 223,
       "fork": false,
       "archived": false,
       "createdAt": "2025-07-27T13:21:00Z",
-      "updatedAt": "2026-12-05T10:56:35Z",
+      "updatedAt": "2026-12-07T16:07:45Z",
       "contribution": {
         "commits": 1,
         "pullRequests": 4,
@@ -2684,12 +2863,12 @@
         "arm",
         "arm64"
       ],
-      "stars": 3054,
+      "stars": 3055,
       "forks": 179,
       "fork": false,
       "archived": false,
       "createdAt": "2026-08-23T21:55:30Z",
-      "updatedAt": "2026-12-07T10:23:34Z",
+      "updatedAt": "2026-12-08T03:09:13Z",
       "contribution": {
         "commits": 1,
         "pullRequests": 1,
@@ -2836,6 +3015,11 @@
     {
       "source": "group:robotics-automation",
       "target": "repository:lime_tidyup",
+      "type": "membership"
+    },
+    {
+      "source": "group:robotics-automation",
+      "target": "repository:isaac-radeon-bridge",
       "type": "membership"
     },
     {
@@ -2997,7 +3181,7 @@
   "classificationVersion": 1,
   "taxonomy": {
     "schemaVersion": 1,
-    "corpusFingerprint": "df98d235da162ea6a37647c6a07348436e218ca6c448dd6e61817406c758c904",
+    "corpusFingerprint": "0e442256dc5358b3d295fba247308169f832d153981f28ea387382f193466327",
     "repositories": [
       {
         "repoId": 1286897302,
@@ -3148,6 +3332,11 @@
         "repoId": 1468228899,
         "name": "megu-mc",
         "contentHash": "ff065fc01df85821645eb18fb8ae1cde2d5696ea12f8bacd46a4c31665efc9fc"
+      },
+      {
+        "repoId": 1487781496,
+        "name": "isaac-radeon-bridge",
+        "contentHash": "4f1ef084912c8be41aac219ce370eabf7317baba61e815ef9403016a11bdb4b7"
       }
     ],
     "categories": [
@@ -3384,8 +3573,8 @@
   "contributedRepositoryCount": 12,
   "externalContributions": {
     "window": {
-      "from": "2025-12-07T10:30:38.156Z",
-      "to": "2026-12-07T10:30:38.156Z"
+      "from": "2025-12-08T03:09:42.417Z",
+      "to": "2026-12-08T03:09:42.417Z"
     },
     "cap": 12,
     "candidateRepositories": 25,
