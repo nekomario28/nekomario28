@@ -1,6 +1,6 @@
 {
   "owner": "nekomario28",
-  "generatedAt": "2026-12-09T00:18:26.149Z",
+  "generatedAt": "2026-12-09T13:36:27.884Z",
   "repositoryCount": 32,
   "groupCount": 8,
   "nodes": [
@@ -2420,12 +2420,12 @@
       "description": "llama.cpp fork with additional SOTA quants and improved performance",
       "language": "C++",
       "topics": [],
-      "stars": 3499,
+      "stars": 3506,
       "forks": 542,
       "fork": false,
       "archived": false,
       "createdAt": "2024-06-27T06:01:47Z",
-      "updatedAt": "2026-12-08T22:44:04Z",
+      "updatedAt": "2026-12-09T09:16:52Z",
       "contribution": {
         "commits": 10,
         "pullRequests": 10,
@@ -2543,7 +2543,7 @@
         "gazebosim"
       ],
       "stars": 555,
-      "forks": 241,
+      "forks": 242,
       "fork": false,
       "archived": false,
       "createdAt": "2018-08-01T22:42:46Z",
@@ -2642,12 +2642,12 @@
         "styleguide",
         "ruff"
       ],
-      "stars": 51972,
-      "forks": 2831,
+      "stars": 51979,
+      "forks": 2832,
       "fork": false,
       "archived": false,
       "createdAt": "2022-08-09T17:17:44Z",
-      "updatedAt": "2026-12-08T23:18:33Z",
+      "updatedAt": "2026-12-09T13:34:19Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 3,
@@ -2686,12 +2686,12 @@
         "step",
         "wasm"
       ],
-      "stars": 20572,
-      "forks": 2957,
+      "stars": 20686,
+      "forks": 2974,
       "fork": false,
       "archived": false,
       "createdAt": "2026-10-07T18:57:48Z",
-      "updatedAt": "2026-12-09T00:15:57Z",
+      "updatedAt": "2026-12-09T13:34:28Z",
       "contribution": {
         "commits": 0,
         "pullRequests": 7,
@@ -2768,12 +2768,12 @@
       "description": "Beautiful, Modern & Opinionated Linux",
       "language": "Shell",
       "topics": [],
-      "stars": 48322,
-      "forks": 6574,
+      "stars": 48347,
+      "forks": 6576,
       "fork": false,
       "archived": false,
       "createdAt": "2025-06-01T07:26:22Z",
-      "updatedAt": "2026-12-09T00:13:49Z",
+      "updatedAt": "2026-12-09T13:36:00Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 19,
@@ -2802,12 +2802,12 @@
       "description": "Omarchy installer aka Gunner",
       "language": "Shell",
       "topics": [],
-      "stars": 309,
+      "stars": 310,
       "forks": 224,
       "fork": false,
       "archived": false,
       "createdAt": "2025-07-27T13:21:00Z",
-      "updatedAt": "2026-12-07T16:07:45Z",
+      "updatedAt": "2026-12-09T04:23:13Z",
       "contribution": {
         "commits": 1,
         "pullRequests": 4,
@@ -2881,12 +2881,12 @@
         "arm",
         "arm64"
       ],
-      "stars": 3057,
+      "stars": 3059,
       "forks": 180,
       "fork": false,
       "archived": false,
       "createdAt": "2026-08-23T21:55:30Z",
-      "updatedAt": "2026-12-08T06:40:51Z",
+      "updatedAt": "2026-12-09T11:28:13Z",
       "contribution": {
         "commits": 1,
         "pullRequests": 1,
@@ -3601,8 +3601,8 @@
   "contributedRepositoryCount": 12,
   "externalContributions": {
     "window": {
-      "from": "2025-12-09T00:18:17.227Z",
-      "to": "2026-12-09T00:18:17.227Z"
+      "from": "2025-12-09T13:36:14.948Z",
+      "to": "2026-12-09T13:36:14.948Z"
     },
     "cap": 12,
     "candidateRepositories": 26,
