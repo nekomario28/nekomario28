@@ -1,7 +1,7 @@
 {
   "owner": "nekomario28",
-  "generatedAt": "2026-12-08T03:09:51.460Z",
-  "repositoryCount": 31,
+  "generatedAt": "2026-12-09T00:18:26.149Z",
+  "repositoryCount": 32,
   "groupCount": 8,
   "nodes": [
     {
@@ -12,7 +12,7 @@
       "profileStats": {
         "ownedStars": 19,
         "originalRepositories": 14,
-        "followers": 13,
+        "followers": 14,
         "contributedRepositories": 12,
         "mergedPullRequests": 37,
         "commits": 51,
@@ -1257,7 +1257,7 @@
           "robotics",
           "ros2"
         ],
-        "confidence": 0.97,
+        "confidence": 0.952,
         "method": "deterministic",
         "evidence": [
           {
@@ -1275,19 +1275,25 @@
           {
             "categoryId": "ai-ml",
             "source": "readme",
-            "value": "vla",
+            "value": "ai",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "ai-ml",
+            "source": "readme",
+            "value": "pytorch",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "ai-ml",
+            "source": "readme",
+            "value": "vision",
             "weight": 0.7
           },
           {
             "categoryId": "hardware",
             "source": "readme",
             "value": "hardware",
-            "weight": 0.7
-          },
-          {
-            "categoryId": "hardware",
-            "source": "readme",
-            "value": "sensor",
             "weight": 0.7
           },
           {
@@ -1341,13 +1347,7 @@
           {
             "categoryId": "robotics",
             "source": "readme",
-            "value": "rclpy",
-            "weight": 0.7
-          },
-          {
-            "categoryId": "robotics",
-            "source": "readme",
-            "value": "robot",
+            "value": "robotics",
             "weight": 0.7
           },
           {
@@ -1369,12 +1369,6 @@
             "weight": 0.7
           },
           {
-            "categoryId": "web-apps",
-            "source": "readme",
-            "value": "backend",
-            "weight": 0.7
-          },
-          {
             "categoryId": "robotics",
             "source": "name",
             "value": "isaac",
@@ -1388,8 +1382,7 @@
         "secondaryTags": [
           "artifact:application",
           "ecosystem:ros2",
-          "topic:manipulation",
-          "platform:cli"
+          "topic:manipulation"
         ],
         "confidence": 0.99,
         "method": "deterministic",
@@ -1832,7 +1825,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 9,
-      "forks": 0,
+      "forks": 1,
       "fork": false,
       "archived": false,
       "createdAt": "2026-10-26T06:21:09Z",
@@ -2055,6 +2048,87 @@
       }
     },
     {
+      "id": "group:uncategorized",
+      "label": "Uncategorized",
+      "type": "group",
+      "repositoryCount": 3
+    },
+    {
+      "id": "repository:ZLUDA",
+      "label": "ZLUDA",
+      "type": "repository",
+      "url": "https://github.com/nekomario28/ZLUDA",
+      "description": "CUDA on non-NVIDIA GPUs",
+      "language": null,
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "fork": true,
+      "archived": false,
+      "createdAt": "2026-12-08T08:24:04Z",
+      "updatedAt": "2026-12-08T08:24:05Z",
+      "groupId": "uncategorized",
+      "groupLabel": "Uncategorized",
+      "classification": {
+        "categoryId": "uncategorized",
+        "categoryLabel": "Uncategorized",
+        "secondaryTags": [],
+        "confidence": 0,
+        "method": "deterministic",
+        "evidence": []
+      }
+    },
+    {
+      "id": "repository:melba-wrapper-bootstrap",
+      "label": "melba-wrapper-bootstrap",
+      "type": "repository",
+      "url": "https://github.com/nekomario28/melba-wrapper-bootstrap",
+      "description": "Source-only bootstrap for the user-supplied ALAC decrypt service used by Melba",
+      "language": "Shell",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "createdAt": "2026-10-26T05:20:33Z",
+      "updatedAt": "2026-10-26T14:16:14Z",
+      "groupId": "uncategorized",
+      "groupLabel": "Uncategorized",
+      "classification": {
+        "categoryId": "uncategorized",
+        "categoryLabel": "Uncategorized",
+        "secondaryTags": [],
+        "confidence": 0,
+        "method": "deterministic",
+        "evidence": []
+      }
+    },
+    {
+      "id": "repository:io-budget",
+      "label": "io-budget",
+      "type": "repository",
+      "url": "https://github.com/nekomario28/io-budget",
+      "description": "One wall-clock budget for socket I/O, enforced below buffering layers, plus partial-frame retention that never loses a frame boundary",
+      "language": "Rust",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "createdAt": "2026-10-15T07:02:06Z",
+      "updatedAt": "2026-10-18T12:50:55Z",
+      "groupId": "uncategorized",
+      "groupLabel": "Uncategorized",
+      "classification": {
+        "categoryId": "uncategorized",
+        "categoryLabel": "Uncategorized",
+        "secondaryTags": [],
+        "confidence": 0,
+        "method": "deterministic",
+        "evidence": []
+      }
+    },
+    {
       "id": "group:ai-ml",
       "label": "AI & Machine Learning",
       "type": "group",
@@ -2219,62 +2293,6 @@
       }
     },
     {
-      "id": "group:uncategorized",
-      "label": "Uncategorized",
-      "type": "group",
-      "repositoryCount": 2
-    },
-    {
-      "id": "repository:melba-wrapper-bootstrap",
-      "label": "melba-wrapper-bootstrap",
-      "type": "repository",
-      "url": "https://github.com/nekomario28/melba-wrapper-bootstrap",
-      "description": "Source-only bootstrap for the user-supplied ALAC decrypt service used by Melba",
-      "language": "Shell",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "createdAt": "2026-10-26T05:20:33Z",
-      "updatedAt": "2026-10-26T14:16:14Z",
-      "groupId": "uncategorized",
-      "groupLabel": "Uncategorized",
-      "classification": {
-        "categoryId": "uncategorized",
-        "categoryLabel": "Uncategorized",
-        "secondaryTags": [],
-        "confidence": 0,
-        "method": "deterministic",
-        "evidence": []
-      }
-    },
-    {
-      "id": "repository:io-budget",
-      "label": "io-budget",
-      "type": "repository",
-      "url": "https://github.com/nekomario28/io-budget",
-      "description": "One wall-clock budget for socket I/O, enforced below buffering layers, plus partial-frame retention that never loses a frame boundary",
-      "language": "Rust",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "createdAt": "2026-10-15T07:02:06Z",
-      "updatedAt": "2026-10-18T12:50:55Z",
-      "groupId": "uncategorized",
-      "groupLabel": "Uncategorized",
-      "classification": {
-        "categoryId": "uncategorized",
-        "categoryLabel": "Uncategorized",
-        "secondaryTags": [],
-        "confidence": 0,
-        "method": "deterministic",
-        "evidence": []
-      }
-    },
-    {
       "id": "group:game-development",
       "label": "Game Development",
       "type": "group",
@@ -2402,12 +2420,12 @@
       "description": "llama.cpp fork with additional SOTA quants and improved performance",
       "language": "C++",
       "topics": [],
-      "stars": 3490,
-      "forks": 537,
+      "stars": 3499,
+      "forks": 542,
       "fork": false,
       "archived": false,
       "createdAt": "2024-06-27T06:01:47Z",
-      "updatedAt": "2026-12-08T01:43:12Z",
+      "updatedAt": "2026-12-08T22:44:04Z",
       "contribution": {
         "commits": 10,
         "pullRequests": 10,
@@ -2624,12 +2642,12 @@
         "styleguide",
         "ruff"
       ],
-      "stars": 51947,
-      "forks": 2839,
+      "stars": 51972,
+      "forks": 2831,
       "fork": false,
       "archived": false,
       "createdAt": "2022-08-09T17:17:44Z",
-      "updatedAt": "2026-12-08T02:49:54Z",
+      "updatedAt": "2026-12-08T23:18:33Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 3,
@@ -2668,12 +2686,12 @@
         "step",
         "wasm"
       ],
-      "stars": 20394,
-      "forks": 2929,
+      "stars": 20572,
+      "forks": 2957,
       "fork": false,
       "archived": false,
       "createdAt": "2026-10-07T18:57:48Z",
-      "updatedAt": "2026-12-08T03:06:00Z",
+      "updatedAt": "2026-12-09T00:15:57Z",
       "contribution": {
         "commits": 0,
         "pullRequests": 7,
@@ -2750,12 +2768,12 @@
       "description": "Beautiful, Modern & Opinionated Linux",
       "language": "Shell",
       "topics": [],
-      "stars": 48275,
-      "forks": 6553,
+      "stars": 48322,
+      "forks": 6574,
       "fork": false,
       "archived": false,
       "createdAt": "2025-06-01T07:26:22Z",
-      "updatedAt": "2026-12-08T03:01:01Z",
+      "updatedAt": "2026-12-09T00:13:49Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 19,
@@ -2785,7 +2803,7 @@
       "language": "Shell",
       "topics": [],
       "stars": 309,
-      "forks": 223,
+      "forks": 224,
       "fork": false,
       "archived": false,
       "createdAt": "2025-07-27T13:21:00Z",
@@ -2863,12 +2881,12 @@
         "arm",
         "arm64"
       ],
-      "stars": 3055,
-      "forks": 179,
+      "stars": 3057,
+      "forks": 180,
       "fork": false,
       "archived": false,
       "createdAt": "2026-08-23T21:55:30Z",
-      "updatedAt": "2026-12-08T03:09:13Z",
+      "updatedAt": "2026-12-08T06:40:51Z",
       "contribution": {
         "commits": 1,
         "pullRequests": 1,
@@ -3069,6 +3087,26 @@
     },
     {
       "source": "user:nekomario28",
+      "target": "group:uncategorized",
+      "type": "ownership"
+    },
+    {
+      "source": "group:uncategorized",
+      "target": "repository:ZLUDA",
+      "type": "membership"
+    },
+    {
+      "source": "group:uncategorized",
+      "target": "repository:melba-wrapper-bootstrap",
+      "type": "membership"
+    },
+    {
+      "source": "group:uncategorized",
+      "target": "repository:io-budget",
+      "type": "membership"
+    },
+    {
+      "source": "user:nekomario28",
       "target": "group:ai-ml",
       "type": "ownership"
     },
@@ -3080,21 +3118,6 @@
     {
       "source": "group:ai-ml",
       "target": "repository:FreeToken",
-      "type": "membership"
-    },
-    {
-      "source": "user:nekomario28",
-      "target": "group:uncategorized",
-      "type": "ownership"
-    },
-    {
-      "source": "group:uncategorized",
-      "target": "repository:melba-wrapper-bootstrap",
-      "type": "membership"
-    },
-    {
-      "source": "group:uncategorized",
-      "target": "repository:io-budget",
       "type": "membership"
     },
     {
@@ -3181,7 +3204,7 @@
   "classificationVersion": 1,
   "taxonomy": {
     "schemaVersion": 1,
-    "corpusFingerprint": "0e442256dc5358b3d295fba247308169f832d153981f28ea387382f193466327",
+    "corpusFingerprint": "e9eeef60777e3c13a78bec5bb078a5b6773cf5f2d87c9d6301ec0d10bcb3a134",
     "repositories": [
       {
         "repoId": 1286897302,
@@ -3336,7 +3359,12 @@
       {
         "repoId": 1487781496,
         "name": "isaac-radeon-bridge",
-        "contentHash": "4f1ef084912c8be41aac219ce370eabf7317baba61e815ef9403016a11bdb4b7"
+        "contentHash": "5ae6eeeaec587970a8bacf6b9472d8d342852c708f8e896594c3c2096d732fc4"
+      },
+      {
+        "repoId": 1488165161,
+        "name": "ZLUDA",
+        "contentHash": "1882c971ec29a02039f8e2e02feb48af3cc75791130ddfb796b659909ec9180f"
       }
     ],
     "categories": [
@@ -3573,13 +3601,13 @@
   "contributedRepositoryCount": 12,
   "externalContributions": {
     "window": {
-      "from": "2025-12-08T03:09:42.417Z",
-      "to": "2026-12-08T03:09:42.417Z"
+      "from": "2025-12-09T00:18:17.227Z",
+      "to": "2026-12-09T00:18:17.227Z"
     },
     "cap": 12,
-    "candidateRepositories": 25,
+    "candidateRepositories": 26,
     "includedRepositories": 12,
-    "omittedRepositories": 13,
+    "omittedRepositories": 14,
     "truncatedRepositories": 0
   }
 }
