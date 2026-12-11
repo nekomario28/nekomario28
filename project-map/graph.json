@@ -1,6 +1,6 @@
 {
   "owner": "nekomario28",
-  "generatedAt": "2026-12-09T13:36:27.884Z",
+  "generatedAt": "2026-12-11T06:47:21.660Z",
   "repositoryCount": 32,
   "groupCount": 8,
   "nodes": [
@@ -18,6 +18,536 @@
         "commits": 51,
         "limitedRepositories": false,
         "limitedContributions": true
+      }
+    },
+    {
+      "id": "group:applications-services",
+      "label": "Applications & Services",
+      "type": "group",
+      "repositoryCount": 8
+    },
+    {
+      "id": "repository:cline-desktop-linux",
+      "label": "cline-desktop-linux",
+      "type": "repository",
+      "url": "https://github.com/nekomario28/cline-desktop-linux",
+      "description": "",
+      "language": "Shell",
+      "topics": [],
+      "stars": 1,
+      "forks": 1,
+      "fork": false,
+      "archived": true,
+      "createdAt": "2026-09-19T18:28:01Z",
+      "updatedAt": "2026-10-08T16:11:30Z",
+      "groupId": "applications-services",
+      "groupLabel": "Applications & Services",
+      "classification": {
+        "categoryId": "web-apps",
+        "categoryLabel": "Web / Apps",
+        "secondaryTags": [],
+        "confidence": 0.9,
+        "method": "deterministic",
+        "evidence": [
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "app",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "frontend",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "next",
+            "weight": 0.7
+          }
+        ]
+      },
+      "taxonomyAssignment": {
+        "categoryId": "applications-services",
+        "categoryLabel": "Applications & Services",
+        "secondaryTags": [
+          "artifact:library",
+          "platform:web",
+          "platform:desktop",
+          "platform:cli",
+          "platform:server"
+        ],
+        "confidence": 0.925,
+        "method": "deterministic",
+        "evidence": [
+          {
+            "categoryId": "applications-services",
+            "source": "description",
+            "value": "P1 exact taxonomy category applications-services",
+            "weight": 0.925
+          }
+        ]
+      }
+    },
+    {
+      "id": "repository:figspec",
+      "label": "figspec",
+      "type": "repository",
+      "url": "https://github.com/nekomario28/figspec",
+      "description": "A figure as data: declare it, render it with Rust, inspect the same model.",
+      "language": "Rust",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "createdAt": "2026-10-15T15:42:24Z",
+      "updatedAt": "2026-10-18T18:01:48Z",
+      "groupId": "applications-services",
+      "groupLabel": "Applications & Services",
+      "classification": {
+        "categoryId": "web-apps",
+        "categoryLabel": "Web / Apps",
+        "secondaryTags": [],
+        "confidence": 0.564,
+        "method": "deterministic",
+        "evidence": [
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "api",
+            "weight": 0.7
+          }
+        ]
+      },
+      "taxonomyAssignment": {
+        "categoryId": "applications-services",
+        "categoryLabel": "Applications & Services",
+        "secondaryTags": [
+          "artifact:library",
+          "platform:web",
+          "platform:cli"
+        ],
+        "confidence": 0.9,
+        "method": "deterministic",
+        "evidence": [
+          {
+            "categoryId": "applications-services",
+            "source": "description",
+            "value": "P1 exact taxonomy category applications-services",
+            "weight": 0.9
+          }
+        ]
+      }
+    },
+    {
+      "id": "repository:predifi",
+      "label": "predifi",
+      "type": "repository",
+      "url": "https://github.com/nekomario28/predifi",
+      "description": "Predi? - Decentralized prediction market platform",
+      "language": null,
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "fork": true,
+      "archived": false,
+      "createdAt": "2026-10-16T08:42:27Z",
+      "updatedAt": "2026-10-16T08:42:27Z",
+      "groupId": "applications-services",
+      "groupLabel": "Applications & Services",
+      "classification": {
+        "categoryId": "web-apps",
+        "categoryLabel": "Web / Apps",
+        "secondaryTags": [],
+        "confidence": 0.9,
+        "method": "deterministic",
+        "evidence": [
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "app",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "backend",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "frontend",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "next",
+            "weight": 0.7
+          }
+        ]
+      },
+      "taxonomyAssignment": {
+        "categoryId": "applications-services",
+        "categoryLabel": "Applications & Services",
+        "secondaryTags": [
+          "artifact:library",
+          "platform:web",
+          "platform:cli"
+        ],
+        "confidence": 0.9,
+        "method": "deterministic",
+        "evidence": [
+          {
+            "categoryId": "applications-services",
+            "source": "description",
+            "value": "P1 exact taxonomy category applications-services",
+            "weight": 0.9
+          }
+        ]
+      }
+    },
+    {
+      "id": "repository:trellis",
+      "label": "trellis",
+      "type": "repository",
+      "url": "https://github.com/nekomario28/trellis",
+      "description": "",
+      "language": null,
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "fork": true,
+      "archived": false,
+      "createdAt": "2026-10-15T12:07:32Z",
+      "updatedAt": "2026-10-15T12:07:32Z",
+      "groupId": "applications-services",
+      "groupLabel": "Applications & Services",
+      "classification": {
+        "categoryId": "web-apps",
+        "categoryLabel": "Web / Apps",
+        "secondaryTags": [],
+        "confidence": 0.9,
+        "method": "deterministic",
+        "evidence": [
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "app",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "frontend",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "react",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "web",
+            "weight": 0.7
+          }
+        ]
+      },
+      "taxonomyAssignment": {
+        "categoryId": "applications-services",
+        "categoryLabel": "Applications & Services",
+        "secondaryTags": [
+          "artifact:application",
+          "platform:web",
+          "platform:cli"
+        ],
+        "confidence": 0.9,
+        "method": "deterministic",
+        "evidence": [
+          {
+            "categoryId": "applications-services",
+            "source": "description",
+            "value": "P1 exact taxonomy category applications-services",
+            "weight": 0.9
+          }
+        ]
+      }
+    },
+    {
+      "id": "repository:omarchy-pkgs",
+      "label": "omarchy-pkgs",
+      "type": "repository",
+      "url": "https://github.com/nekomario28/omarchy-pkgs",
+      "description": "",
+      "language": null,
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "fork": true,
+      "archived": false,
+      "createdAt": "2026-10-14T04:05:23Z",
+      "updatedAt": "2026-10-14T04:05:23Z",
+      "groupId": "applications-services",
+      "groupLabel": "Applications & Services",
+      "classification": {
+        "categoryId": "web-apps",
+        "categoryLabel": "Web / Apps",
+        "secondaryTags": [],
+        "confidence": 0.778,
+        "method": "deterministic",
+        "evidence": [
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "api",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "next",
+            "weight": 0.7
+          }
+        ]
+      },
+      "taxonomyAssignment": {
+        "categoryId": "applications-services",
+        "categoryLabel": "Applications & Services",
+        "secondaryTags": [
+          "artifact:library",
+          "platform:web",
+          "platform:desktop"
+        ],
+        "confidence": 0.9,
+        "method": "deterministic",
+        "evidence": [
+          {
+            "categoryId": "applications-services",
+            "source": "description",
+            "value": "P1 exact taxonomy category applications-services",
+            "weight": 0.9
+          }
+        ]
+      }
+    },
+    {
+      "id": "repository:jj",
+      "label": "jj",
+      "type": "repository",
+      "url": "https://github.com/nekomario28/jj",
+      "description": "A Git-compatible VCS that is both simple and powerful",
+      "language": null,
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "fork": true,
+      "archived": false,
+      "createdAt": "2026-10-10T05:12:36Z",
+      "updatedAt": "2026-10-10T05:12:36Z",
+      "groupId": "applications-services",
+      "groupLabel": "Applications & Services",
+      "classification": {
+        "categoryId": "web-apps",
+        "categoryLabel": "Web / Apps",
+        "secondaryTags": [],
+        "confidence": 0.653,
+        "method": "deterministic",
+        "evidence": [
+          {
+            "categoryId": "coursework",
+            "source": "readme",
+            "value": "tutorial",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "backend",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "website",
+            "weight": 0.7
+          }
+        ]
+      },
+      "taxonomyAssignment": {
+        "categoryId": "applications-services",
+        "categoryLabel": "Applications & Services",
+        "secondaryTags": [
+          "artifact:library",
+          "platform:web",
+          "platform:mobile"
+        ],
+        "confidence": 0.9,
+        "method": "deterministic",
+        "evidence": [
+          {
+            "categoryId": "applications-services",
+            "source": "description",
+            "value": "P1 exact taxonomy category applications-services",
+            "weight": 0.9
+          }
+        ]
+      }
+    },
+    {
+      "id": "repository:Strata",
+      "label": "Strata",
+      "type": "repository",
+      "url": "https://github.com/nekomario28/Strata",
+      "description": "Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Linux. Strata inference engine, OpenAI/Anthropic API on localhost, optional image input.",
+      "language": null,
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "fork": true,
+      "archived": false,
+      "createdAt": "2026-10-08T09:57:04Z",
+      "updatedAt": "2026-10-08T09:57:04Z",
+      "groupId": "applications-services",
+      "groupLabel": "Applications & Services",
+      "classification": {
+        "categoryId": "web-apps",
+        "categoryLabel": "Web / Apps",
+        "secondaryTags": [],
+        "confidence": 0.95,
+        "method": "deterministic",
+        "evidence": [
+          {
+            "categoryId": "ai-ml",
+            "source": "readme",
+            "value": "ai",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "hardware",
+            "source": "description",
+            "value": "hardware",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "web-apps",
+            "source": "description",
+            "value": "api",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "web-apps",
+            "source": "description",
+            "value": "next",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "api",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "app",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "next",
+            "weight": 0.7
+          }
+        ]
+      },
+      "taxonomyAssignment": {
+        "categoryId": "applications-services",
+        "categoryLabel": "Applications & Services",
+        "secondaryTags": [
+          "artifact:service",
+          "platform:web",
+          "platform:cli",
+          "platform:server"
+        ],
+        "confidence": 0.9,
+        "method": "deterministic",
+        "evidence": [
+          {
+            "categoryId": "applications-services",
+            "source": "description",
+            "value": "P1 exact taxonomy category applications-services",
+            "weight": 0.9
+          }
+        ]
+      }
+    },
+    {
+      "id": "repository:wiki",
+      "label": "wiki",
+      "type": "repository",
+      "url": "https://github.com/nekomario28/wiki",
+      "description": "Wiki for CachyOS",
+      "language": null,
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "fork": true,
+      "archived": false,
+      "createdAt": "2026-08-25T10:31:18Z",
+      "updatedAt": "2026-08-25T10:31:18Z",
+      "groupId": "applications-services",
+      "groupLabel": "Applications & Services",
+      "classification": {
+        "categoryId": "web-apps",
+        "categoryLabel": "Web / Apps",
+        "secondaryTags": [],
+        "confidence": 0.9,
+        "method": "deterministic",
+        "evidence": [
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "next",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "web",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "website",
+            "weight": 0.7
+          }
+        ]
+      },
+      "taxonomyAssignment": {
+        "categoryId": "applications-services",
+        "categoryLabel": "Applications & Services",
+        "secondaryTags": [
+          "artifact:application",
+          "platform:web"
+        ],
+        "confidence": 0.9,
+        "method": "deterministic",
+        "evidence": [
+          {
+            "categoryId": "applications-services",
+            "source": "description",
+            "value": "P1 exact taxonomy category applications-services",
+            "weight": 0.9
+          }
+        ]
       }
     },
     {
@@ -657,467 +1187,6 @@
       }
     },
     {
-      "id": "group:applications-services",
-      "label": "Applications & Services",
-      "type": "group",
-      "repositoryCount": 7
-    },
-    {
-      "id": "repository:cline-desktop-linux",
-      "label": "cline-desktop-linux",
-      "type": "repository",
-      "url": "https://github.com/nekomario28/cline-desktop-linux",
-      "description": "",
-      "language": "Shell",
-      "topics": [],
-      "stars": 1,
-      "forks": 1,
-      "fork": false,
-      "archived": true,
-      "createdAt": "2026-09-19T18:28:01Z",
-      "updatedAt": "2026-10-08T16:11:30Z",
-      "groupId": "applications-services",
-      "groupLabel": "Applications & Services",
-      "classification": {
-        "categoryId": "web-apps",
-        "categoryLabel": "Web / Apps",
-        "secondaryTags": [],
-        "confidence": 0.9,
-        "method": "deterministic",
-        "evidence": [
-          {
-            "categoryId": "web-apps",
-            "source": "readme",
-            "value": "app",
-            "weight": 0.7
-          },
-          {
-            "categoryId": "web-apps",
-            "source": "readme",
-            "value": "frontend",
-            "weight": 0.7
-          },
-          {
-            "categoryId": "web-apps",
-            "source": "readme",
-            "value": "next",
-            "weight": 0.7
-          }
-        ]
-      },
-      "taxonomyAssignment": {
-        "categoryId": "applications-services",
-        "categoryLabel": "Applications & Services",
-        "secondaryTags": [
-          "artifact:library",
-          "platform:web",
-          "platform:desktop",
-          "platform:cli",
-          "platform:server"
-        ],
-        "confidence": 0.925,
-        "method": "deterministic",
-        "evidence": [
-          {
-            "categoryId": "applications-services",
-            "source": "description",
-            "value": "P1 exact taxonomy category applications-services",
-            "weight": 0.925
-          }
-        ]
-      }
-    },
-    {
-      "id": "repository:figspec",
-      "label": "figspec",
-      "type": "repository",
-      "url": "https://github.com/nekomario28/figspec",
-      "description": "A figure as data: declare it, render it with Rust, inspect the same model.",
-      "language": "Rust",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "createdAt": "2026-10-15T15:42:24Z",
-      "updatedAt": "2026-10-18T18:01:48Z",
-      "groupId": "applications-services",
-      "groupLabel": "Applications & Services",
-      "classification": {
-        "categoryId": "web-apps",
-        "categoryLabel": "Web / Apps",
-        "secondaryTags": [],
-        "confidence": 0.564,
-        "method": "deterministic",
-        "evidence": [
-          {
-            "categoryId": "web-apps",
-            "source": "readme",
-            "value": "api",
-            "weight": 0.7
-          }
-        ]
-      },
-      "taxonomyAssignment": {
-        "categoryId": "applications-services",
-        "categoryLabel": "Applications & Services",
-        "secondaryTags": [
-          "artifact:library",
-          "platform:web",
-          "platform:cli"
-        ],
-        "confidence": 0.9,
-        "method": "deterministic",
-        "evidence": [
-          {
-            "categoryId": "applications-services",
-            "source": "description",
-            "value": "P1 exact taxonomy category applications-services",
-            "weight": 0.9
-          }
-        ]
-      }
-    },
-    {
-      "id": "repository:trellis",
-      "label": "trellis",
-      "type": "repository",
-      "url": "https://github.com/nekomario28/trellis",
-      "description": "",
-      "language": null,
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "fork": true,
-      "archived": false,
-      "createdAt": "2026-10-15T12:07:32Z",
-      "updatedAt": "2026-10-15T12:07:32Z",
-      "groupId": "applications-services",
-      "groupLabel": "Applications & Services",
-      "classification": {
-        "categoryId": "web-apps",
-        "categoryLabel": "Web / Apps",
-        "secondaryTags": [],
-        "confidence": 0.9,
-        "method": "deterministic",
-        "evidence": [
-          {
-            "categoryId": "web-apps",
-            "source": "readme",
-            "value": "app",
-            "weight": 0.7
-          },
-          {
-            "categoryId": "web-apps",
-            "source": "readme",
-            "value": "frontend",
-            "weight": 0.7
-          },
-          {
-            "categoryId": "web-apps",
-            "source": "readme",
-            "value": "react",
-            "weight": 0.7
-          },
-          {
-            "categoryId": "web-apps",
-            "source": "readme",
-            "value": "web",
-            "weight": 0.7
-          }
-        ]
-      },
-      "taxonomyAssignment": {
-        "categoryId": "applications-services",
-        "categoryLabel": "Applications & Services",
-        "secondaryTags": [
-          "artifact:application",
-          "platform:web",
-          "platform:cli"
-        ],
-        "confidence": 0.9,
-        "method": "deterministic",
-        "evidence": [
-          {
-            "categoryId": "applications-services",
-            "source": "description",
-            "value": "P1 exact taxonomy category applications-services",
-            "weight": 0.9
-          }
-        ]
-      }
-    },
-    {
-      "id": "repository:omarchy-pkgs",
-      "label": "omarchy-pkgs",
-      "type": "repository",
-      "url": "https://github.com/nekomario28/omarchy-pkgs",
-      "description": "",
-      "language": null,
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "fork": true,
-      "archived": false,
-      "createdAt": "2026-10-14T04:05:23Z",
-      "updatedAt": "2026-10-14T04:05:23Z",
-      "groupId": "applications-services",
-      "groupLabel": "Applications & Services",
-      "classification": {
-        "categoryId": "web-apps",
-        "categoryLabel": "Web / Apps",
-        "secondaryTags": [],
-        "confidence": 0.778,
-        "method": "deterministic",
-        "evidence": [
-          {
-            "categoryId": "web-apps",
-            "source": "readme",
-            "value": "api",
-            "weight": 0.7
-          },
-          {
-            "categoryId": "web-apps",
-            "source": "readme",
-            "value": "next",
-            "weight": 0.7
-          }
-        ]
-      },
-      "taxonomyAssignment": {
-        "categoryId": "applications-services",
-        "categoryLabel": "Applications & Services",
-        "secondaryTags": [
-          "artifact:library",
-          "platform:web",
-          "platform:desktop"
-        ],
-        "confidence": 0.9,
-        "method": "deterministic",
-        "evidence": [
-          {
-            "categoryId": "applications-services",
-            "source": "description",
-            "value": "P1 exact taxonomy category applications-services",
-            "weight": 0.9
-          }
-        ]
-      }
-    },
-    {
-      "id": "repository:jj",
-      "label": "jj",
-      "type": "repository",
-      "url": "https://github.com/nekomario28/jj",
-      "description": "A Git-compatible VCS that is both simple and powerful",
-      "language": null,
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "fork": true,
-      "archived": false,
-      "createdAt": "2026-10-10T05:12:36Z",
-      "updatedAt": "2026-10-10T05:12:36Z",
-      "groupId": "applications-services",
-      "groupLabel": "Applications & Services",
-      "classification": {
-        "categoryId": "web-apps",
-        "categoryLabel": "Web / Apps",
-        "secondaryTags": [],
-        "confidence": 0.653,
-        "method": "deterministic",
-        "evidence": [
-          {
-            "categoryId": "coursework",
-            "source": "readme",
-            "value": "tutorial",
-            "weight": 0.7
-          },
-          {
-            "categoryId": "web-apps",
-            "source": "readme",
-            "value": "backend",
-            "weight": 0.7
-          },
-          {
-            "categoryId": "web-apps",
-            "source": "readme",
-            "value": "website",
-            "weight": 0.7
-          }
-        ]
-      },
-      "taxonomyAssignment": {
-        "categoryId": "applications-services",
-        "categoryLabel": "Applications & Services",
-        "secondaryTags": [
-          "artifact:library",
-          "platform:web",
-          "platform:mobile"
-        ],
-        "confidence": 0.9,
-        "method": "deterministic",
-        "evidence": [
-          {
-            "categoryId": "applications-services",
-            "source": "description",
-            "value": "P1 exact taxonomy category applications-services",
-            "weight": 0.9
-          }
-        ]
-      }
-    },
-    {
-      "id": "repository:Strata",
-      "label": "Strata",
-      "type": "repository",
-      "url": "https://github.com/nekomario28/Strata",
-      "description": "Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Linux. Strata inference engine, OpenAI/Anthropic API on localhost, optional image input.",
-      "language": null,
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "fork": true,
-      "archived": false,
-      "createdAt": "2026-10-08T09:57:04Z",
-      "updatedAt": "2026-10-08T09:57:04Z",
-      "groupId": "applications-services",
-      "groupLabel": "Applications & Services",
-      "classification": {
-        "categoryId": "web-apps",
-        "categoryLabel": "Web / Apps",
-        "secondaryTags": [],
-        "confidence": 0.95,
-        "method": "deterministic",
-        "evidence": [
-          {
-            "categoryId": "ai-ml",
-            "source": "readme",
-            "value": "ai",
-            "weight": 0.7
-          },
-          {
-            "categoryId": "hardware",
-            "source": "description",
-            "value": "hardware",
-            "weight": 0.7
-          },
-          {
-            "categoryId": "web-apps",
-            "source": "description",
-            "value": "api",
-            "weight": 0.7
-          },
-          {
-            "categoryId": "web-apps",
-            "source": "description",
-            "value": "next",
-            "weight": 0.7
-          },
-          {
-            "categoryId": "web-apps",
-            "source": "readme",
-            "value": "api",
-            "weight": 0.7
-          },
-          {
-            "categoryId": "web-apps",
-            "source": "readme",
-            "value": "app",
-            "weight": 0.7
-          },
-          {
-            "categoryId": "web-apps",
-            "source": "readme",
-            "value": "next",
-            "weight": 0.7
-          }
-        ]
-      },
-      "taxonomyAssignment": {
-        "categoryId": "applications-services",
-        "categoryLabel": "Applications & Services",
-        "secondaryTags": [
-          "artifact:service",
-          "platform:web",
-          "platform:cli",
-          "platform:server"
-        ],
-        "confidence": 0.9,
-        "method": "deterministic",
-        "evidence": [
-          {
-            "categoryId": "applications-services",
-            "source": "description",
-            "value": "P1 exact taxonomy category applications-services",
-            "weight": 0.9
-          }
-        ]
-      }
-    },
-    {
-      "id": "repository:wiki",
-      "label": "wiki",
-      "type": "repository",
-      "url": "https://github.com/nekomario28/wiki",
-      "description": "Wiki for CachyOS",
-      "language": null,
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "fork": true,
-      "archived": false,
-      "createdAt": "2026-08-25T10:31:18Z",
-      "updatedAt": "2026-08-25T10:31:18Z",
-      "groupId": "applications-services",
-      "groupLabel": "Applications & Services",
-      "classification": {
-        "categoryId": "web-apps",
-        "categoryLabel": "Web / Apps",
-        "secondaryTags": [],
-        "confidence": 0.9,
-        "method": "deterministic",
-        "evidence": [
-          {
-            "categoryId": "web-apps",
-            "source": "readme",
-            "value": "next",
-            "weight": 0.7
-          },
-          {
-            "categoryId": "web-apps",
-            "source": "readme",
-            "value": "web",
-            "weight": 0.7
-          },
-          {
-            "categoryId": "web-apps",
-            "source": "readme",
-            "value": "website",
-            "weight": 0.7
-          }
-        ]
-      },
-      "taxonomyAssignment": {
-        "categoryId": "applications-services",
-        "categoryLabel": "Applications & Services",
-        "secondaryTags": [
-          "artifact:application",
-          "platform:web"
-        ],
-        "confidence": 0.9,
-        "method": "deterministic",
-        "evidence": [
-          {
-            "categoryId": "applications-services",
-            "source": "description",
-            "value": "P1 exact taxonomy category applications-services",
-            "weight": 0.9
-          }
-        ]
-      }
-    },
-    {
       "id": "group:robotics-automation",
       "label": "Robotics & Automation",
       "type": "group",
@@ -1257,7 +1326,7 @@
           "robotics",
           "ros2"
         ],
-        "confidence": 0.952,
+        "confidence": 0.936,
         "method": "deterministic",
         "evidence": [
           {
@@ -1282,6 +1351,12 @@
             "categoryId": "ai-ml",
             "source": "readme",
             "value": "pytorch",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "ai-ml",
+            "source": "readme",
+            "value": "torch",
             "weight": 0.7
           },
           {
@@ -2048,87 +2123,6 @@
       }
     },
     {
-      "id": "group:uncategorized",
-      "label": "Uncategorized",
-      "type": "group",
-      "repositoryCount": 3
-    },
-    {
-      "id": "repository:ZLUDA",
-      "label": "ZLUDA",
-      "type": "repository",
-      "url": "https://github.com/nekomario28/ZLUDA",
-      "description": "CUDA on non-NVIDIA GPUs",
-      "language": null,
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "fork": true,
-      "archived": false,
-      "createdAt": "2026-12-08T08:24:04Z",
-      "updatedAt": "2026-12-08T08:24:05Z",
-      "groupId": "uncategorized",
-      "groupLabel": "Uncategorized",
-      "classification": {
-        "categoryId": "uncategorized",
-        "categoryLabel": "Uncategorized",
-        "secondaryTags": [],
-        "confidence": 0,
-        "method": "deterministic",
-        "evidence": []
-      }
-    },
-    {
-      "id": "repository:melba-wrapper-bootstrap",
-      "label": "melba-wrapper-bootstrap",
-      "type": "repository",
-      "url": "https://github.com/nekomario28/melba-wrapper-bootstrap",
-      "description": "Source-only bootstrap for the user-supplied ALAC decrypt service used by Melba",
-      "language": "Shell",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "createdAt": "2026-10-26T05:20:33Z",
-      "updatedAt": "2026-10-26T14:16:14Z",
-      "groupId": "uncategorized",
-      "groupLabel": "Uncategorized",
-      "classification": {
-        "categoryId": "uncategorized",
-        "categoryLabel": "Uncategorized",
-        "secondaryTags": [],
-        "confidence": 0,
-        "method": "deterministic",
-        "evidence": []
-      }
-    },
-    {
-      "id": "repository:io-budget",
-      "label": "io-budget",
-      "type": "repository",
-      "url": "https://github.com/nekomario28/io-budget",
-      "description": "One wall-clock budget for socket I/O, enforced below buffering layers, plus partial-frame retention that never loses a frame boundary",
-      "language": "Rust",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "createdAt": "2026-10-15T07:02:06Z",
-      "updatedAt": "2026-10-18T12:50:55Z",
-      "groupId": "uncategorized",
-      "groupLabel": "Uncategorized",
-      "classification": {
-        "categoryId": "uncategorized",
-        "categoryLabel": "Uncategorized",
-        "secondaryTags": [],
-        "confidence": 0,
-        "method": "deterministic",
-        "evidence": []
-      }
-    },
-    {
       "id": "group:ai-ml",
       "label": "AI & Machine Learning",
       "type": "group",
@@ -2293,6 +2287,62 @@
       }
     },
     {
+      "id": "group:uncategorized",
+      "label": "Uncategorized",
+      "type": "group",
+      "repositoryCount": 2
+    },
+    {
+      "id": "repository:melba-wrapper-bootstrap",
+      "label": "melba-wrapper-bootstrap",
+      "type": "repository",
+      "url": "https://github.com/nekomario28/melba-wrapper-bootstrap",
+      "description": "Source-only bootstrap for the user-supplied ALAC decrypt service used by Melba",
+      "language": "Shell",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "createdAt": "2026-10-26T05:20:33Z",
+      "updatedAt": "2026-10-26T14:16:14Z",
+      "groupId": "uncategorized",
+      "groupLabel": "Uncategorized",
+      "classification": {
+        "categoryId": "uncategorized",
+        "categoryLabel": "Uncategorized",
+        "secondaryTags": [],
+        "confidence": 0,
+        "method": "deterministic",
+        "evidence": []
+      }
+    },
+    {
+      "id": "repository:io-budget",
+      "label": "io-budget",
+      "type": "repository",
+      "url": "https://github.com/nekomario28/io-budget",
+      "description": "One wall-clock budget for socket I/O, enforced below buffering layers, plus partial-frame retention that never loses a frame boundary",
+      "language": "Rust",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "createdAt": "2026-10-15T07:02:06Z",
+      "updatedAt": "2026-10-18T12:50:55Z",
+      "groupId": "uncategorized",
+      "groupLabel": "Uncategorized",
+      "classification": {
+        "categoryId": "uncategorized",
+        "categoryLabel": "Uncategorized",
+        "secondaryTags": [],
+        "confidence": 0,
+        "method": "deterministic",
+        "evidence": []
+      }
+    },
+    {
       "id": "group:game-development",
       "label": "Game Development",
       "type": "group",
@@ -2420,12 +2470,12 @@
       "description": "llama.cpp fork with additional SOTA quants and improved performance",
       "language": "C++",
       "topics": [],
-      "stars": 3506,
-      "forks": 542,
+      "stars": 3516,
+      "forks": 548,
       "fork": false,
       "archived": false,
       "createdAt": "2024-06-27T06:01:47Z",
-      "updatedAt": "2026-12-09T09:16:52Z",
+      "updatedAt": "2026-12-11T05:40:49Z",
       "contribution": {
         "commits": 10,
         "pullRequests": 10,
@@ -2642,12 +2692,12 @@
         "styleguide",
         "ruff"
       ],
-      "stars": 51979,
-      "forks": 2832,
+      "stars": 51927,
+      "forks": 2837,
       "fork": false,
       "archived": false,
       "createdAt": "2022-08-09T17:17:44Z",
-      "updatedAt": "2026-12-09T13:34:19Z",
+      "updatedAt": "2026-12-11T05:59:54Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 3,
@@ -2686,12 +2736,12 @@
         "step",
         "wasm"
       ],
-      "stars": 20686,
-      "forks": 2974,
+      "stars": 20940,
+      "forks": 3028,
       "fork": false,
       "archived": false,
       "createdAt": "2026-10-07T18:57:48Z",
-      "updatedAt": "2026-12-09T13:34:28Z",
+      "updatedAt": "2026-12-11T06:30:04Z",
       "contribution": {
         "commits": 0,
         "pullRequests": 7,
@@ -2768,12 +2818,12 @@
       "description": "Beautiful, Modern & Opinionated Linux",
       "language": "Shell",
       "topics": [],
-      "stars": 48347,
-      "forks": 6576,
+      "stars": 48433,
+      "forks": 6608,
       "fork": false,
       "archived": false,
       "createdAt": "2025-06-01T07:26:22Z",
-      "updatedAt": "2026-12-09T13:36:00Z",
+      "updatedAt": "2026-12-11T06:22:23Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 19,
@@ -2803,7 +2853,7 @@
       "language": "Shell",
       "topics": [],
       "stars": 310,
-      "forks": 224,
+      "forks": 225,
       "fork": false,
       "archived": false,
       "createdAt": "2025-07-27T13:21:00Z",
@@ -2824,6 +2874,43 @@
         "evidence": []
       },
       "forkUrl": "https://github.com/nekomario28/omarchy-iso"
+    },
+    {
+      "id": "repository:vosen/zluda",
+      "label": "vosen/ZLUDA",
+      "type": "repository",
+      "relation": "contributed",
+      "repositoryOwner": "vosen",
+      "repositoryName": "ZLUDA",
+      "url": "https://github.com/vosen/ZLUDA",
+      "description": "CUDA on non-NVIDIA GPUs",
+      "language": "Rust",
+      "topics": [
+        "cuda",
+        "rust"
+      ],
+      "stars": 15273,
+      "forks": 988,
+      "fork": false,
+      "archived": false,
+      "createdAt": "2020-01-05T18:26:03Z",
+      "updatedAt": "2026-12-10T19:28:41Z",
+      "contribution": {
+        "commits": 1,
+        "pullRequests": 4,
+        "mergedPullRequests": 1,
+        "commitsTruncated": false,
+        "pullRequestsTruncated": false
+      },
+      "classification": {
+        "categoryId": "uncategorized",
+        "categoryLabel": "Uncategorized",
+        "secondaryTags": [],
+        "confidence": 0,
+        "method": "deterministic",
+        "evidence": []
+      },
+      "forkUrl": "https://github.com/nekomario28/ZLUDA"
     },
     {
       "id": "repository:c0c25034/projexd_4",
@@ -2881,12 +2968,12 @@
         "arm",
         "arm64"
       ],
-      "stars": 3059,
-      "forks": 180,
+      "stars": 3073,
+      "forks": 182,
       "fork": false,
       "archived": false,
       "createdAt": "2026-08-23T21:55:30Z",
-      "updatedAt": "2026-12-09T11:28:13Z",
+      "updatedAt": "2026-12-11T01:48:06Z",
       "contribution": {
         "commits": 1,
         "pullRequests": 1,
@@ -2903,43 +2990,54 @@
         "evidence": []
       },
       "forkUrl": "https://github.com/nekomario28/try-omarchy"
-    },
-    {
-      "id": "repository:onipinsaiye/predifi",
-      "label": "Onipinsaiye/predifi",
-      "type": "repository",
-      "relation": "contributed",
-      "repositoryOwner": "Onipinsaiye",
-      "repositoryName": "predifi",
-      "url": "https://github.com/Onipinsaiye/predifi",
-      "description": "Predi? - Decentralized prediction market platform",
-      "language": "Rust",
-      "topics": [],
-      "stars": 3,
-      "forks": 104,
-      "fork": false,
-      "archived": false,
-      "createdAt": "2026-10-08T14:40:06Z",
-      "updatedAt": "2026-10-22T18:11:58Z",
-      "contribution": {
-        "commits": 1,
-        "pullRequests": 1,
-        "mergedPullRequests": 1,
-        "commitsTruncated": false,
-        "pullRequestsTruncated": false
-      },
-      "classification": {
-        "categoryId": "uncategorized",
-        "categoryLabel": "Uncategorized",
-        "secondaryTags": [],
-        "confidence": 0,
-        "method": "deterministic",
-        "evidence": []
-      },
-      "forkUrl": "https://github.com/nekomario28/predifi"
     }
   ],
   "edges": [
+    {
+      "source": "user:nekomario28",
+      "target": "group:applications-services",
+      "type": "ownership"
+    },
+    {
+      "source": "group:applications-services",
+      "target": "repository:cline-desktop-linux",
+      "type": "membership"
+    },
+    {
+      "source": "group:applications-services",
+      "target": "repository:figspec",
+      "type": "membership"
+    },
+    {
+      "source": "group:applications-services",
+      "target": "repository:predifi",
+      "type": "membership"
+    },
+    {
+      "source": "group:applications-services",
+      "target": "repository:trellis",
+      "type": "membership"
+    },
+    {
+      "source": "group:applications-services",
+      "target": "repository:omarchy-pkgs",
+      "type": "membership"
+    },
+    {
+      "source": "group:applications-services",
+      "target": "repository:jj",
+      "type": "membership"
+    },
+    {
+      "source": "group:applications-services",
+      "target": "repository:Strata",
+      "type": "membership"
+    },
+    {
+      "source": "group:applications-services",
+      "target": "repository:wiki",
+      "type": "membership"
+    },
     {
       "source": "user:nekomario28",
       "target": "group:game-modding",
@@ -2983,46 +3081,6 @@
     {
       "source": "group:game-modding",
       "target": "repository:BuyClaimChunks",
-      "type": "membership"
-    },
-    {
-      "source": "user:nekomario28",
-      "target": "group:applications-services",
-      "type": "ownership"
-    },
-    {
-      "source": "group:applications-services",
-      "target": "repository:cline-desktop-linux",
-      "type": "membership"
-    },
-    {
-      "source": "group:applications-services",
-      "target": "repository:figspec",
-      "type": "membership"
-    },
-    {
-      "source": "group:applications-services",
-      "target": "repository:trellis",
-      "type": "membership"
-    },
-    {
-      "source": "group:applications-services",
-      "target": "repository:omarchy-pkgs",
-      "type": "membership"
-    },
-    {
-      "source": "group:applications-services",
-      "target": "repository:jj",
-      "type": "membership"
-    },
-    {
-      "source": "group:applications-services",
-      "target": "repository:Strata",
-      "type": "membership"
-    },
-    {
-      "source": "group:applications-services",
-      "target": "repository:wiki",
       "type": "membership"
     },
     {
@@ -3087,26 +3145,6 @@
     },
     {
       "source": "user:nekomario28",
-      "target": "group:uncategorized",
-      "type": "ownership"
-    },
-    {
-      "source": "group:uncategorized",
-      "target": "repository:ZLUDA",
-      "type": "membership"
-    },
-    {
-      "source": "group:uncategorized",
-      "target": "repository:melba-wrapper-bootstrap",
-      "type": "membership"
-    },
-    {
-      "source": "group:uncategorized",
-      "target": "repository:io-budget",
-      "type": "membership"
-    },
-    {
-      "source": "user:nekomario28",
       "target": "group:ai-ml",
       "type": "ownership"
     },
@@ -3118,6 +3156,21 @@
     {
       "source": "group:ai-ml",
       "target": "repository:FreeToken",
+      "type": "membership"
+    },
+    {
+      "source": "user:nekomario28",
+      "target": "group:uncategorized",
+      "type": "ownership"
+    },
+    {
+      "source": "group:uncategorized",
+      "target": "repository:melba-wrapper-bootstrap",
+      "type": "membership"
+    },
+    {
+      "source": "group:uncategorized",
+      "target": "repository:io-budget",
       "type": "membership"
     },
     {
@@ -3187,6 +3240,11 @@
     },
     {
       "source": "user:nekomario28",
+      "target": "repository:vosen/zluda",
+      "type": "contribution"
+    },
+    {
+      "source": "user:nekomario28",
       "target": "repository:c0c25034/projexd_4",
       "type": "contribution"
     },
@@ -3194,17 +3252,12 @@
       "source": "user:nekomario28",
       "target": "repository:omacom/try-omarchy",
       "type": "contribution"
-    },
-    {
-      "source": "user:nekomario28",
-      "target": "repository:onipinsaiye/predifi",
-      "type": "contribution"
     }
   ],
   "classificationVersion": 1,
   "taxonomy": {
     "schemaVersion": 1,
-    "corpusFingerprint": "e9eeef60777e3c13a78bec5bb078a5b6773cf5f2d87c9d6301ec0d10bcb3a134",
+    "corpusFingerprint": "41601340a45a44966fde91ddf9e4355f54c16a4541938bafea9c270d7bb0c29b",
     "repositories": [
       {
         "repoId": 1286897302,
@@ -3259,7 +3312,7 @@
       {
         "repoId": 1337983299,
         "name": "interactive-project-map",
-        "contentHash": "2555faa8c9db1625f2d8dff3e3bb3e8de101c6fd0cb748282ff3a9480fd14bbf"
+        "contentHash": "4852543f422765b278b1061eed1d2bfaa7caebb7779396c49aee762e2e397a3a"
       },
       {
         "repoId": 1340711269,
@@ -3332,6 +3385,11 @@
         "contentHash": "4372e4ac5073b452616cc72f4b250c6ebc1d5f1f156e77d7ace0587f549a2103"
       },
       {
+        "repoId": 1421881500,
+        "name": "predifi",
+        "contentHash": "40e7d666d9046e3c921d6e99a395d2b8a335479aa4aa1c005a824da2e76900a5"
+      },
+      {
         "repoId": 1425120103,
         "name": "actor_demo",
         "contentHash": "30561671039714c142445cdff754389c1f165a18167c8ecaa361d4bb06eae606"
@@ -3359,12 +3417,7 @@
       {
         "repoId": 1487781496,
         "name": "isaac-radeon-bridge",
-        "contentHash": "5ae6eeeaec587970a8bacf6b9472d8d342852c708f8e896594c3c2096d732fc4"
-      },
-      {
-        "repoId": 1488165161,
-        "name": "ZLUDA",
-        "contentHash": "1882c971ec29a02039f8e2e02feb48af3cc75791130ddfb796b659909ec9180f"
+        "contentHash": "ea7cdea0098632281b8403cc724e354890358341bc8e70e344dedca15afe04d9"
       }
     ],
     "categories": [
@@ -3601,8 +3654,8 @@
   "contributedRepositoryCount": 12,
   "externalContributions": {
     "window": {
-      "from": "2025-12-09T13:36:14.948Z",
-      "to": "2026-12-09T13:36:14.948Z"
+      "from": "2025-12-11T06:47:12.292Z",
+      "to": "2026-12-11T06:47:12.292Z"
     },
     "cap": 12,
     "candidateRepositories": 26,
