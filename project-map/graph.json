@@ -1,6 +1,6 @@
 {
   "owner": "nekomario28",
-  "generatedAt": "2026-12-11T06:47:21.660Z",
+  "generatedAt": "2026-12-12T06:45:13.394Z",
   "repositoryCount": 32,
   "groupCount": 8,
   "nodes": [
@@ -14,8 +14,8 @@
         "originalRepositories": 14,
         "followers": 14,
         "contributedRepositories": 12,
-        "mergedPullRequests": 37,
-        "commits": 51,
+        "mergedPullRequests": 38,
+        "commits": 52,
         "limitedRepositories": false,
         "limitedContributions": true
       }
@@ -2470,12 +2470,12 @@
       "description": "llama.cpp fork with additional SOTA quants and improved performance",
       "language": "C++",
       "topics": [],
-      "stars": 3516,
-      "forks": 548,
+      "stars": 3531,
+      "forks": 550,
       "fork": false,
       "archived": false,
       "createdAt": "2024-06-27T06:01:47Z",
-      "updatedAt": "2026-12-11T05:40:49Z",
+      "updatedAt": "2026-12-12T04:44:42Z",
       "contribution": {
         "commits": 10,
         "pullRequests": 10,
@@ -2670,6 +2670,43 @@
       "forkUrl": "https://github.com/nekomario28/ros_gz"
     },
     {
+      "id": "repository:vosen/zluda",
+      "label": "vosen/ZLUDA",
+      "type": "repository",
+      "relation": "contributed",
+      "repositoryOwner": "vosen",
+      "repositoryName": "ZLUDA",
+      "url": "https://github.com/vosen/ZLUDA",
+      "description": "CUDA on non-NVIDIA GPUs",
+      "language": "Rust",
+      "topics": [
+        "cuda",
+        "rust"
+      ],
+      "stars": 15275,
+      "forks": 987,
+      "fork": false,
+      "archived": false,
+      "createdAt": "2020-01-05T18:26:03Z",
+      "updatedAt": "2026-12-12T01:28:15Z",
+      "contribution": {
+        "commits": 2,
+        "pullRequests": 4,
+        "mergedPullRequests": 2,
+        "commitsTruncated": false,
+        "pullRequestsTruncated": false
+      },
+      "classification": {
+        "categoryId": "uncategorized",
+        "categoryLabel": "Uncategorized",
+        "secondaryTags": [],
+        "confidence": 0,
+        "method": "deterministic",
+        "evidence": []
+      },
+      "forkUrl": "https://github.com/nekomario28/ZLUDA"
+    },
+    {
       "id": "repository:astral-sh/ruff",
       "label": "astral-sh/ruff",
       "type": "repository",
@@ -2692,12 +2729,12 @@
         "styleguide",
         "ruff"
       ],
-      "stars": 51927,
-      "forks": 2837,
+      "stars": 51924,
+      "forks": 2845,
       "fork": false,
       "archived": false,
       "createdAt": "2022-08-09T17:17:44Z",
-      "updatedAt": "2026-12-11T05:59:54Z",
+      "updatedAt": "2026-12-12T05:54:07Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 3,
@@ -2736,12 +2773,12 @@
         "step",
         "wasm"
       ],
-      "stars": 20940,
-      "forks": 3028,
+      "stars": 21083,
+      "forks": 3056,
       "fork": false,
       "archived": false,
       "createdAt": "2026-10-07T18:57:48Z",
-      "updatedAt": "2026-12-11T06:30:04Z",
+      "updatedAt": "2026-12-12T06:28:12Z",
       "contribution": {
         "commits": 0,
         "pullRequests": 7,
@@ -2818,12 +2855,12 @@
       "description": "Beautiful, Modern & Opinionated Linux",
       "language": "Shell",
       "topics": [],
-      "stars": 48433,
-      "forks": 6608,
+      "stars": 48479,
+      "forks": 6625,
       "fork": false,
       "archived": false,
       "createdAt": "2025-06-01T07:26:22Z",
-      "updatedAt": "2026-12-11T06:22:23Z",
+      "updatedAt": "2026-12-12T06:43:15Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 19,
@@ -2852,12 +2889,12 @@
       "description": "Omarchy installer aka Gunner",
       "language": "Shell",
       "topics": [],
-      "stars": 310,
-      "forks": 225,
+      "stars": 311,
+      "forks": 226,
       "fork": false,
       "archived": false,
       "createdAt": "2025-07-27T13:21:00Z",
-      "updatedAt": "2026-12-09T04:23:13Z",
+      "updatedAt": "2026-12-11T16:57:43Z",
       "contribution": {
         "commits": 1,
         "pullRequests": 4,
@@ -2874,43 +2911,6 @@
         "evidence": []
       },
       "forkUrl": "https://github.com/nekomario28/omarchy-iso"
-    },
-    {
-      "id": "repository:vosen/zluda",
-      "label": "vosen/ZLUDA",
-      "type": "repository",
-      "relation": "contributed",
-      "repositoryOwner": "vosen",
-      "repositoryName": "ZLUDA",
-      "url": "https://github.com/vosen/ZLUDA",
-      "description": "CUDA on non-NVIDIA GPUs",
-      "language": "Rust",
-      "topics": [
-        "cuda",
-        "rust"
-      ],
-      "stars": 15273,
-      "forks": 988,
-      "fork": false,
-      "archived": false,
-      "createdAt": "2020-01-05T18:26:03Z",
-      "updatedAt": "2026-12-10T19:28:41Z",
-      "contribution": {
-        "commits": 1,
-        "pullRequests": 4,
-        "mergedPullRequests": 1,
-        "commitsTruncated": false,
-        "pullRequestsTruncated": false
-      },
-      "classification": {
-        "categoryId": "uncategorized",
-        "categoryLabel": "Uncategorized",
-        "secondaryTags": [],
-        "confidence": 0,
-        "method": "deterministic",
-        "evidence": []
-      },
-      "forkUrl": "https://github.com/nekomario28/ZLUDA"
     },
     {
       "id": "repository:c0c25034/projexd_4",
@@ -2968,12 +2968,12 @@
         "arm",
         "arm64"
       ],
-      "stars": 3073,
-      "forks": 182,
+      "stars": 3077,
+      "forks": 183,
       "fork": false,
       "archived": false,
       "createdAt": "2026-08-23T21:55:30Z",
-      "updatedAt": "2026-12-11T01:48:06Z",
+      "updatedAt": "2026-12-11T21:22:25Z",
       "contribution": {
         "commits": 1,
         "pullRequests": 1,
@@ -3215,6 +3215,11 @@
     },
     {
       "source": "user:nekomario28",
+      "target": "repository:vosen/zluda",
+      "type": "contribution"
+    },
+    {
+      "source": "user:nekomario28",
       "target": "repository:astral-sh/ruff",
       "type": "contribution"
     },
@@ -3240,11 +3245,6 @@
     },
     {
       "source": "user:nekomario28",
-      "target": "repository:vosen/zluda",
-      "type": "contribution"
-    },
-    {
-      "source": "user:nekomario28",
       "target": "repository:c0c25034/projexd_4",
       "type": "contribution"
     },
@@ -3257,7 +3257,7 @@
   "classificationVersion": 1,
   "taxonomy": {
     "schemaVersion": 1,
-    "corpusFingerprint": "41601340a45a44966fde91ddf9e4355f54c16a4541938bafea9c270d7bb0c29b",
+    "corpusFingerprint": "c1242bf15fc39b0e6f948eff8414d566987f59342ebf6d1657744e40253f48bb",
     "repositories": [
       {
         "repoId": 1286897302,
@@ -3312,7 +3312,7 @@
       {
         "repoId": 1337983299,
         "name": "interactive-project-map",
-        "contentHash": "4852543f422765b278b1061eed1d2bfaa7caebb7779396c49aee762e2e397a3a"
+        "contentHash": "3d5d26576c68889330e1e731a71a059e59b10b86108423e77d52f93b078bb99f"
       },
       {
         "repoId": 1340711269,
@@ -3412,7 +3412,7 @@
       {
         "repoId": 1468228899,
         "name": "megu-mc",
-        "contentHash": "ff065fc01df85821645eb18fb8ae1cde2d5696ea12f8bacd46a4c31665efc9fc"
+        "contentHash": "5c1150ffc2ab0cec13ec5cd2853c35e899500dd7a43571d9d95300dfba77362c"
       },
       {
         "repoId": 1487781496,
@@ -3654,8 +3654,8 @@
   "contributedRepositoryCount": 12,
   "externalContributions": {
     "window": {
-      "from": "2025-12-11T06:47:12.292Z",
-      "to": "2026-12-11T06:47:12.292Z"
+      "from": "2025-12-12T06:45:04.170Z",
+      "to": "2026-12-12T06:45:04.170Z"
     },
     "cap": 12,
     "candidateRepositories": 26,
