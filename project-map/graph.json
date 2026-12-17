@@ -1,7 +1,7 @@
 {
   "owner": "nekomario28",
-  "generatedAt": "2026-12-16T21:55:32.597Z",
-  "repositoryCount": 32,
+  "generatedAt": "2026-12-17T07:45:02.052Z",
+  "repositoryCount": 33,
   "groupCount": 8,
   "nodes": [
     {
@@ -2123,6 +2123,87 @@
       }
     },
     {
+      "id": "group:uncategorized",
+      "label": "Uncategorized",
+      "type": "group",
+      "repositoryCount": 3
+    },
+    {
+      "id": "repository:libreswan",
+      "label": "libreswan",
+      "type": "repository",
+      "url": "https://github.com/nekomario28/libreswan",
+      "description": "libreswan",
+      "language": null,
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "fork": true,
+      "archived": false,
+      "createdAt": "2026-12-17T06:30:27Z",
+      "updatedAt": "2026-12-17T06:30:27Z",
+      "groupId": "uncategorized",
+      "groupLabel": "Uncategorized",
+      "classification": {
+        "categoryId": "uncategorized",
+        "categoryLabel": "Uncategorized",
+        "secondaryTags": [],
+        "confidence": 0,
+        "method": "deterministic",
+        "evidence": []
+      }
+    },
+    {
+      "id": "repository:melba-wrapper-bootstrap",
+      "label": "melba-wrapper-bootstrap",
+      "type": "repository",
+      "url": "https://github.com/nekomario28/melba-wrapper-bootstrap",
+      "description": "Source-only bootstrap for the user-supplied ALAC decrypt service used by Melba",
+      "language": "Shell",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "createdAt": "2026-10-26T05:20:33Z",
+      "updatedAt": "2026-10-26T14:16:14Z",
+      "groupId": "uncategorized",
+      "groupLabel": "Uncategorized",
+      "classification": {
+        "categoryId": "uncategorized",
+        "categoryLabel": "Uncategorized",
+        "secondaryTags": [],
+        "confidence": 0,
+        "method": "deterministic",
+        "evidence": []
+      }
+    },
+    {
+      "id": "repository:io-budget",
+      "label": "io-budget",
+      "type": "repository",
+      "url": "https://github.com/nekomario28/io-budget",
+      "description": "One wall-clock budget for socket I/O, enforced below buffering layers, plus partial-frame retention that never loses a frame boundary",
+      "language": "Rust",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "createdAt": "2026-10-15T07:02:06Z",
+      "updatedAt": "2026-10-18T12:50:55Z",
+      "groupId": "uncategorized",
+      "groupLabel": "Uncategorized",
+      "classification": {
+        "categoryId": "uncategorized",
+        "categoryLabel": "Uncategorized",
+        "secondaryTags": [],
+        "confidence": 0,
+        "method": "deterministic",
+        "evidence": []
+      }
+    },
+    {
       "id": "group:ai-ml",
       "label": "AI & Machine Learning",
       "type": "group",
@@ -2287,62 +2368,6 @@
       }
     },
     {
-      "id": "group:uncategorized",
-      "label": "Uncategorized",
-      "type": "group",
-      "repositoryCount": 2
-    },
-    {
-      "id": "repository:melba-wrapper-bootstrap",
-      "label": "melba-wrapper-bootstrap",
-      "type": "repository",
-      "url": "https://github.com/nekomario28/melba-wrapper-bootstrap",
-      "description": "Source-only bootstrap for the user-supplied ALAC decrypt service used by Melba",
-      "language": "Shell",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "createdAt": "2026-10-26T05:20:33Z",
-      "updatedAt": "2026-10-26T14:16:14Z",
-      "groupId": "uncategorized",
-      "groupLabel": "Uncategorized",
-      "classification": {
-        "categoryId": "uncategorized",
-        "categoryLabel": "Uncategorized",
-        "secondaryTags": [],
-        "confidence": 0,
-        "method": "deterministic",
-        "evidence": []
-      }
-    },
-    {
-      "id": "repository:io-budget",
-      "label": "io-budget",
-      "type": "repository",
-      "url": "https://github.com/nekomario28/io-budget",
-      "description": "One wall-clock budget for socket I/O, enforced below buffering layers, plus partial-frame retention that never loses a frame boundary",
-      "language": "Rust",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "createdAt": "2026-10-15T07:02:06Z",
-      "updatedAt": "2026-10-18T12:50:55Z",
-      "groupId": "uncategorized",
-      "groupLabel": "Uncategorized",
-      "classification": {
-        "categoryId": "uncategorized",
-        "categoryLabel": "Uncategorized",
-        "secondaryTags": [],
-        "confidence": 0,
-        "method": "deterministic",
-        "evidence": []
-      }
-    },
-    {
       "id": "group:game-development",
       "label": "Game Development",
       "type": "group",
@@ -2470,12 +2495,12 @@
       "description": "llama.cpp fork with additional SOTA quants and improved performance",
       "language": "C++",
       "topics": [],
-      "stars": 3601,
-      "forks": 564,
+      "stars": 3605,
+      "forks": 567,
       "fork": false,
       "archived": false,
       "createdAt": "2024-06-27T06:01:47Z",
-      "updatedAt": "2026-12-16T11:58:07Z",
+      "updatedAt": "2026-12-17T06:57:18Z",
       "contribution": {
         "commits": 10,
         "pullRequests": 10,
@@ -2683,12 +2708,12 @@
         "cuda",
         "rust"
       ],
-      "stars": 15291,
+      "stars": 15294,
       "forks": 988,
       "fork": false,
       "archived": false,
       "createdAt": "2020-01-05T18:26:03Z",
-      "updatedAt": "2026-12-16T21:30:04Z",
+      "updatedAt": "2026-12-17T06:45:06Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 5,
@@ -2729,12 +2754,12 @@
         "styleguide",
         "ruff"
       ],
-      "stars": 51951,
-      "forks": 2862,
+      "stars": 51960,
+      "forks": 2866,
       "fork": false,
       "archived": false,
       "createdAt": "2022-08-09T17:17:44Z",
-      "updatedAt": "2026-12-16T21:37:40Z",
+      "updatedAt": "2026-12-17T07:35:07Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 3,
@@ -2773,12 +2798,12 @@
         "step",
         "wasm"
       ],
-      "stars": 21882,
-      "forks": 3177,
+      "stars": 21943,
+      "forks": 3187,
       "fork": false,
       "archived": false,
       "createdAt": "2026-10-07T18:57:48Z",
-      "updatedAt": "2026-12-16T21:21:08Z",
+      "updatedAt": "2026-12-17T07:17:33Z",
       "contribution": {
         "commits": 0,
         "pullRequests": 7,
@@ -2855,12 +2880,12 @@
       "description": "Beautiful, Modern & Opinionated Linux",
       "language": "Shell",
       "topics": [],
-      "stars": 48661,
+      "stars": 48676,
       "forks": 6703,
       "fork": false,
       "archived": false,
       "createdAt": "2025-06-01T07:26:22Z",
-      "updatedAt": "2026-12-16T21:17:14Z",
+      "updatedAt": "2026-12-17T07:06:21Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 19,
@@ -2968,12 +2993,12 @@
         "arm",
         "arm64"
       ],
-      "stars": 3093,
+      "stars": 3096,
       "forks": 184,
       "fork": false,
       "archived": false,
       "createdAt": "2026-08-23T21:55:30Z",
-      "updatedAt": "2026-12-16T19:36:29Z",
+      "updatedAt": "2026-12-17T06:09:59Z",
       "contribution": {
         "commits": 1,
         "pullRequests": 1,
@@ -3145,6 +3170,26 @@
     },
     {
       "source": "user:nekomario28",
+      "target": "group:uncategorized",
+      "type": "ownership"
+    },
+    {
+      "source": "group:uncategorized",
+      "target": "repository:libreswan",
+      "type": "membership"
+    },
+    {
+      "source": "group:uncategorized",
+      "target": "repository:melba-wrapper-bootstrap",
+      "type": "membership"
+    },
+    {
+      "source": "group:uncategorized",
+      "target": "repository:io-budget",
+      "type": "membership"
+    },
+    {
+      "source": "user:nekomario28",
       "target": "group:ai-ml",
       "type": "ownership"
     },
@@ -3156,21 +3201,6 @@
     {
       "source": "group:ai-ml",
       "target": "repository:FreeToken",
-      "type": "membership"
-    },
-    {
-      "source": "user:nekomario28",
-      "target": "group:uncategorized",
-      "type": "ownership"
-    },
-    {
-      "source": "group:uncategorized",
-      "target": "repository:melba-wrapper-bootstrap",
-      "type": "membership"
-    },
-    {
-      "source": "group:uncategorized",
-      "target": "repository:io-budget",
       "type": "membership"
     },
     {
@@ -3257,7 +3287,7 @@
   "classificationVersion": 1,
   "taxonomy": {
     "schemaVersion": 1,
-    "corpusFingerprint": "fc2b1fd37b8bc0aaadc09d4e56ba2d1e9f8a25f4cbed4d9da094162d3487ee9f",
+    "corpusFingerprint": "66732df92b106342659010c18dc42884e77cd89757996a39faf363337d08ca8b",
     "repositories": [
       {
         "repoId": 1286897302,
@@ -3418,6 +3448,11 @@
         "repoId": 1487781496,
         "name": "isaac-radeon-bridge",
         "contentHash": "ea7cdea0098632281b8403cc724e354890358341bc8e70e344dedca15afe04d9"
+      },
+      {
+        "repoId": 1500255481,
+        "name": "libreswan",
+        "contentHash": "9e6ee49cb41a97ec8b6815dc993e4d73deff856fd5d0cccd456ea78dde848ee5"
       }
     ],
     "categories": [
@@ -3654,13 +3689,13 @@
   "contributedRepositoryCount": 12,
   "externalContributions": {
     "window": {
-      "from": "2025-12-16T21:55:22.598Z",
-      "to": "2026-12-16T21:55:22.598Z"
+      "from": "2025-12-17T07:44:52.365Z",
+      "to": "2026-12-17T07:44:52.365Z"
     },
     "cap": 12,
-    "candidateRepositories": 26,
+    "candidateRepositories": 27,
     "includedRepositories": 12,
-    "omittedRepositories": 14,
+    "omittedRepositories": 15,
     "truncatedRepositories": 0
   }
 }
