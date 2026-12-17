@@ -1,6 +1,6 @@
 {
   "owner": "nekomario28",
-  "generatedAt": "2026-12-17T07:45:02.052Z",
+  "generatedAt": "2026-12-17T18:38:08.268Z",
   "repositoryCount": 33,
   "groupCount": 8,
   "nodes": [
@@ -2495,12 +2495,12 @@
       "description": "llama.cpp fork with additional SOTA quants and improved performance",
       "language": "C++",
       "topics": [],
-      "stars": 3605,
-      "forks": 567,
+      "stars": 3608,
+      "forks": 568,
       "fork": false,
       "archived": false,
       "createdAt": "2024-06-27T06:01:47Z",
-      "updatedAt": "2026-12-17T06:57:18Z",
+      "updatedAt": "2026-12-17T14:26:05Z",
       "contribution": {
         "commits": 10,
         "pullRequests": 10,
@@ -2708,12 +2708,12 @@
         "cuda",
         "rust"
       ],
-      "stars": 15294,
+      "stars": 15298,
       "forks": 988,
       "fork": false,
       "archived": false,
       "createdAt": "2020-01-05T18:26:03Z",
-      "updatedAt": "2026-12-17T06:45:06Z",
+      "updatedAt": "2026-12-17T16:48:18Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 5,
@@ -2754,12 +2754,12 @@
         "styleguide",
         "ruff"
       ],
-      "stars": 51960,
-      "forks": 2866,
+      "stars": 51970,
+      "forks": 2867,
       "fork": false,
       "archived": false,
       "createdAt": "2022-08-09T17:17:44Z",
-      "updatedAt": "2026-12-17T07:35:07Z",
+      "updatedAt": "2026-12-17T18:05:16Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 3,
@@ -2798,12 +2798,12 @@
         "step",
         "wasm"
       ],
-      "stars": 21943,
-      "forks": 3187,
+      "stars": 22014,
+      "forks": 3197,
       "fork": false,
       "archived": false,
       "createdAt": "2026-10-07T18:57:48Z",
-      "updatedAt": "2026-12-17T07:17:33Z",
+      "updatedAt": "2026-12-17T18:16:12Z",
       "contribution": {
         "commits": 0,
         "pullRequests": 7,
@@ -2880,12 +2880,12 @@
       "description": "Beautiful, Modern & Opinionated Linux",
       "language": "Shell",
       "topics": [],
-      "stars": 48676,
-      "forks": 6703,
+      "stars": 48696,
+      "forks": 6709,
       "fork": false,
       "archived": false,
       "createdAt": "2025-06-01T07:26:22Z",
-      "updatedAt": "2026-12-17T07:06:21Z",
+      "updatedAt": "2026-12-17T18:31:06Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 19,
@@ -2915,7 +2915,7 @@
       "language": "Shell",
       "topics": [],
       "stars": 312,
-      "forks": 229,
+      "forks": 231,
       "fork": false,
       "archived": false,
       "createdAt": "2025-07-27T13:21:00Z",
@@ -2993,12 +2993,12 @@
         "arm",
         "arm64"
       ],
-      "stars": 3096,
-      "forks": 184,
+      "stars": 3097,
+      "forks": 185,
       "fork": false,
       "archived": false,
       "createdAt": "2026-08-23T21:55:30Z",
-      "updatedAt": "2026-12-17T06:09:59Z",
+      "updatedAt": "2026-12-17T17:05:33Z",
       "contribution": {
         "commits": 1,
         "pullRequests": 1,
@@ -3287,7 +3287,7 @@
   "classificationVersion": 1,
   "taxonomy": {
     "schemaVersion": 1,
-    "corpusFingerprint": "66732df92b106342659010c18dc42884e77cd89757996a39faf363337d08ca8b",
+    "corpusFingerprint": "ee2f41f3ca4bfe99b2d78d268ec6040924989b3b0a243d0421d2ecbdaaf8a2c1",
     "repositories": [
       {
         "repoId": 1286897302,
@@ -3442,12 +3442,12 @@
       {
         "repoId": 1468228899,
         "name": "megu-mc",
-        "contentHash": "5c1150ffc2ab0cec13ec5cd2853c35e899500dd7a43571d9d95300dfba77362c"
+        "contentHash": "888a4315f91d5d014787db3856922174d9227995e3739dee83a16e462139eba6"
       },
       {
         "repoId": 1487781496,
         "name": "isaac-radeon-bridge",
-        "contentHash": "ea7cdea0098632281b8403cc724e354890358341bc8e70e344dedca15afe04d9"
+        "contentHash": "3b93aeb2af77895bbc12c886d7f3a6f1b3817ccab2c9d54cfec7fe82139c1545"
       },
       {
         "repoId": 1500255481,
@@ -3689,8 +3689,8 @@
   "contributedRepositoryCount": 12,
   "externalContributions": {
     "window": {
-      "from": "2025-12-17T07:44:52.365Z",
-      "to": "2026-12-17T07:44:52.365Z"
+      "from": "2025-12-17T18:37:57.953Z",
+      "to": "2026-12-17T18:37:57.953Z"
     },
     "cap": 12,
     "candidateRepositories": 27,
