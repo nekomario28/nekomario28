@@ -1,6 +1,6 @@
 {
   "owner": "nekomario28",
-  "generatedAt": "2026-12-18T18:22:17.944Z",
+  "generatedAt": "2026-12-19T06:57:10.290Z",
   "repositoryCount": 33,
   "groupCount": 8,
   "nodes": [
@@ -1326,7 +1326,7 @@
           "robotics",
           "ros2"
         ],
-        "confidence": 0.936,
+        "confidence": 0.94,
         "method": "deterministic",
         "evidence": [
           {
@@ -1405,6 +1405,12 @@
             "categoryId": "robotics",
             "source": "readme",
             "value": "lidar",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "robotics",
+            "source": "readme",
+            "value": "manipulation",
             "weight": 0.7
           },
           {
@@ -2495,12 +2501,12 @@
       "description": "llama.cpp fork with additional SOTA quants and improved performance",
       "language": "C++",
       "topics": [],
-      "stars": 3612,
-      "forks": 572,
+      "stars": 3613,
+      "forks": 574,
       "fork": false,
       "archived": false,
       "createdAt": "2024-06-27T06:01:47Z",
-      "updatedAt": "2026-12-18T11:23:41Z",
+      "updatedAt": "2026-12-18T20:17:41Z",
       "contribution": {
         "commits": 10,
         "pullRequests": 10,
@@ -2708,15 +2714,15 @@
         "cuda",
         "rust"
       ],
-      "stars": 15294,
-      "forks": 989,
+      "stars": 15293,
+      "forks": 990,
       "fork": false,
       "archived": false,
       "createdAt": "2020-01-05T18:26:03Z",
-      "updatedAt": "2026-12-18T14:59:31Z",
+      "updatedAt": "2026-12-19T01:34:44Z",
       "contribution": {
         "commits": 2,
-        "pullRequests": 5,
+        "pullRequests": 7,
         "mergedPullRequests": 2,
         "commitsTruncated": false,
         "pullRequestsTruncated": false
@@ -2754,12 +2760,12 @@
         "styleguide",
         "ruff"
       ],
-      "stars": 52013,
-      "forks": 2872,
+      "stars": 52028,
+      "forks": 2878,
       "fork": false,
       "archived": false,
       "createdAt": "2022-08-09T17:17:44Z",
-      "updatedAt": "2026-12-18T18:06:12Z",
+      "updatedAt": "2026-12-19T05:24:01Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 3,
@@ -2798,12 +2804,12 @@
         "step",
         "wasm"
       ],
-      "stars": 22134,
-      "forks": 3219,
+      "stars": 22185,
+      "forks": 3227,
       "fork": false,
       "archived": false,
       "createdAt": "2026-10-07T18:57:48Z",
-      "updatedAt": "2026-12-18T18:15:36Z",
+      "updatedAt": "2026-12-19T06:00:18Z",
       "contribution": {
         "commits": 0,
         "pullRequests": 7,
@@ -2880,12 +2886,12 @@
       "description": "Beautiful, Modern & Opinionated Linux",
       "language": "Shell",
       "topics": [],
-      "stars": 48719,
-      "forks": 6725,
+      "stars": 48735,
+      "forks": 6730,
       "fork": false,
       "archived": false,
       "createdAt": "2025-06-01T07:26:22Z",
-      "updatedAt": "2026-12-18T18:12:42Z",
+      "updatedAt": "2026-12-19T06:24:03Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 19,
@@ -2993,12 +2999,12 @@
         "arm",
         "arm64"
       ],
-      "stars": 3100,
+      "stars": 3101,
       "forks": 186,
       "fork": false,
       "archived": false,
       "createdAt": "2026-08-23T21:55:30Z",
-      "updatedAt": "2026-12-18T16:32:05Z",
+      "updatedAt": "2026-12-18T22:31:51Z",
       "contribution": {
         "commits": 1,
         "pullRequests": 1,
@@ -3287,7 +3293,7 @@
   "classificationVersion": 1,
   "taxonomy": {
     "schemaVersion": 1,
-    "corpusFingerprint": "54f95d4d7d9995b8fa1141bf14291c315e8d6683085539022d0a1ba05ed915c4",
+    "corpusFingerprint": "76fd88cd53b29d7b1115c12a25a8260380b76150a58d28ed6571bb7f2e2b60fd",
     "repositories": [
       {
         "repoId": 1286897302,
@@ -3342,7 +3348,7 @@
       {
         "repoId": 1337983299,
         "name": "interactive-project-map",
-        "contentHash": "043af4221038240b8de47296340d0b1fad6832242c3f519edf6d37ac025ce00a"
+        "contentHash": "f08b1753cc37cf346eee9dfbf812dacfb0b996204390b879421f96940f43764f"
       },
       {
         "repoId": 1340711269,
@@ -3447,7 +3453,7 @@
       {
         "repoId": 1487781496,
         "name": "isaac-radeon-bridge",
-        "contentHash": "f36ecaa130a76ab696a741cf8c0f8a0d02e484fc7aaaded2d142d8dcdfcc6dd7"
+        "contentHash": "3ee0d75f94129a362704b4aba0b1e24b12bb4d5b215757352c61d39d3b587045"
       },
       {
         "repoId": 1500255481,
@@ -3689,8 +3695,8 @@
   "contributedRepositoryCount": 12,
   "externalContributions": {
     "window": {
-      "from": "2025-12-18T18:22:07.874Z",
-      "to": "2026-12-18T18:22:07.874Z"
+      "from": "2025-12-19T06:57:00.726Z",
+      "to": "2026-12-19T06:57:00.726Z"
     },
     "cap": 12,
     "candidateRepositories": 27,
