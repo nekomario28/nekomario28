@@ -1,6 +1,6 @@
 {
   "owner": "nekomario28",
-  "generatedAt": "2026-12-19T06:57:10.290Z",
+  "generatedAt": "2026-12-19T17:53:47.945Z",
   "repositoryCount": 33,
   "groupCount": 8,
   "nodes": [
@@ -2501,12 +2501,12 @@
       "description": "llama.cpp fork with additional SOTA quants and improved performance",
       "language": "C++",
       "topics": [],
-      "stars": 3613,
+      "stars": 3618,
       "forks": 574,
       "fork": false,
       "archived": false,
       "createdAt": "2024-06-27T06:01:47Z",
-      "updatedAt": "2026-12-18T20:17:41Z",
+      "updatedAt": "2026-12-19T14:20:31Z",
       "contribution": {
         "commits": 10,
         "pullRequests": 10,
@@ -2624,7 +2624,7 @@
         "gazebosim"
       ],
       "stars": 557,
-      "forks": 244,
+      "forks": 245,
       "fork": false,
       "archived": false,
       "createdAt": "2018-08-01T22:42:46Z",
@@ -2714,12 +2714,12 @@
         "cuda",
         "rust"
       ],
-      "stars": 15293,
+      "stars": 15294,
       "forks": 990,
       "fork": false,
       "archived": false,
       "createdAt": "2020-01-05T18:26:03Z",
-      "updatedAt": "2026-12-19T01:34:44Z",
+      "updatedAt": "2026-12-19T09:03:35Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 7,
@@ -2760,12 +2760,12 @@
         "styleguide",
         "ruff"
       ],
-      "stars": 52028,
-      "forks": 2878,
+      "stars": 52046,
+      "forks": 2877,
       "fork": false,
       "archived": false,
       "createdAt": "2022-08-09T17:17:44Z",
-      "updatedAt": "2026-12-19T05:24:01Z",
+      "updatedAt": "2026-12-19T17:00:53Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 3,
@@ -2804,12 +2804,12 @@
         "step",
         "wasm"
       ],
-      "stars": 22185,
-      "forks": 3227,
+      "stars": 22239,
+      "forks": 3236,
       "fork": false,
       "archived": false,
       "createdAt": "2026-10-07T18:57:48Z",
-      "updatedAt": "2026-12-19T06:00:18Z",
+      "updatedAt": "2026-12-19T17:47:13Z",
       "contribution": {
         "commits": 0,
         "pullRequests": 7,
@@ -2886,12 +2886,12 @@
       "description": "Beautiful, Modern & Opinionated Linux",
       "language": "Shell",
       "topics": [],
-      "stars": 48735,
-      "forks": 6730,
+      "stars": 48750,
+      "forks": 6732,
       "fork": false,
       "archived": false,
       "createdAt": "2025-06-01T07:26:22Z",
-      "updatedAt": "2026-12-19T06:24:03Z",
+      "updatedAt": "2026-12-19T17:52:19Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 19,
@@ -3000,7 +3000,7 @@
         "arm64"
       ],
       "stars": 3101,
-      "forks": 186,
+      "forks": 187,
       "fork": false,
       "archived": false,
       "createdAt": "2026-08-23T21:55:30Z",
@@ -3293,7 +3293,7 @@
   "classificationVersion": 1,
   "taxonomy": {
     "schemaVersion": 1,
-    "corpusFingerprint": "76fd88cd53b29d7b1115c12a25a8260380b76150a58d28ed6571bb7f2e2b60fd",
+    "corpusFingerprint": "f9d1b19121009012a5c0b40eccf578806667cdf1c24c8a8cd9ade73de2dcb31d",
     "repositories": [
       {
         "repoId": 1286897302,
@@ -3448,12 +3448,12 @@
       {
         "repoId": 1468228899,
         "name": "megu-mc",
-        "contentHash": "cc293fd68d47595962964a924202a15c319fe4b051084d6d481abb423dfdae5d"
+        "contentHash": "f525a1861aaa868f9f08c0aa910104e9d165dbe52c25033bcd18707dee661166"
       },
       {
         "repoId": 1487781496,
         "name": "isaac-radeon-bridge",
-        "contentHash": "3ee0d75f94129a362704b4aba0b1e24b12bb4d5b215757352c61d39d3b587045"
+        "contentHash": "ede57684d649fb9c4036f69f37b27d72fa8def84fc1d1e0903a4410e236c5e24"
       },
       {
         "repoId": 1500255481,
@@ -3695,8 +3695,8 @@
   "contributedRepositoryCount": 12,
   "externalContributions": {
     "window": {
-      "from": "2025-12-19T06:57:00.726Z",
-      "to": "2026-12-19T06:57:00.726Z"
+      "from": "2025-12-19T17:53:37.975Z",
+      "to": "2026-12-19T17:53:37.975Z"
     },
     "cap": 12,
     "candidateRepositories": 27,
