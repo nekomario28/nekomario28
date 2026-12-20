@@ -1,6 +1,6 @@
 {
   "owner": "nekomario28",
-  "generatedAt": "2026-12-20T07:04:28.279Z",
+  "generatedAt": "2026-12-20T17:55:53.817Z",
   "repositoryCount": 33,
   "groupCount": 8,
   "nodes": [
@@ -24,7 +24,98 @@
       "id": "group:applications-services",
       "label": "Applications & Services",
       "type": "group",
-      "repositoryCount": 8
+      "repositoryCount": 9
+    },
+    {
+      "id": "repository:melba",
+      "label": "melba",
+      "type": "repository",
+      "url": "https://github.com/nekomario28/melba",
+      "description": "Native Linux Apple Music client — Hi-Res Lossless, bit-perfect ALSA, GUI & TUI",
+      "language": "Rust",
+      "topics": [
+        "alac",
+        "alsa",
+        "apple-music",
+        "audiophile",
+        "bit-perfect",
+        "egui",
+        "hi-res-audio",
+        "linux",
+        "lossless",
+        "mpris",
+        "music-player",
+        "ratatui",
+        "rust",
+        "tui"
+      ],
+      "stars": 10,
+      "forks": 1,
+      "fork": false,
+      "archived": false,
+      "createdAt": "2026-10-26T06:21:09Z",
+      "updatedAt": "2026-12-20T17:33:09Z",
+      "groupId": "applications-services",
+      "groupLabel": "Applications & Services",
+      "classification": {
+        "categoryId": "web-apps",
+        "categoryLabel": "Web / Apps",
+        "secondaryTags": [],
+        "confidence": 0.733,
+        "method": "deterministic",
+        "evidence": [
+          {
+            "categoryId": "hardware",
+            "source": "readme",
+            "value": "embedded",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "hardware",
+            "source": "readme",
+            "value": "hardware",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "app",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "frontend",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "next",
+            "weight": 0.7
+          }
+        ]
+      },
+      "taxonomyAssignment": {
+        "categoryId": "applications-services",
+        "categoryLabel": "Applications & Services",
+        "secondaryTags": [
+          "artifact:library",
+          "platform:web",
+          "platform:desktop",
+          "platform:embedded"
+        ],
+        "confidence": 0.9,
+        "method": "deterministic",
+        "evidence": [
+          {
+            "categoryId": "applications-services",
+            "source": "description",
+            "value": "P1 exact taxonomy category applications-services",
+            "weight": 0.9
+          }
+        ]
+      }
     },
     {
       "id": "repository:cline-desktop-linux",
@@ -1892,243 +1983,6 @@
       }
     },
     {
-      "id": "group:hardware-embedded",
-      "label": "Hardware & Embedded",
-      "type": "group",
-      "repositoryCount": 3
-    },
-    {
-      "id": "repository:melba",
-      "label": "melba",
-      "type": "repository",
-      "url": "https://github.com/nekomario28/melba",
-      "description": "Melba — native Linux Apple Music client",
-      "language": "Rust",
-      "topics": [],
-      "stars": 10,
-      "forks": 1,
-      "fork": false,
-      "archived": false,
-      "createdAt": "2026-10-26T06:21:09Z",
-      "updatedAt": "2026-12-18T09:38:11Z",
-      "groupId": "hardware-embedded",
-      "groupLabel": "Hardware & Embedded",
-      "classification": {
-        "categoryId": "hardware",
-        "categoryLabel": "Hardware / Embedded",
-        "secondaryTags": [],
-        "confidence": 0.528,
-        "method": "deterministic",
-        "evidence": [
-          {
-            "categoryId": "hardware",
-            "source": "readme",
-            "value": "embedded",
-            "weight": 0.7
-          },
-          {
-            "categoryId": "hardware",
-            "source": "readme",
-            "value": "hardware",
-            "weight": 0.7
-          },
-          {
-            "categoryId": "web-apps",
-            "source": "readme",
-            "value": "app",
-            "weight": 0.7
-          },
-          {
-            "categoryId": "web-apps",
-            "source": "readme",
-            "value": "frontend",
-            "weight": 0.7
-          }
-        ]
-      },
-      "taxonomyAssignment": {
-        "categoryId": "hardware-embedded",
-        "categoryLabel": "Hardware & Embedded",
-        "secondaryTags": [
-          "artifact:library",
-          "topic:device-integration",
-          "platform:web",
-          "platform:desktop",
-          "platform:cli",
-          "platform:embedded"
-        ],
-        "confidence": 0.9,
-        "method": "deterministic",
-        "evidence": [
-          {
-            "categoryId": "hardware-embedded",
-            "source": "description",
-            "value": "P1 exact taxonomy category hardware-embedded",
-            "weight": 0.9
-          }
-        ]
-      }
-    },
-    {
-      "id": "repository:mobile-webcam-bridge",
-      "label": "mobile-webcam-bridge",
-      "type": "repository",
-      "url": "https://github.com/nekomario28/mobile-webcam-bridge",
-      "description": "Use an Android phone as a Linux webcam over USB or Wi-Fi",
-      "language": "Rust",
-      "topics": [],
-      "stars": 1,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "createdAt": "2026-09-17T14:36:33Z",
-      "updatedAt": "2026-11-11T20:38:53Z",
-      "groupId": "hardware-embedded",
-      "groupLabel": "Hardware & Embedded",
-      "classification": {
-        "categoryId": "hardware",
-        "categoryLabel": "Hardware / Embedded",
-        "secondaryTags": [],
-        "confidence": 0.314,
-        "method": "deterministic",
-        "evidence": [
-          {
-            "categoryId": "hardware",
-            "source": "readme",
-            "value": "hardware",
-            "weight": 0.7
-          },
-          {
-            "categoryId": "web-apps",
-            "source": "readme",
-            "value": "app",
-            "weight": 0.7
-          }
-        ]
-      },
-      "taxonomyAssignment": {
-        "categoryId": "hardware-embedded",
-        "categoryLabel": "Hardware & Embedded",
-        "secondaryTags": [
-          "artifact:application",
-          "topic:device-integration",
-          "platform:desktop",
-          "platform:mobile",
-          "platform:cli",
-          "platform:embedded"
-        ],
-        "confidence": 0.9,
-        "method": "deterministic",
-        "evidence": [
-          {
-            "categoryId": "hardware-embedded",
-            "source": "description",
-            "value": "P1 exact taxonomy category hardware-embedded",
-            "weight": 0.9
-          }
-        ]
-      }
-    },
-    {
-      "id": "repository:turing-smart-screen-python-owl",
-      "label": "turing-smart-screen-python-owl",
-      "type": "repository",
-      "url": "https://github.com/nekomario28/turing-smart-screen-python-owl",
-      "description": "Unofficial Python system monitor and library for small IPS USB-C displays like Turing Smart Screen / TURZX",
-      "language": "Rich Text Format",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "fork": true,
-      "archived": false,
-      "createdAt": "2026-07-02T07:38:37Z",
-      "updatedAt": "2026-08-25T16:53:45Z",
-      "groupId": "hardware-embedded",
-      "groupLabel": "Hardware & Embedded",
-      "classification": {
-        "categoryId": "hardware",
-        "categoryLabel": "Hardware / Embedded",
-        "secondaryTags": [],
-        "confidence": 0.969,
-        "method": "deterministic",
-        "evidence": [
-          {
-            "categoryId": "hardware",
-            "source": "description",
-            "value": "usb-c",
-            "weight": 0.7
-          },
-          {
-            "categoryId": "hardware",
-            "source": "readme",
-            "value": "firmware",
-            "weight": 0.7
-          },
-          {
-            "categoryId": "hardware",
-            "source": "readme",
-            "value": "hardware",
-            "weight": 0.7
-          },
-          {
-            "categoryId": "hardware",
-            "source": "readme",
-            "value": "raspberry",
-            "weight": 0.7
-          },
-          {
-            "categoryId": "hardware",
-            "source": "readme",
-            "value": "raspberry-pi",
-            "weight": 0.7
-          },
-          {
-            "categoryId": "hardware",
-            "source": "readme",
-            "value": "sensor",
-            "weight": 0.7
-          },
-          {
-            "categoryId": "hardware",
-            "source": "readme",
-            "value": "serial",
-            "weight": 0.7
-          },
-          {
-            "categoryId": "hardware",
-            "source": "readme",
-            "value": "usb-c",
-            "weight": 0.7
-          },
-          {
-            "categoryId": "web-apps",
-            "source": "readme",
-            "value": "app",
-            "weight": 0.7
-          }
-        ]
-      },
-      "taxonomyAssignment": {
-        "categoryId": "hardware-embedded",
-        "categoryLabel": "Hardware & Embedded",
-        "secondaryTags": [
-          "artifact:library",
-          "topic:device-integration",
-          "platform:embedded"
-        ],
-        "confidence": 0.9,
-        "method": "deterministic",
-        "evidence": [
-          {
-            "categoryId": "hardware-embedded",
-            "source": "description",
-            "value": "P1 exact taxonomy category hardware-embedded",
-            "weight": 0.9
-          }
-        ]
-      }
-    },
-    {
       "id": "group:uncategorized",
       "label": "Uncategorized",
       "type": "group",
@@ -2374,6 +2228,171 @@
       }
     },
     {
+      "id": "group:hardware-embedded",
+      "label": "Hardware & Embedded",
+      "type": "group",
+      "repositoryCount": 2
+    },
+    {
+      "id": "repository:mobile-webcam-bridge",
+      "label": "mobile-webcam-bridge",
+      "type": "repository",
+      "url": "https://github.com/nekomario28/mobile-webcam-bridge",
+      "description": "Use an Android phone as a Linux webcam over USB or Wi-Fi",
+      "language": "Rust",
+      "topics": [],
+      "stars": 1,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "createdAt": "2026-09-17T14:36:33Z",
+      "updatedAt": "2026-11-11T20:38:53Z",
+      "groupId": "hardware-embedded",
+      "groupLabel": "Hardware & Embedded",
+      "classification": {
+        "categoryId": "hardware",
+        "categoryLabel": "Hardware / Embedded",
+        "secondaryTags": [],
+        "confidence": 0.314,
+        "method": "deterministic",
+        "evidence": [
+          {
+            "categoryId": "hardware",
+            "source": "readme",
+            "value": "hardware",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "app",
+            "weight": 0.7
+          }
+        ]
+      },
+      "taxonomyAssignment": {
+        "categoryId": "hardware-embedded",
+        "categoryLabel": "Hardware & Embedded",
+        "secondaryTags": [
+          "artifact:application",
+          "topic:device-integration",
+          "platform:desktop",
+          "platform:mobile",
+          "platform:cli",
+          "platform:embedded"
+        ],
+        "confidence": 0.9,
+        "method": "deterministic",
+        "evidence": [
+          {
+            "categoryId": "hardware-embedded",
+            "source": "description",
+            "value": "P1 exact taxonomy category hardware-embedded",
+            "weight": 0.9
+          }
+        ]
+      }
+    },
+    {
+      "id": "repository:turing-smart-screen-python-owl",
+      "label": "turing-smart-screen-python-owl",
+      "type": "repository",
+      "url": "https://github.com/nekomario28/turing-smart-screen-python-owl",
+      "description": "Unofficial Python system monitor and library for small IPS USB-C displays like Turing Smart Screen / TURZX",
+      "language": "Rich Text Format",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "fork": true,
+      "archived": false,
+      "createdAt": "2026-07-02T07:38:37Z",
+      "updatedAt": "2026-08-25T16:53:45Z",
+      "groupId": "hardware-embedded",
+      "groupLabel": "Hardware & Embedded",
+      "classification": {
+        "categoryId": "hardware",
+        "categoryLabel": "Hardware / Embedded",
+        "secondaryTags": [],
+        "confidence": 0.969,
+        "method": "deterministic",
+        "evidence": [
+          {
+            "categoryId": "hardware",
+            "source": "description",
+            "value": "usb-c",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "hardware",
+            "source": "readme",
+            "value": "firmware",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "hardware",
+            "source": "readme",
+            "value": "hardware",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "hardware",
+            "source": "readme",
+            "value": "raspberry",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "hardware",
+            "source": "readme",
+            "value": "raspberry-pi",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "hardware",
+            "source": "readme",
+            "value": "sensor",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "hardware",
+            "source": "readme",
+            "value": "serial",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "hardware",
+            "source": "readme",
+            "value": "usb-c",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "app",
+            "weight": 0.7
+          }
+        ]
+      },
+      "taxonomyAssignment": {
+        "categoryId": "hardware-embedded",
+        "categoryLabel": "Hardware & Embedded",
+        "secondaryTags": [
+          "artifact:library",
+          "topic:device-integration",
+          "platform:embedded"
+        ],
+        "confidence": 0.9,
+        "method": "deterministic",
+        "evidence": [
+          {
+            "categoryId": "hardware-embedded",
+            "source": "description",
+            "value": "P1 exact taxonomy category hardware-embedded",
+            "weight": 0.9
+          }
+        ]
+      }
+    },
+    {
       "id": "group:game-development",
       "label": "Game Development",
       "type": "group",
@@ -2501,12 +2520,12 @@
       "description": "llama.cpp fork with additional SOTA quants and improved performance",
       "language": "C++",
       "topics": [],
-      "stars": 3618,
-      "forks": 576,
+      "stars": 3624,
+      "forks": 579,
       "fork": false,
       "archived": false,
       "createdAt": "2024-06-27T06:01:47Z",
-      "updatedAt": "2026-12-19T14:20:31Z",
+      "updatedAt": "2026-12-20T16:10:31Z",
       "contribution": {
         "commits": 10,
         "pullRequests": 10,
@@ -2760,12 +2779,12 @@
         "styleguide",
         "ruff"
       ],
-      "stars": 52061,
-      "forks": 2881,
+      "stars": 52078,
+      "forks": 2882,
       "fork": false,
       "archived": false,
       "createdAt": "2022-08-09T17:17:44Z",
-      "updatedAt": "2026-12-20T05:41:59Z",
+      "updatedAt": "2026-12-20T17:47:12Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 3,
@@ -2804,12 +2823,12 @@
         "step",
         "wasm"
       ],
-      "stars": 22274,
-      "forks": 3247,
+      "stars": 22336,
+      "forks": 3251,
       "fork": false,
       "archived": false,
       "createdAt": "2026-10-07T18:57:48Z",
-      "updatedAt": "2026-12-20T06:36:45Z",
+      "updatedAt": "2026-12-20T17:50:20Z",
       "contribution": {
         "commits": 0,
         "pullRequests": 7,
@@ -2886,12 +2905,12 @@
       "description": "Beautiful, Modern & Opinionated Linux",
       "language": "Shell",
       "topics": [],
-      "stars": 48774,
-      "forks": 6738,
+      "stars": 48799,
+      "forks": 6745,
       "fork": false,
       "archived": false,
       "createdAt": "2025-06-01T07:26:22Z",
-      "updatedAt": "2026-12-20T06:30:14Z",
+      "updatedAt": "2026-12-20T17:09:09Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 19,
@@ -2999,12 +3018,12 @@
         "arm",
         "arm64"
       ],
-      "stars": 3105,
+      "stars": 3107,
       "forks": 187,
       "fork": false,
       "archived": false,
       "createdAt": "2026-08-23T21:55:30Z",
-      "updatedAt": "2026-12-20T06:23:56Z",
+      "updatedAt": "2026-12-20T14:35:47Z",
       "contribution": {
         "commits": 1,
         "pullRequests": 1,
@@ -3028,6 +3047,11 @@
       "source": "user:nekomario28",
       "target": "group:applications-services",
       "type": "ownership"
+    },
+    {
+      "source": "group:applications-services",
+      "target": "repository:melba",
+      "type": "membership"
     },
     {
       "source": "group:applications-services",
@@ -3156,26 +3180,6 @@
     },
     {
       "source": "user:nekomario28",
-      "target": "group:hardware-embedded",
-      "type": "ownership"
-    },
-    {
-      "source": "group:hardware-embedded",
-      "target": "repository:melba",
-      "type": "membership"
-    },
-    {
-      "source": "group:hardware-embedded",
-      "target": "repository:mobile-webcam-bridge",
-      "type": "membership"
-    },
-    {
-      "source": "group:hardware-embedded",
-      "target": "repository:turing-smart-screen-python-owl",
-      "type": "membership"
-    },
-    {
-      "source": "user:nekomario28",
       "target": "group:uncategorized",
       "type": "ownership"
     },
@@ -3207,6 +3211,21 @@
     {
       "source": "group:ai-ml",
       "target": "repository:FreeToken",
+      "type": "membership"
+    },
+    {
+      "source": "user:nekomario28",
+      "target": "group:hardware-embedded",
+      "type": "ownership"
+    },
+    {
+      "source": "group:hardware-embedded",
+      "target": "repository:mobile-webcam-bridge",
+      "type": "membership"
+    },
+    {
+      "source": "group:hardware-embedded",
+      "target": "repository:turing-smart-screen-python-owl",
       "type": "membership"
     },
     {
@@ -3293,7 +3312,7 @@
   "classificationVersion": 1,
   "taxonomy": {
     "schemaVersion": 1,
-    "corpusFingerprint": "f9d1b19121009012a5c0b40eccf578806667cdf1c24c8a8cd9ade73de2dcb31d",
+    "corpusFingerprint": "3ebac3c2a5a90216bf3a444b211c0d3e378232ccc1d898d3ff38cbe3dc61d54a",
     "repositories": [
       {
         "repoId": 1286897302,
@@ -3443,17 +3462,17 @@
       {
         "repoId": 1433983984,
         "name": "melba",
-        "contentHash": "4a5888f85a1ee70313741bf1676f2ee7170dc04c6fde935500cf219e03877185"
+        "contentHash": "a2069ac9a85fdbff7186236d2def8f9a5279e50534c83c36d25db217687dc547"
       },
       {
         "repoId": 1468228899,
         "name": "megu-mc",
-        "contentHash": "f525a1861aaa868f9f08c0aa910104e9d165dbe52c25033bcd18707dee661166"
+        "contentHash": "826da57c529262e109c1d58cb2be1f511ecf8fe760504c158e86f66c9ea76b97"
       },
       {
         "repoId": 1487781496,
         "name": "isaac-radeon-bridge",
-        "contentHash": "ede57684d649fb9c4036f69f37b27d72fa8def84fc1d1e0903a4410e236c5e24"
+        "contentHash": "1a2bd54480e8b1ec60d2dee00de229918f69f8dd6ec4b2c3bb110e9150390eb3"
       },
       {
         "repoId": 1500255481,
@@ -3695,8 +3714,8 @@
   "contributedRepositoryCount": 12,
   "externalContributions": {
     "window": {
-      "from": "2025-12-20T07:04:19.138Z",
-      "to": "2026-12-20T07:04:19.138Z"
+      "from": "2025-12-20T17:55:44.641Z",
+      "to": "2026-12-20T17:55:44.641Z"
     },
     "cap": 12,
     "candidateRepositories": 27,
