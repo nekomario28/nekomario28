@@ -1,6 +1,6 @@
 {
   "owner": "nekomario28",
-  "generatedAt": "2026-12-21T07:51:59.125Z",
+  "generatedAt": "2026-12-21T21:50:29.568Z",
   "repositoryCount": 33,
   "groupCount": 8,
   "nodes": [
@@ -1465,25 +1465,31 @@
       "label": "isaac-radeon-bridge",
       "type": "repository",
       "url": "https://github.com/nekomario28/isaac-radeon-bridge",
-      "description": "Clean-room compatibility bridge for running NVIDIA Isaac Sim 6.0.1 / Kit 110 on AMD Radeon Linux (Hydra Storm dynamic shadows, Newton GPU physics/cloth/fluid/RL, Vulkan ray/LiDAR, ROS 2).",
+      "description": "Run NVIDIA Isaac Sim 6.0.1 (Vulkan Path Tracing, PhysX 5 GPU via ZLUDA, Newton, ROS 2) & Isaac Lab v3.0.0 natively on AMD Radeon Linux.",
       "language": "Python",
       "topics": [
         "amd",
+        "isaac-lab",
         "isaac-sim",
+        "linux",
         "openusd",
+        "physx",
         "radeon",
+        "ray-tracing",
+        "reinforcement-learning",
         "robotics",
         "rocm",
         "ros2",
         "simulation",
-        "vulkan"
+        "vulkan",
+        "zluda"
       ],
       "stars": 1,
       "forks": 0,
       "fork": false,
       "archived": false,
       "createdAt": "2026-12-08T00:52:35Z",
-      "updatedAt": "2026-12-13T19:31:11Z",
+      "updatedAt": "2026-12-21T17:19:26Z",
       "groupId": "robotics-automation",
       "groupLabel": "Robotics & Automation",
       "classification": {
@@ -1493,7 +1499,7 @@
           "robotics",
           "ros2"
         ],
-        "confidence": 0.925,
+        "confidence": 0.929,
         "method": "deterministic",
         "evidence": [
           {
@@ -1553,12 +1559,6 @@
           {
             "categoryId": "robotics",
             "source": "description",
-            "value": "lidar",
-            "weight": 0.7
-          },
-          {
-            "categoryId": "robotics",
-            "source": "description",
             "value": "ros",
             "weight": 0.7
           },
@@ -1601,6 +1601,18 @@
           {
             "categoryId": "robotics",
             "source": "readme",
+            "value": "rclpy",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "robotics",
+            "source": "readme",
+            "value": "robot",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "robotics",
+            "source": "readme",
             "value": "robotics",
             "weight": 0.7
           },
@@ -1620,6 +1632,12 @@
             "categoryId": "robotics",
             "source": "readme",
             "value": "ros2",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "app",
             "weight": 0.7
           },
           {
@@ -2577,12 +2595,12 @@
       "description": "llama.cpp fork with additional SOTA quants and improved performance",
       "language": "C++",
       "topics": [],
-      "stars": 3624,
-      "forks": 580,
+      "stars": 3630,
+      "forks": 584,
       "fork": false,
       "archived": false,
       "createdAt": "2024-06-27T06:01:47Z",
-      "updatedAt": "2026-12-20T16:10:31Z",
+      "updatedAt": "2026-12-21T20:42:17Z",
       "contribution": {
         "commits": 10,
         "pullRequests": 10,
@@ -2795,7 +2813,7 @@
       "fork": false,
       "archived": false,
       "createdAt": "2020-01-05T18:26:03Z",
-      "updatedAt": "2026-12-21T07:43:46Z",
+      "updatedAt": "2026-12-21T18:07:35Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 10,
@@ -2836,12 +2854,12 @@
         "styleguide",
         "ruff"
       ],
-      "stars": 52095,
-      "forks": 2882,
+      "stars": 52114,
+      "forks": 2825,
       "fork": false,
       "archived": false,
       "createdAt": "2022-08-09T17:17:44Z",
-      "updatedAt": "2026-12-21T07:16:45Z",
+      "updatedAt": "2026-12-21T21:05:32Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 3,
@@ -2880,12 +2898,12 @@
         "step",
         "wasm"
       ],
-      "stars": 22397,
-      "forks": 3266,
+      "stars": 22469,
+      "forks": 3280,
       "fork": false,
       "archived": false,
       "createdAt": "2026-10-07T18:57:48Z",
-      "updatedAt": "2026-12-21T07:50:48Z",
+      "updatedAt": "2026-12-21T21:37:49Z",
       "contribution": {
         "commits": 0,
         "pullRequests": 7,
@@ -2965,12 +2983,12 @@
       "description": "Beautiful, Modern & Opinionated Linux",
       "language": "Shell",
       "topics": [],
-      "stars": 48827,
-      "forks": 6754,
+      "stars": 48860,
+      "forks": 6762,
       "fork": false,
       "archived": false,
       "createdAt": "2025-06-01T07:26:22Z",
-      "updatedAt": "2026-12-21T07:26:33Z",
+      "updatedAt": "2026-12-21T20:19:18Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 19,
@@ -3362,7 +3380,7 @@
   "classificationVersion": 1,
   "taxonomy": {
     "schemaVersion": 1,
-    "corpusFingerprint": "cf30201118b8a028c0d5ee205fa115d4ece53e17c75945c24f010440dd013a90",
+    "corpusFingerprint": "8de6648bec42c2e974575430e854478c337b02322156a707830352a6b7e79911",
     "repositories": [
       {
         "repoId": 1286897302,
@@ -3522,12 +3540,12 @@
       {
         "repoId": 1468228899,
         "name": "megu-mc",
-        "contentHash": "826da57c529262e109c1d58cb2be1f511ecf8fe760504c158e86f66c9ea76b97"
+        "contentHash": "89eb00782d2efd0fceea1191fd9517ca8b5d3e455ea4cdaf1a91a832967e1b59"
       },
       {
         "repoId": 1487781496,
         "name": "isaac-radeon-bridge",
-        "contentHash": "569a5679f4fe7b360b5ff5ffc858ddfda4e61d2ae2105d9941dff7463eca580f"
+        "contentHash": "52d47a0235d24427af5afff41d8ef5d00639fd59cdfe4fbf85e033497bd59a32"
       }
     ],
     "categories": [
@@ -3764,8 +3782,8 @@
   "contributedRepositoryCount": 12,
   "externalContributions": {
     "window": {
-      "from": "2025-12-21T07:51:48.681Z",
-      "to": "2026-12-21T07:51:48.681Z"
+      "from": "2025-12-21T21:50:19.899Z",
+      "to": "2026-12-21T21:50:19.899Z"
     },
     "cap": 12,
     "candidateRepositories": 27,
