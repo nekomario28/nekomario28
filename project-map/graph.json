@@ -1,6 +1,6 @@
 {
   "owner": "nekomario28",
-  "generatedAt": "2026-12-20T17:55:53.817Z",
+  "generatedAt": "2026-12-21T07:51:59.125Z",
   "repositoryCount": 33,
   "groupCount": 8,
   "nodes": [
@@ -15,7 +15,7 @@
         "followers": 15,
         "contributedRepositories": 12,
         "mergedPullRequests": 38,
-        "commits": 52,
+        "commits": 53,
         "limitedRepositories": false,
         "limitedContributions": true
       }
@@ -24,7 +24,7 @@
       "id": "group:applications-services",
       "label": "Applications & Services",
       "type": "group",
-      "repositoryCount": 9
+      "repositoryCount": 10
     },
     {
       "id": "repository:melba",
@@ -415,6 +415,82 @@
           "artifact:library",
           "platform:web",
           "platform:desktop"
+        ],
+        "confidence": 0.9,
+        "method": "deterministic",
+        "evidence": [
+          {
+            "categoryId": "applications-services",
+            "source": "description",
+            "value": "P1 exact taxonomy category applications-services",
+            "weight": 0.9
+          }
+        ]
+      }
+    },
+    {
+      "id": "repository:try-omarchy",
+      "label": "try-omarchy",
+      "type": "repository",
+      "url": "https://github.com/nekomario28/try-omarchy",
+      "description": "Run Omarchy on MacOS without any setup.",
+      "language": null,
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "fork": true,
+      "archived": false,
+      "createdAt": "2026-10-13T15:01:27Z",
+      "updatedAt": "2026-10-13T15:01:27Z",
+      "groupId": "applications-services",
+      "groupLabel": "Applications & Services",
+      "classification": {
+        "categoryId": "web-apps",
+        "categoryLabel": "Web / Apps",
+        "secondaryTags": [],
+        "confidence": 0.838,
+        "method": "deterministic",
+        "evidence": [
+          {
+            "categoryId": "hardware",
+            "source": "readme",
+            "value": "hardware",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "api",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "app",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "backend",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "next",
+            "weight": 0.7
+          }
+        ]
+      },
+      "taxonomyAssignment": {
+        "categoryId": "applications-services",
+        "categoryLabel": "Applications & Services",
+        "secondaryTags": [
+          "artifact:framework",
+          "platform:web",
+          "platform:desktop",
+          "platform:cli"
         ],
         "confidence": 0.9,
         "method": "deterministic",
@@ -1417,7 +1493,7 @@
           "robotics",
           "ros2"
         ],
-        "confidence": 0.94,
+        "confidence": 0.925,
         "method": "deterministic",
         "evidence": [
           {
@@ -1436,6 +1512,12 @@
             "categoryId": "ai-ml",
             "source": "readme",
             "value": "ai",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "ai-ml",
+            "source": "readme",
+            "value": "opencv",
             "weight": 0.7
           },
           {
@@ -1983,87 +2065,6 @@
       }
     },
     {
-      "id": "group:uncategorized",
-      "label": "Uncategorized",
-      "type": "group",
-      "repositoryCount": 3
-    },
-    {
-      "id": "repository:libreswan",
-      "label": "libreswan",
-      "type": "repository",
-      "url": "https://github.com/nekomario28/libreswan",
-      "description": "libreswan",
-      "language": null,
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "fork": true,
-      "archived": false,
-      "createdAt": "2026-12-17T06:30:27Z",
-      "updatedAt": "2026-12-17T06:30:27Z",
-      "groupId": "uncategorized",
-      "groupLabel": "Uncategorized",
-      "classification": {
-        "categoryId": "uncategorized",
-        "categoryLabel": "Uncategorized",
-        "secondaryTags": [],
-        "confidence": 0,
-        "method": "deterministic",
-        "evidence": []
-      }
-    },
-    {
-      "id": "repository:melba-wrapper-bootstrap",
-      "label": "melba-wrapper-bootstrap",
-      "type": "repository",
-      "url": "https://github.com/nekomario28/melba-wrapper-bootstrap",
-      "description": "Source-only bootstrap for the user-supplied ALAC decrypt service used by Melba",
-      "language": "Shell",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "createdAt": "2026-10-26T05:20:33Z",
-      "updatedAt": "2026-10-26T14:16:14Z",
-      "groupId": "uncategorized",
-      "groupLabel": "Uncategorized",
-      "classification": {
-        "categoryId": "uncategorized",
-        "categoryLabel": "Uncategorized",
-        "secondaryTags": [],
-        "confidence": 0,
-        "method": "deterministic",
-        "evidence": []
-      }
-    },
-    {
-      "id": "repository:io-budget",
-      "label": "io-budget",
-      "type": "repository",
-      "url": "https://github.com/nekomario28/io-budget",
-      "description": "One wall-clock budget for socket I/O, enforced below buffering layers, plus partial-frame retention that never loses a frame boundary",
-      "language": "Rust",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "createdAt": "2026-10-15T07:02:06Z",
-      "updatedAt": "2026-10-18T12:50:55Z",
-      "groupId": "uncategorized",
-      "groupLabel": "Uncategorized",
-      "classification": {
-        "categoryId": "uncategorized",
-        "categoryLabel": "Uncategorized",
-        "secondaryTags": [],
-        "confidence": 0,
-        "method": "deterministic",
-        "evidence": []
-      }
-    },
-    {
       "id": "group:ai-ml",
       "label": "AI & Machine Learning",
       "type": "group",
@@ -2393,6 +2394,62 @@
       }
     },
     {
+      "id": "group:uncategorized",
+      "label": "Uncategorized",
+      "type": "group",
+      "repositoryCount": 2
+    },
+    {
+      "id": "repository:melba-wrapper-bootstrap",
+      "label": "melba-wrapper-bootstrap",
+      "type": "repository",
+      "url": "https://github.com/nekomario28/melba-wrapper-bootstrap",
+      "description": "Source-only bootstrap for the user-supplied ALAC decrypt service used by Melba",
+      "language": "Shell",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "createdAt": "2026-10-26T05:20:33Z",
+      "updatedAt": "2026-10-26T14:16:14Z",
+      "groupId": "uncategorized",
+      "groupLabel": "Uncategorized",
+      "classification": {
+        "categoryId": "uncategorized",
+        "categoryLabel": "Uncategorized",
+        "secondaryTags": [],
+        "confidence": 0,
+        "method": "deterministic",
+        "evidence": []
+      }
+    },
+    {
+      "id": "repository:io-budget",
+      "label": "io-budget",
+      "type": "repository",
+      "url": "https://github.com/nekomario28/io-budget",
+      "description": "One wall-clock budget for socket I/O, enforced below buffering layers, plus partial-frame retention that never loses a frame boundary",
+      "language": "Rust",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "createdAt": "2026-10-15T07:02:06Z",
+      "updatedAt": "2026-10-18T12:50:55Z",
+      "groupId": "uncategorized",
+      "groupLabel": "Uncategorized",
+      "classification": {
+        "categoryId": "uncategorized",
+        "categoryLabel": "Uncategorized",
+        "secondaryTags": [],
+        "confidence": 0,
+        "method": "deterministic",
+        "evidence": []
+      }
+    },
+    {
       "id": "group:game-development",
       "label": "Game Development",
       "type": "group",
@@ -2521,7 +2578,7 @@
       "language": "C++",
       "topics": [],
       "stars": 3624,
-      "forks": 579,
+      "forks": 580,
       "fork": false,
       "archived": false,
       "createdAt": "2024-06-27T06:01:47Z",
@@ -2642,12 +2699,12 @@
         "gazebo",
         "gazebosim"
       ],
-      "stars": 557,
+      "stars": 558,
       "forks": 245,
       "fork": false,
       "archived": false,
       "createdAt": "2018-08-01T22:42:46Z",
-      "updatedAt": "2026-12-16T01:08:27Z",
+      "updatedAt": "2026-12-21T06:16:07Z",
       "contribution": {
         "commits": 4,
         "pullRequests": 5,
@@ -2733,15 +2790,15 @@
         "cuda",
         "rust"
       ],
-      "stars": 15298,
+      "stars": 15296,
       "forks": 990,
       "fork": false,
       "archived": false,
       "createdAt": "2020-01-05T18:26:03Z",
-      "updatedAt": "2026-12-20T06:07:08Z",
+      "updatedAt": "2026-12-21T07:43:46Z",
       "contribution": {
         "commits": 2,
-        "pullRequests": 7,
+        "pullRequests": 10,
         "mergedPullRequests": 2,
         "commitsTruncated": false,
         "pullRequestsTruncated": false
@@ -2779,12 +2836,12 @@
         "styleguide",
         "ruff"
       ],
-      "stars": 52078,
+      "stars": 52095,
       "forks": 2882,
       "fork": false,
       "archived": false,
       "createdAt": "2022-08-09T17:17:44Z",
-      "updatedAt": "2026-12-20T17:47:12Z",
+      "updatedAt": "2026-12-21T07:16:45Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 3,
@@ -2823,12 +2880,12 @@
         "step",
         "wasm"
       ],
-      "stars": 22336,
-      "forks": 3251,
+      "stars": 22397,
+      "forks": 3266,
       "fork": false,
       "archived": false,
       "createdAt": "2026-10-07T18:57:48Z",
-      "updatedAt": "2026-12-20T17:50:20Z",
+      "updatedAt": "2026-12-21T07:50:48Z",
       "contribution": {
         "commits": 0,
         "pullRequests": 7,
@@ -2861,15 +2918,18 @@
       "repositoryOwner": "aiandlabs",
       "repositoryName": "aiand-cli",
       "url": "https://github.com/aiandlabs/aiand-cli",
-      "description": "ai& CLI",
+      "description": "Run your favourite agents with ai& models",
       "language": "JavaScript",
-      "topics": [],
+      "topics": [
+        "aiand",
+        "cli"
+      ],
       "stars": 6,
       "forks": 5,
       "fork": false,
       "archived": false,
       "createdAt": "2026-09-07T05:49:16Z",
-      "updatedAt": "2026-11-25T10:42:59Z",
+      "updatedAt": "2026-12-21T04:51:49Z",
       "contribution": {
         "commits": 3,
         "pullRequests": 1,
@@ -2905,12 +2965,12 @@
       "description": "Beautiful, Modern & Opinionated Linux",
       "language": "Shell",
       "topics": [],
-      "stars": 48799,
-      "forks": 6745,
+      "stars": 48827,
+      "forks": 6754,
       "fork": false,
       "archived": false,
       "createdAt": "2025-06-01T07:26:22Z",
-      "updatedAt": "2026-12-20T17:09:09Z",
+      "updatedAt": "2026-12-21T07:26:33Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 19,
@@ -2927,6 +2987,42 @@
         "evidence": []
       },
       "forkUrl": "https://github.com/nekomario28/omarchy"
+    },
+    {
+      "id": "repository:libreswan/libreswan",
+      "label": "libreswan/libreswan",
+      "type": "repository",
+      "relation": "contributed",
+      "repositoryOwner": "libreswan",
+      "repositoryName": "libreswan",
+      "url": "https://github.com/libreswan/libreswan",
+      "description": "libreswan",
+      "language": "C",
+      "topics": [
+        "ipsec"
+      ],
+      "stars": 1020,
+      "forks": 273,
+      "fork": false,
+      "archived": false,
+      "createdAt": "2013-02-20T15:09:06Z",
+      "updatedAt": "2026-12-21T05:11:22Z",
+      "contribution": {
+        "commits": 2,
+        "pullRequests": 1,
+        "mergedPullRequests": 1,
+        "commitsTruncated": false,
+        "pullRequestsTruncated": false
+      },
+      "classification": {
+        "categoryId": "uncategorized",
+        "categoryLabel": "Uncategorized",
+        "secondaryTags": [],
+        "confidence": 0,
+        "method": "deterministic",
+        "evidence": []
+      },
+      "forkUrl": "https://github.com/nekomario28/libreswan"
     },
     {
       "id": "repository:omacom/omarchy-iso",
@@ -2994,52 +3090,6 @@
         "method": "deterministic",
         "evidence": []
       }
-    },
-    {
-      "id": "repository:omacom/try-omarchy",
-      "label": "omacom/try-omarchy",
-      "type": "repository",
-      "relation": "contributed",
-      "repositoryOwner": "omacom",
-      "repositoryName": "try-omarchy",
-      "url": "https://github.com/omacom/try-omarchy",
-      "description": "Run Omarchy on MacOS without any setup.",
-      "language": "Swift",
-      "topics": [
-        "apple-silicon",
-        "archlinux",
-        "community",
-        "linux",
-        "macos",
-        "omarchy",
-        "qemu",
-        "virtualization",
-        "aarch64",
-        "arm",
-        "arm64"
-      ],
-      "stars": 3107,
-      "forks": 187,
-      "fork": false,
-      "archived": false,
-      "createdAt": "2026-08-23T21:55:30Z",
-      "updatedAt": "2026-12-20T14:35:47Z",
-      "contribution": {
-        "commits": 1,
-        "pullRequests": 1,
-        "mergedPullRequests": 1,
-        "commitsTruncated": false,
-        "pullRequestsTruncated": false
-      },
-      "classification": {
-        "categoryId": "uncategorized",
-        "categoryLabel": "Uncategorized",
-        "secondaryTags": [],
-        "confidence": 0,
-        "method": "deterministic",
-        "evidence": []
-      },
-      "forkUrl": "https://github.com/nekomario28/try-omarchy"
     }
   ],
   "edges": [
@@ -3076,6 +3126,11 @@
     {
       "source": "group:applications-services",
       "target": "repository:omarchy-pkgs",
+      "type": "membership"
+    },
+    {
+      "source": "group:applications-services",
+      "target": "repository:try-omarchy",
       "type": "membership"
     },
     {
@@ -3180,26 +3235,6 @@
     },
     {
       "source": "user:nekomario28",
-      "target": "group:uncategorized",
-      "type": "ownership"
-    },
-    {
-      "source": "group:uncategorized",
-      "target": "repository:libreswan",
-      "type": "membership"
-    },
-    {
-      "source": "group:uncategorized",
-      "target": "repository:melba-wrapper-bootstrap",
-      "type": "membership"
-    },
-    {
-      "source": "group:uncategorized",
-      "target": "repository:io-budget",
-      "type": "membership"
-    },
-    {
-      "source": "user:nekomario28",
       "target": "group:ai-ml",
       "type": "ownership"
     },
@@ -3226,6 +3261,21 @@
     {
       "source": "group:hardware-embedded",
       "target": "repository:turing-smart-screen-python-owl",
+      "type": "membership"
+    },
+    {
+      "source": "user:nekomario28",
+      "target": "group:uncategorized",
+      "type": "ownership"
+    },
+    {
+      "source": "group:uncategorized",
+      "target": "repository:melba-wrapper-bootstrap",
+      "type": "membership"
+    },
+    {
+      "source": "group:uncategorized",
+      "target": "repository:io-budget",
       "type": "membership"
     },
     {
@@ -3295,6 +3345,11 @@
     },
     {
       "source": "user:nekomario28",
+      "target": "repository:libreswan/libreswan",
+      "type": "contribution"
+    },
+    {
+      "source": "user:nekomario28",
       "target": "repository:omacom/omarchy-iso",
       "type": "contribution"
     },
@@ -3302,17 +3357,12 @@
       "source": "user:nekomario28",
       "target": "repository:c0c25034/projexd_4",
       "type": "contribution"
-    },
-    {
-      "source": "user:nekomario28",
-      "target": "repository:omacom/try-omarchy",
-      "type": "contribution"
     }
   ],
   "classificationVersion": 1,
   "taxonomy": {
     "schemaVersion": 1,
-    "corpusFingerprint": "3ebac3c2a5a90216bf3a444b211c0d3e378232ccc1d898d3ff38cbe3dc61d54a",
+    "corpusFingerprint": "cf30201118b8a028c0d5ee205fa115d4ece53e17c75945c24f010440dd013a90",
     "repositories": [
       {
         "repoId": 1286897302,
@@ -3367,7 +3417,7 @@
       {
         "repoId": 1337983299,
         "name": "interactive-project-map",
-        "contentHash": "f08b1753cc37cf346eee9dfbf812dacfb0b996204390b879421f96940f43764f"
+        "contentHash": "f445aa7ac489be6118ff48b21ed3801f0edb4148866041362c6ce4489572a146"
       },
       {
         "repoId": 1340711269,
@@ -3413,6 +3463,11 @@
         "repoId": 1413889119,
         "name": "tamap",
         "contentHash": "ca8a26566d785a8c048960743b729db77f02ad0c016c61c50a644686e8984f2e"
+      },
+      {
+        "repoId": 1417298110,
+        "name": "try-omarchy",
+        "contentHash": "036226ed067f12a79dcb74d314107fdf232eea502cba5331e5e516544920c154"
       },
       {
         "repoId": 1418091543,
@@ -3462,7 +3517,7 @@
       {
         "repoId": 1433983984,
         "name": "melba",
-        "contentHash": "a2069ac9a85fdbff7186236d2def8f9a5279e50534c83c36d25db217687dc547"
+        "contentHash": "9f57cd54dd27a16ab9948c3e6715a656f1074291176dd50b421f7585201e906b"
       },
       {
         "repoId": 1468228899,
@@ -3472,12 +3527,7 @@
       {
         "repoId": 1487781496,
         "name": "isaac-radeon-bridge",
-        "contentHash": "1a2bd54480e8b1ec60d2dee00de229918f69f8dd6ec4b2c3bb110e9150390eb3"
-      },
-      {
-        "repoId": 1500255481,
-        "name": "libreswan",
-        "contentHash": "9e6ee49cb41a97ec8b6815dc993e4d73deff856fd5d0cccd456ea78dde848ee5"
+        "contentHash": "569a5679f4fe7b360b5ff5ffc858ddfda4e61d2ae2105d9941dff7463eca580f"
       }
     ],
     "categories": [
@@ -3714,8 +3764,8 @@
   "contributedRepositoryCount": 12,
   "externalContributions": {
     "window": {
-      "from": "2025-12-20T17:55:44.641Z",
-      "to": "2026-12-20T17:55:44.641Z"
+      "from": "2025-12-21T07:51:48.681Z",
+      "to": "2026-12-21T07:51:48.681Z"
     },
     "cap": 12,
     "candidateRepositories": 27,
