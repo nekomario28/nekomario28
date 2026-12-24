@@ -6,7 +6,7 @@
 </defs>
 <rect width="760" height="220" rx="8" fill="#0d1117"/>
 <text x="38" y="24" fill="#f0f6fc" font-family="system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="14" font-weight="600">Contributions · last 31 days</text>
-<text x="742" y="24" text-anchor="end" fill="#8b949e" font-family="system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11">3129 contributions</text>
+<text x="742" y="24" text-anchor="end" fill="#8b949e" font-family="system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11">2844 contributions</text>
 <g font-family="system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
 <line x1="38" y1="188.00" x2="742" y2="188.00" stroke="#21262d" stroke-width="1" opacity="0.55"/>
 <text x="30" y="192.00" text-anchor="end" fill="#8b949e" font-size="10">0</text>
@@ -18,43 +18,43 @@
 <text x="30" y="82.50" text-anchor="end" fill="#8b949e" font-size="10">375</text>
 <line x1="38" y1="42.00" x2="742" y2="42.00" stroke="#21262d" stroke-width="1" opacity="0.55"/>
 <text x="30" y="46.00" text-anchor="end" fill="#8b949e" font-size="10">500</text>
-<path d="M 38.00 103.90 L 61.47 120.26 L 84.93 131.64 L 108.40 111.79 L 131.87 103.90 L 155.33 155.30 L 178.80 125.80 L 202.27 140.40 L 225.73 175.44 L 249.20 130.48 L 272.67 170.19 L 296.13 177.78 L 319.60 173.11 L 343.07 159.97 L 366.53 164.64 L 390.00 145.37 L 413.47 161.72 L 436.93 165.52 L 460.40 179.82 L 483.87 174.86 L 507.33 162.89 L 530.80 180.41 L 554.27 166.39 L 577.73 180.41 L 601.20 180.12 L 624.67 181.58 L 648.13 178.36 L 671.60 179.53 L 695.07 176.90 L 718.53 177.20 L 742.00 178.66 L 742.00 188.00 L 38.00 188.00 Z" fill="url(#area)"/>
-<path d="M 38.00 103.90 L 61.47 120.26 L 84.93 131.64 L 108.40 111.79 L 131.87 103.90 L 155.33 155.30 L 178.80 125.80 L 202.27 140.40 L 225.73 175.44 L 249.20 130.48 L 272.67 170.19 L 296.13 177.78 L 319.60 173.11 L 343.07 159.97 L 366.53 164.64 L 390.00 145.37 L 413.47 161.72 L 436.93 165.52 L 460.40 179.82 L 483.87 174.86 L 507.33 162.89 L 530.80 180.41 L 554.27 166.39 L 577.73 180.41 L 601.20 180.12 L 624.67 181.58 L 648.13 178.36 L 671.60 179.53 L 695.07 176.90 L 718.53 177.20 L 742.00 178.66" fill="none" stroke="#58a6ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="38.00" cy="103.90" r="2.15" fill="#79c0ff"/>
-<circle cx="61.47" cy="120.26" r="2.15" fill="#79c0ff"/>
-<circle cx="84.93" cy="131.64" r="2.15" fill="#79c0ff"/>
-<circle cx="108.40" cy="111.79" r="2.15" fill="#79c0ff"/>
-<circle cx="131.87" cy="103.90" r="2.15" fill="#79c0ff"/>
-<circle cx="155.33" cy="155.30" r="2.15" fill="#79c0ff"/>
-<circle cx="178.80" cy="125.80" r="2.15" fill="#79c0ff"/>
-<circle cx="202.27" cy="140.40" r="2.15" fill="#79c0ff"/>
-<circle cx="225.73" cy="175.44" r="2.15" fill="#79c0ff"/>
-<circle cx="249.20" cy="130.48" r="2.15" fill="#79c0ff"/>
-<circle cx="272.67" cy="170.19" r="2.15" fill="#79c0ff"/>
-<circle cx="296.13" cy="177.78" r="2.15" fill="#79c0ff"/>
-<circle cx="319.60" cy="173.11" r="2.15" fill="#79c0ff"/>
-<circle cx="343.07" cy="159.97" r="2.15" fill="#79c0ff"/>
-<circle cx="366.53" cy="164.64" r="2.15" fill="#79c0ff"/>
-<circle cx="390.00" cy="145.37" r="2.15" fill="#79c0ff"/>
-<circle cx="413.47" cy="161.72" r="2.15" fill="#79c0ff"/>
-<circle cx="436.93" cy="165.52" r="2.15" fill="#79c0ff"/>
-<circle cx="460.40" cy="179.82" r="2.15" fill="#79c0ff"/>
-<circle cx="483.87" cy="174.86" r="2.15" fill="#79c0ff"/>
-<circle cx="507.33" cy="162.89" r="2.15" fill="#79c0ff"/>
-<circle cx="530.80" cy="180.41" r="2.15" fill="#79c0ff"/>
-<circle cx="554.27" cy="166.39" r="2.15" fill="#79c0ff"/>
-<circle cx="577.73" cy="180.41" r="2.15" fill="#79c0ff"/>
-<circle cx="601.20" cy="180.12" r="2.15" fill="#79c0ff"/>
-<circle cx="624.67" cy="181.58" r="2.15" fill="#79c0ff"/>
-<circle cx="648.13" cy="178.36" r="2.15" fill="#79c0ff"/>
-<circle cx="671.60" cy="179.53" r="2.15" fill="#79c0ff"/>
-<circle cx="695.07" cy="176.90" r="2.15" fill="#79c0ff"/>
-<circle cx="718.53" cy="177.20" r="2.15" fill="#79c0ff"/>
-<circle cx="742.00" cy="178.66" r="2.15" fill="#79c0ff"/>
-<text x="38.00" y="210" text-anchor="middle" fill="#8b949e" font-size="10">Nov 23</text>
-<text x="202.27" y="210" text-anchor="middle" fill="#8b949e" font-size="10">Nov 30</text>
-<text x="390.00" y="210" text-anchor="middle" fill="#8b949e" font-size="10">Dec 8</text>
-<text x="577.73" y="210" text-anchor="middle" fill="#8b949e" font-size="10">Dec 16</text>
-<text x="742.00" y="210" text-anchor="middle" fill="#8b949e" font-size="10">Dec 23</text>
+<path d="M 38.00 120.26 L 61.47 131.64 L 84.93 111.79 L 108.40 103.90 L 131.87 155.30 L 155.33 125.80 L 178.80 140.40 L 202.27 175.44 L 225.73 130.48 L 249.20 170.19 L 272.67 177.78 L 296.13 173.11 L 319.60 159.97 L 343.07 164.64 L 366.53 145.37 L 390.00 161.72 L 413.47 165.52 L 436.93 179.82 L 460.40 174.86 L 483.87 162.89 L 507.33 180.41 L 530.80 166.39 L 554.27 180.41 L 577.73 180.12 L 601.20 181.58 L 624.67 178.36 L 648.13 179.53 L 671.60 176.90 L 695.07 177.20 L 718.53 178.36 L 742.00 187.42 L 742.00 188.00 L 38.00 188.00 Z" fill="url(#area)"/>
+<path d="M 38.00 120.26 L 61.47 131.64 L 84.93 111.79 L 108.40 103.90 L 131.87 155.30 L 155.33 125.80 L 178.80 140.40 L 202.27 175.44 L 225.73 130.48 L 249.20 170.19 L 272.67 177.78 L 296.13 173.11 L 319.60 159.97 L 343.07 164.64 L 366.53 145.37 L 390.00 161.72 L 413.47 165.52 L 436.93 179.82 L 460.40 174.86 L 483.87 162.89 L 507.33 180.41 L 530.80 166.39 L 554.27 180.41 L 577.73 180.12 L 601.20 181.58 L 624.67 178.36 L 648.13 179.53 L 671.60 176.90 L 695.07 177.20 L 718.53 178.36 L 742.00 187.42" fill="none" stroke="#58a6ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="38.00" cy="120.26" r="2.15" fill="#79c0ff"/>
+<circle cx="61.47" cy="131.64" r="2.15" fill="#79c0ff"/>
+<circle cx="84.93" cy="111.79" r="2.15" fill="#79c0ff"/>
+<circle cx="108.40" cy="103.90" r="2.15" fill="#79c0ff"/>
+<circle cx="131.87" cy="155.30" r="2.15" fill="#79c0ff"/>
+<circle cx="155.33" cy="125.80" r="2.15" fill="#79c0ff"/>
+<circle cx="178.80" cy="140.40" r="2.15" fill="#79c0ff"/>
+<circle cx="202.27" cy="175.44" r="2.15" fill="#79c0ff"/>
+<circle cx="225.73" cy="130.48" r="2.15" fill="#79c0ff"/>
+<circle cx="249.20" cy="170.19" r="2.15" fill="#79c0ff"/>
+<circle cx="272.67" cy="177.78" r="2.15" fill="#79c0ff"/>
+<circle cx="296.13" cy="173.11" r="2.15" fill="#79c0ff"/>
+<circle cx="319.60" cy="159.97" r="2.15" fill="#79c0ff"/>
+<circle cx="343.07" cy="164.64" r="2.15" fill="#79c0ff"/>
+<circle cx="366.53" cy="145.37" r="2.15" fill="#79c0ff"/>
+<circle cx="390.00" cy="161.72" r="2.15" fill="#79c0ff"/>
+<circle cx="413.47" cy="165.52" r="2.15" fill="#79c0ff"/>
+<circle cx="436.93" cy="179.82" r="2.15" fill="#79c0ff"/>
+<circle cx="460.40" cy="174.86" r="2.15" fill="#79c0ff"/>
+<circle cx="483.87" cy="162.89" r="2.15" fill="#79c0ff"/>
+<circle cx="507.33" cy="180.41" r="2.15" fill="#79c0ff"/>
+<circle cx="530.80" cy="166.39" r="2.15" fill="#79c0ff"/>
+<circle cx="554.27" cy="180.41" r="2.15" fill="#79c0ff"/>
+<circle cx="577.73" cy="180.12" r="2.15" fill="#79c0ff"/>
+<circle cx="601.20" cy="181.58" r="2.15" fill="#79c0ff"/>
+<circle cx="624.67" cy="178.36" r="2.15" fill="#79c0ff"/>
+<circle cx="648.13" cy="179.53" r="2.15" fill="#79c0ff"/>
+<circle cx="671.60" cy="176.90" r="2.15" fill="#79c0ff"/>
+<circle cx="695.07" cy="177.20" r="2.15" fill="#79c0ff"/>
+<circle cx="718.53" cy="178.36" r="2.15" fill="#79c0ff"/>
+<circle cx="742.00" cy="187.42" r="2.15" fill="#79c0ff"/>
+<text x="38.00" y="210" text-anchor="middle" fill="#8b949e" font-size="10">Nov 24</text>
+<text x="202.27" y="210" text-anchor="middle" fill="#8b949e" font-size="10">Dec 1</text>
+<text x="390.00" y="210" text-anchor="middle" fill="#8b949e" font-size="10">Dec 9</text>
+<text x="577.73" y="210" text-anchor="middle" fill="#8b949e" font-size="10">Dec 17</text>
+<text x="742.00" y="210" text-anchor="middle" fill="#8b949e" font-size="10">Dec 24</text>
 </g>
 </svg>
