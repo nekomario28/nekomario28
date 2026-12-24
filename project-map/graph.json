@@ -1,6 +1,6 @@
 {
   "owner": "nekomario28",
-  "generatedAt": "2026-12-23T19:42:17.402Z",
+  "generatedAt": "2026-12-24T07:51:21.167Z",
   "repositoryCount": 33,
   "groupCount": 8,
   "nodes": [
@@ -2602,12 +2602,12 @@
       "description": "llama.cpp fork with additional SOTA quants and improved performance",
       "language": "C++",
       "topics": [],
-      "stars": 3644,
-      "forks": 590,
+      "stars": 3646,
+      "forks": 591,
       "fork": false,
       "archived": false,
       "createdAt": "2024-06-27T06:01:47Z",
-      "updatedAt": "2026-12-23T10:31:12Z",
+      "updatedAt": "2026-12-24T05:45:11Z",
       "contribution": {
         "commits": 10,
         "pullRequests": 10,
@@ -2815,12 +2815,12 @@
         "cuda",
         "rust"
       ],
-      "stars": 15302,
+      "stars": 15303,
       "forks": 992,
       "fork": false,
       "archived": false,
       "createdAt": "2020-01-05T18:26:03Z",
-      "updatedAt": "2026-12-23T18:53:09Z",
+      "updatedAt": "2026-12-24T07:40:27Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 10,
@@ -2861,12 +2861,12 @@
         "styleguide",
         "ruff"
       ],
-      "stars": 52087,
-      "forks": 2849,
+      "stars": 52088,
+      "forks": 2855,
       "fork": false,
       "archived": false,
       "createdAt": "2022-08-09T17:17:44Z",
-      "updatedAt": "2026-12-23T19:27:58Z",
+      "updatedAt": "2026-12-24T07:40:44Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 3,
@@ -2905,12 +2905,12 @@
         "step",
         "wasm"
       ],
-      "stars": 22727,
-      "forks": 3323,
+      "stars": 22798,
+      "forks": 3335,
       "fork": false,
       "archived": false,
       "createdAt": "2026-10-07T18:57:48Z",
-      "updatedAt": "2026-12-23T19:38:34Z",
+      "updatedAt": "2026-12-24T07:50:30Z",
       "contribution": {
         "commits": 0,
         "pullRequests": 7,
@@ -2990,12 +2990,12 @@
       "description": "Beautiful, Modern & Opinionated Linux",
       "language": "Shell",
       "topics": [],
-      "stars": 48948,
-      "forks": 6795,
+      "stars": 48972,
+      "forks": 6806,
       "fork": false,
       "archived": false,
       "createdAt": "2025-06-01T07:26:22Z",
-      "updatedAt": "2026-12-23T19:19:22Z",
+      "updatedAt": "2026-12-24T07:41:23Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 19,
@@ -3061,7 +3061,7 @@
       "language": "Shell",
       "topics": [],
       "stars": 312,
-      "forks": 232,
+      "forks": 233,
       "fork": false,
       "archived": false,
       "createdAt": "2025-07-27T13:21:00Z",
@@ -3387,7 +3387,7 @@
   "classificationVersion": 1,
   "taxonomy": {
     "schemaVersion": 1,
-    "corpusFingerprint": "fd6d4e344382e3016fca99d740b73843921775e7463f467024e3dffe449521f3",
+    "corpusFingerprint": "bf0e816c4058928a4eb4fc4e328d4ab9217e64454cf67b79a56b761c325bed99",
     "repositories": [
       {
         "repoId": 1286897302,
@@ -3442,7 +3442,7 @@
       {
         "repoId": 1337983299,
         "name": "interactive-project-map",
-        "contentHash": "9acda1dbcaa5f57a891bb522d0036bd7be3f12d976ed66976c36d47577408543"
+        "contentHash": "3574f123827b36ca21c318261b2851901c36fe92b988a8a78867b6aa59f19dc7"
       },
       {
         "repoId": 1340711269,
@@ -3542,7 +3542,7 @@
       {
         "repoId": 1433983984,
         "name": "melba",
-        "contentHash": "9f57cd54dd27a16ab9948c3e6715a656f1074291176dd50b421f7585201e906b"
+        "contentHash": "8844afe305b28e4fbbfeb3a69d83985580c97a54cccf481168dfead4e552a04d"
       },
       {
         "repoId": 1468228899,
@@ -3789,8 +3789,8 @@
   "contributedRepositoryCount": 12,
   "externalContributions": {
     "window": {
-      "from": "2025-12-23T19:42:07.451Z",
-      "to": "2026-12-23T19:42:07.451Z"
+      "from": "2025-12-24T07:51:11.617Z",
+      "to": "2026-12-24T07:51:11.617Z"
     },
     "cap": 12,
     "candidateRepositories": 27,
