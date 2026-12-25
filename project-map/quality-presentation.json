@@ -4,11 +4,11 @@
   "status": "experimental-non-default",
   "source": {
     "graphOwner": "nekomario28",
-    "graphGeneratedAt": "2026-12-24T19:39:43.274Z",
+    "graphGeneratedAt": "2026-12-25T08:04:28.861Z",
     "assessment": {
       "contractId": "ipm-repository-assessment-artifact-v1",
       "owner": "nekomario28",
-      "generatedAt": "2026-12-24T19:39:43.274Z",
+      "generatedAt": "2026-12-25T08:04:28.861Z",
       "generatorRevision": "24460c1d28c5f90634b7aa0eb2156127971c0927",
       "assessmentPolicyId": "ipm-repository-assessment-v1"
     }
@@ -2723,6 +2723,58 @@
       }
     },
     {
+      "graphNodeId": "repository:isaacsim-webrtc-streaming-client-bin",
+      "repositoryKey": "nekomario28/isaacsim-webrtc-streaming-client-bin",
+      "label": "isaacsim-webrtc-streaming-client-bin",
+      "graphRelation": null,
+      "context": {
+        "category": {
+          "state": "observed",
+          "id": "robotics-automation"
+        },
+        "artifacts": {
+          "state": "observed",
+          "values": [
+            "application"
+          ]
+        },
+        "lifecycle": "unknown",
+        "relation": {
+          "ownership": "owned",
+          "collaboration": "unknown",
+          "lineage": "original"
+        }
+      },
+      "qualitySectionState": "not-collected",
+      "qualityAttributionScope": null,
+      "overlayState": "unavailable",
+      "unavailableReason": "not-collected",
+      "overlay": null,
+      "views": {
+        "detail": {
+          "mode": "unavailable",
+          "token": "quality-unavailable",
+          "reason": "not-collected",
+          "compositeQualityScore": null,
+          "dimensionIdentityPreserved": false
+        },
+        "compact": {
+          "mode": "unavailable",
+          "token": "quality-unavailable",
+          "reason": "not-collected",
+          "compositeQualityScore": null,
+          "dimensionIdentityPreserved": false
+        }
+      },
+      "visualPolicy": {
+        "repositoryCore": "inherit-structure-renderer",
+        "placementEffect": "none",
+        "nodeSizeEffect": "none",
+        "labelPriorityEffect": "none",
+        "impactHaloEffect": "none"
+      }
+    },
+    {
       "graphNodeId": "repository:ros_actor",
       "repositoryKey": "nekomario28/ros_actor",
       "label": "ros_actor",
@@ -5320,11 +5372,11 @@
     }
   ],
   "diagnostics": {
-    "graphRepositories": 45,
-    "assessmentRepositories": 45,
-    "joinedRepositories": 45,
+    "graphRepositories": 46,
+    "assessmentRepositories": 46,
+    "joinedRepositories": 46,
     "available": 9,
-    "unavailable": 36,
+    "unavailable": 37,
     "missingAssessmentGraphNodeIds": [],
     "orphanAssessmentGraphNodeIds": [],
     "strictJoin": true
