@@ -1,7 +1,7 @@
 {
   "owner": "nekomario28",
-  "generatedAt": "2026-12-27T07:45:38.722Z",
-  "repositoryCount": 34,
+  "generatedAt": "2026-12-27T18:35:21.475Z",
+  "repositoryCount": 35,
   "groupCount": 8,
   "nodes": [
     {
@@ -10,8 +10,8 @@
       "type": "owner",
       "url": "https://github.com/nekomario28",
       "profileStats": {
-        "ownedStars": 21,
-        "originalRepositories": 15,
+        "ownedStars": 20,
+        "originalRepositories": 16,
         "followers": 15,
         "contributedRepositories": 12,
         "mergedPullRequests": 38,
@@ -24,7 +24,7 @@
       "id": "group:applications-services",
       "label": "Applications & Services",
       "type": "group",
-      "repositoryCount": 10
+      "repositoryCount": 11
     },
     {
       "id": "repository:melba",
@@ -49,12 +49,12 @@
         "rust",
         "tui"
       ],
-      "stars": 10,
+      "stars": 9,
       "forks": 1,
       "fork": false,
       "archived": false,
       "createdAt": "2026-10-26T06:21:09Z",
-      "updatedAt": "2026-12-20T17:33:09Z",
+      "updatedAt": "2026-12-27T08:58:57Z",
       "groupId": "applications-services",
       "groupLabel": "Applications & Services",
       "classification": {
@@ -169,6 +169,75 @@
           "platform:desktop",
           "platform:cli",
           "platform:server"
+        ],
+        "confidence": 0.925,
+        "method": "deterministic",
+        "evidence": [
+          {
+            "categoryId": "applications-services",
+            "source": "description",
+            "value": "P1 exact taxonomy category applications-services",
+            "weight": 0.925
+          }
+        ]
+      }
+    },
+    {
+      "id": "repository:osu-area-fit",
+      "label": "osu-area-fit",
+      "type": "repository",
+      "url": "https://github.com/nekomario28/osu-area-fit",
+      "description": "Inverse-problem osu! tablet area, rotation & offset optimizer from .osr + .osu replays",
+      "language": "Python",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "createdAt": "2026-12-27T16:29:50Z",
+      "updatedAt": "2026-12-27T16:29:59Z",
+      "groupId": "applications-services",
+      "groupLabel": "Applications & Services",
+      "classification": {
+        "categoryId": "web-apps",
+        "categoryLabel": "Web / Apps",
+        "secondaryTags": [],
+        "confidence": 0.9,
+        "method": "deterministic",
+        "evidence": [
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "app",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "next",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "web",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "web-app",
+            "weight": 0.7
+          }
+        ]
+      },
+      "taxonomyAssignment": {
+        "categoryId": "applications-services",
+        "categoryLabel": "Applications & Services",
+        "secondaryTags": [
+          "artifact:library",
+          "platform:web",
+          "platform:cli"
         ],
         "confidence": 0.925,
         "method": "deterministic",
@@ -2658,12 +2727,12 @@
       "description": "llama.cpp fork with additional SOTA quants and improved performance",
       "language": "C++",
       "topics": [],
-      "stars": 3659,
-      "forks": 598,
+      "stars": 3661,
+      "forks": 599,
       "fork": false,
       "archived": false,
       "createdAt": "2024-06-27T06:01:47Z",
-      "updatedAt": "2026-12-27T02:41:28Z",
+      "updatedAt": "2026-12-27T17:22:28Z",
       "contribution": {
         "commits": 10,
         "pullRequests": 10,
@@ -2876,7 +2945,7 @@
       "fork": false,
       "archived": false,
       "createdAt": "2020-01-05T18:26:03Z",
-      "updatedAt": "2026-12-27T07:27:26Z",
+      "updatedAt": "2026-12-27T15:37:56Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 10,
@@ -2917,12 +2986,12 @@
         "styleguide",
         "ruff"
       ],
-      "stars": 52228,
-      "forks": 2875,
+      "stars": 52249,
+      "forks": 2877,
       "fork": false,
       "archived": false,
       "createdAt": "2022-08-09T17:17:44Z",
-      "updatedAt": "2026-12-27T07:42:07Z",
+      "updatedAt": "2026-12-27T18:26:42Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 3,
@@ -2961,12 +3030,12 @@
         "step",
         "wasm"
       ],
-      "stars": 23137,
-      "forks": 3400,
+      "stars": 23183,
+      "forks": 3418,
       "fork": false,
       "archived": false,
       "createdAt": "2026-10-07T18:57:48Z",
-      "updatedAt": "2026-12-27T07:20:28Z",
+      "updatedAt": "2026-12-27T18:34:10Z",
       "contribution": {
         "commits": 0,
         "pullRequests": 7,
@@ -3046,12 +3115,12 @@
       "description": "Beautiful, Modern & Opinionated Linux",
       "language": "Shell",
       "topics": [],
-      "stars": 49094,
-      "forks": 6847,
+      "stars": 49104,
+      "forks": 6849,
       "fork": false,
       "archived": false,
       "createdAt": "2025-06-01T07:26:22Z",
-      "updatedAt": "2026-12-27T06:47:57Z",
+      "updatedAt": "2026-12-27T18:27:13Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 19,
@@ -3082,12 +3151,12 @@
       "topics": [
         "ipsec"
       ],
-      "stars": 1022,
+      "stars": 1023,
       "forks": 278,
       "fork": false,
       "archived": false,
       "createdAt": "2013-02-20T15:09:06Z",
-      "updatedAt": "2026-12-25T02:50:43Z",
+      "updatedAt": "2026-12-27T18:20:44Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 1,
@@ -3187,6 +3256,11 @@
     {
       "source": "group:applications-services",
       "target": "repository:cline-desktop-linux",
+      "type": "membership"
+    },
+    {
+      "source": "group:applications-services",
+      "target": "repository:osu-area-fit",
       "type": "membership"
     },
     {
@@ -3448,7 +3522,7 @@
   "classificationVersion": 1,
   "taxonomy": {
     "schemaVersion": 1,
-    "corpusFingerprint": "84d6cb62e5cbaad533e626ea3ed5c6f601cd088381e0732a97becd99a6f9c03c",
+    "corpusFingerprint": "684246251a45c11f1ec08f11e4351bf28906fce3402c4ebfdfd0b51a6c1e623c",
     "repositories": [
       {
         "repoId": 1286897302,
@@ -3619,6 +3693,11 @@
         "repoId": 1510860300,
         "name": "isaacsim-webrtc-streaming-client-bin",
         "contentHash": "8935b70b86c89cb9dd8e526531f162e48059b69e4ee095e5424fb8ac62b1b81f"
+      },
+      {
+        "repoId": 1513992008,
+        "name": "osu-area-fit",
+        "contentHash": "130d5d32ffa7363f27a60ba4192ee0ac0ccd1b209377d213e56769056175b59a"
       }
     ],
     "categories": [
@@ -3855,8 +3934,8 @@
   "contributedRepositoryCount": 12,
   "externalContributions": {
     "window": {
-      "from": "2025-12-27T07:45:29.312Z",
-      "to": "2026-12-27T07:45:29.312Z"
+      "from": "2025-12-27T18:35:10.870Z",
+      "to": "2026-12-27T18:35:10.870Z"
     },
     "cap": 12,
     "candidateRepositories": 27,
