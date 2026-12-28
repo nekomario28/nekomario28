@@ -1,6 +1,6 @@
 {
   "owner": "nekomario28",
-  "generatedAt": "2026-12-28T08:50:32.099Z",
+  "generatedAt": "2026-12-28T23:30:43.224Z",
   "repositoryCount": 35,
   "groupCount": 8,
   "nodes": [
@@ -10,9 +10,9 @@
       "type": "owner",
       "url": "https://github.com/nekomario28",
       "profileStats": {
-        "ownedStars": 21,
+        "ownedStars": 22,
         "originalRepositories": 16,
-        "followers": 15,
+        "followers": 16,
         "contributedRepositories": 12,
         "mergedPullRequests": 38,
         "commits": 53,
@@ -811,12 +811,12 @@
         "vulkan",
         "wgpu"
       ],
-      "stars": 5,
+      "stars": 6,
       "forks": 0,
       "fork": false,
       "archived": false,
       "createdAt": "2026-11-23T03:13:51Z",
-      "updatedAt": "2026-12-03T06:37:12Z",
+      "updatedAt": "2026-12-28T22:41:24Z",
       "groupId": "game-modding",
       "groupLabel": "Game Modding",
       "classification": {
@@ -1541,7 +1541,7 @@
       "label": "isaac-radeon-bridge",
       "type": "repository",
       "url": "https://github.com/nekomario28/isaac-radeon-bridge",
-      "description": "Run NVIDIA Isaac Sim 6.0.1 (Vulkan Path Tracing, PhysX 5 GPU via ZLUDA, Newton, ROS 2) & Isaac Lab v3.0.0 natively on AMD Radeon Linux.",
+      "description": "Run NVIDIA Isaac Sim 6.2.0 (Vulkan Path Tracing, PhysX 5 GPU via ZLUDA, Newton, ROS 2) & Isaac Lab v3.1.0 natively on AMD Radeon Linux.",
       "language": "Python",
       "topics": [
         "amd",
@@ -1565,7 +1565,7 @@
       "fork": false,
       "archived": false,
       "createdAt": "2026-12-08T00:52:35Z",
-      "updatedAt": "2026-12-21T17:19:26Z",
+      "updatedAt": "2026-12-28T08:52:39Z",
       "groupId": "robotics-automation",
       "groupLabel": "Robotics & Automation",
       "classification": {
@@ -1575,7 +1575,7 @@
           "robotics",
           "ros2"
         ],
-        "confidence": 0.933,
+        "confidence": 0.919,
         "method": "deterministic",
         "evidence": [
           {
@@ -1618,6 +1618,12 @@
             "categoryId": "ai-ml",
             "source": "readme",
             "value": "vision",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "ai-ml",
+            "source": "readme",
+            "value": "vla",
             "weight": 0.7
           },
           {
@@ -1714,12 +1720,6 @@
             "categoryId": "robotics",
             "source": "readme",
             "value": "ros2",
-            "weight": 0.7
-          },
-          {
-            "categoryId": "web-apps",
-            "source": "readme",
-            "value": "app",
             "weight": 0.7
           }
         ]
@@ -2727,12 +2727,12 @@
       "description": "llama.cpp fork with additional SOTA quants and improved performance",
       "language": "C++",
       "topics": [],
-      "stars": 3665,
-      "forks": 600,
+      "stars": 3666,
+      "forks": 605,
       "fork": false,
       "archived": false,
       "createdAt": "2024-06-27T06:01:47Z",
-      "updatedAt": "2026-12-28T08:13:32Z",
+      "updatedAt": "2026-12-28T17:59:55Z",
       "contribution": {
         "commits": 10,
         "pullRequests": 10,
@@ -2940,12 +2940,12 @@
         "cuda",
         "rust"
       ],
-      "stars": 15308,
+      "stars": 15310,
       "forks": 992,
       "fork": false,
       "archived": false,
       "createdAt": "2020-01-05T18:26:03Z",
-      "updatedAt": "2026-12-28T07:44:40Z",
+      "updatedAt": "2026-12-28T22:42:03Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 11,
@@ -2986,12 +2986,12 @@
         "styleguide",
         "ruff"
       ],
-      "stars": 52268,
-      "forks": 2880,
+      "stars": 52279,
+      "forks": 2882,
       "fork": false,
       "archived": false,
       "createdAt": "2022-08-09T17:17:44Z",
-      "updatedAt": "2026-12-28T08:43:00Z",
+      "updatedAt": "2026-12-28T23:18:03Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 3,
@@ -3030,12 +3030,12 @@
         "step",
         "wasm"
       ],
-      "stars": 23248,
-      "forks": 3433,
+      "stars": 23312,
+      "forks": 3449,
       "fork": false,
       "archived": false,
       "createdAt": "2026-10-07T18:57:48Z",
-      "updatedAt": "2026-12-28T08:46:45Z",
+      "updatedAt": "2026-12-28T22:58:36Z",
       "contribution": {
         "commits": 0,
         "pullRequests": 7,
@@ -3115,12 +3115,12 @@
       "description": "Beautiful, Modern & Opinionated Linux",
       "language": "Shell",
       "topics": [],
-      "stars": 49129,
-      "forks": 6858,
+      "stars": 49168,
+      "forks": 6867,
       "fork": false,
       "archived": false,
       "createdAt": "2025-06-01T07:26:22Z",
-      "updatedAt": "2026-12-28T07:39:46Z",
+      "updatedAt": "2026-12-28T22:54:21Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 19,
@@ -3185,12 +3185,12 @@
       "description": "Omarchy installer aka Gunner",
       "language": "Shell",
       "topics": [],
-      "stars": 312,
-      "forks": 236,
+      "stars": 313,
+      "forks": 237,
       "fork": false,
       "archived": false,
       "createdAt": "2025-07-27T13:21:00Z",
-      "updatedAt": "2026-12-27T19:55:40Z",
+      "updatedAt": "2026-12-28T21:53:59Z",
       "contribution": {
         "commits": 1,
         "pullRequests": 4,
@@ -3522,7 +3522,7 @@
   "classificationVersion": 1,
   "taxonomy": {
     "schemaVersion": 1,
-    "corpusFingerprint": "06b5d9c731b5c28dafa8d7ca301f9390994af21b49ff2e86fbd664ed52f72f44",
+    "corpusFingerprint": "a4e218bd564aa584d10384e3585222162ea1a2cc089f4ad076295e2478cd10ae",
     "repositories": [
       {
         "repoId": 1286897302,
@@ -3687,7 +3687,7 @@
       {
         "repoId": 1487781496,
         "name": "isaac-radeon-bridge",
-        "contentHash": "08a97d958b9bb5cba58c817b09cb786c23ee6e761625efe27ca840bb5ecc4a59"
+        "contentHash": "08b7d27ef49f16291541be3add87d7ce06698eee9054c055589029f6305da334"
       },
       {
         "repoId": 1510860300,
@@ -3934,8 +3934,8 @@
   "contributedRepositoryCount": 12,
   "externalContributions": {
     "window": {
-      "from": "2025-12-28T08:50:20.343Z",
-      "to": "2026-12-28T08:50:20.343Z"
+      "from": "2025-12-28T23:30:33.418Z",
+      "to": "2026-12-28T23:30:33.418Z"
     },
     "cap": 12,
     "candidateRepositories": 27,
