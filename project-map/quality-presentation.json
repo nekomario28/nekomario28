@@ -4,11 +4,11 @@
   "status": "experimental-non-default",
   "source": {
     "graphOwner": "nekomario28",
-    "graphGeneratedAt": "2026-12-28T23:30:43.224Z",
+    "graphGeneratedAt": "2026-12-29T08:49:32.583Z",
     "assessment": {
       "contractId": "ipm-repository-assessment-artifact-v1",
       "owner": "nekomario28",
-      "generatedAt": "2026-12-28T23:30:43.224Z",
+      "generatedAt": "2026-12-29T08:49:32.583Z",
       "generatorRevision": "24460c1d28c5f90634b7aa0eb2156127971c0927",
       "assessmentPolicyId": "ipm-repository-assessment-v1"
     }
@@ -3139,6 +3139,58 @@
       }
     },
     {
+      "graphNodeId": "repository:lerobot",
+      "repositoryKey": "nekomario28/lerobot",
+      "label": "lerobot",
+      "graphRelation": null,
+      "context": {
+        "category": {
+          "state": "observed",
+          "id": "ai-ml"
+        },
+        "artifacts": {
+          "state": "observed",
+          "values": [
+            "library"
+          ]
+        },
+        "lifecycle": "unknown",
+        "relation": {
+          "ownership": "owned",
+          "collaboration": "unknown",
+          "lineage": "fork"
+        }
+      },
+      "qualitySectionState": "not-collected",
+      "qualityAttributionScope": null,
+      "overlayState": "unavailable",
+      "unavailableReason": "not-collected",
+      "overlay": null,
+      "views": {
+        "detail": {
+          "mode": "unavailable",
+          "token": "quality-unavailable",
+          "reason": "not-collected",
+          "compositeQualityScore": null,
+          "dimensionIdentityPreserved": false
+        },
+        "compact": {
+          "mode": "unavailable",
+          "token": "quality-unavailable",
+          "reason": "not-collected",
+          "compositeQualityScore": null,
+          "dimensionIdentityPreserved": false
+        }
+      },
+      "visualPolicy": {
+        "repositoryCore": "inherit-structure-renderer",
+        "placementEffect": "none",
+        "nodeSizeEffect": "none",
+        "labelPriorityEffect": "none",
+        "impactHaloEffect": "none"
+      }
+    },
+    {
       "graphNodeId": "repository:FreeToken",
       "repositoryKey": "nekomario28/freetoken",
       "label": "FreeToken",
@@ -5424,11 +5476,11 @@
     }
   ],
   "diagnostics": {
-    "graphRepositories": 47,
-    "assessmentRepositories": 47,
-    "joinedRepositories": 47,
+    "graphRepositories": 48,
+    "assessmentRepositories": 48,
+    "joinedRepositories": 48,
     "available": 9,
-    "unavailable": 38,
+    "unavailable": 39,
     "missingAssessmentGraphNodeIds": [],
     "orphanAssessmentGraphNodeIds": [],
     "strictJoin": true
