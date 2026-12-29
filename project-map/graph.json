@@ -1,7 +1,7 @@
 {
   "owner": "nekomario28",
-  "generatedAt": "2026-12-28T23:30:43.224Z",
-  "repositoryCount": 35,
+  "generatedAt": "2026-12-29T08:49:32.583Z",
+  "repositoryCount": 36,
   "groupCount": 8,
   "nodes": [
     {
@@ -1565,7 +1565,7 @@
       "fork": false,
       "archived": false,
       "createdAt": "2026-12-08T00:52:35Z",
-      "updatedAt": "2026-12-28T08:52:39Z",
+      "updatedAt": "2026-12-29T04:02:30Z",
       "groupId": "robotics-automation",
       "groupLabel": "Robotics & Automation",
       "classification": {
@@ -2218,7 +2218,7 @@
       "id": "group:ai-ml",
       "label": "AI & Machine Learning",
       "type": "group",
-      "repositoryCount": 2
+      "repositoryCount": 3
     },
     {
       "id": "repository:gxkit",
@@ -2284,6 +2284,201 @@
             "source": "description",
             "value": "P1 exact taxonomy category ai-ml",
             "weight": 0.9
+          }
+        ]
+      }
+    },
+    {
+      "id": "repository:lerobot",
+      "label": "lerobot",
+      "type": "repository",
+      "url": "https://github.com/nekomario28/lerobot",
+      "description": "🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning",
+      "language": null,
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "fork": true,
+      "archived": false,
+      "createdAt": "2026-12-29T05:47:12Z",
+      "updatedAt": "2026-12-29T05:47:12Z",
+      "groupId": "ai-ml",
+      "groupLabel": "AI & Machine Learning",
+      "classification": {
+        "categoryId": "ai-ml",
+        "categoryLabel": "AI / Machine Learning",
+        "secondaryTags": [
+          "torch",
+          "transformers",
+          "opencv",
+          "diffusers"
+        ],
+        "confidence": 0.863,
+        "method": "deterministic",
+        "evidence": [
+          {
+            "categoryId": "ai-ml",
+            "source": "dependency",
+            "value": "diffusers",
+            "weight": 0.9
+          },
+          {
+            "categoryId": "ai-ml",
+            "source": "dependency",
+            "value": "opencv",
+            "weight": 0.9
+          },
+          {
+            "categoryId": "ai-ml",
+            "source": "dependency",
+            "value": "torch",
+            "weight": 0.9
+          },
+          {
+            "categoryId": "ai-ml",
+            "source": "dependency",
+            "value": "transformers",
+            "weight": 0.9
+          },
+          {
+            "categoryId": "hardware",
+            "source": "dependency",
+            "value": "pyserial",
+            "weight": 0.9
+          },
+          {
+            "categoryId": "web-apps",
+            "source": "dependency",
+            "value": "express",
+            "weight": 0.9
+          },
+          {
+            "categoryId": "web-apps",
+            "source": "dependency",
+            "value": "fastapi",
+            "weight": 0.9
+          },
+          {
+            "categoryId": "ai-ml",
+            "source": "description",
+            "value": "ai",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "ai-ml",
+            "source": "readme",
+            "value": "ai",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "ai-ml",
+            "source": "readme",
+            "value": "pytorch",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "ai-ml",
+            "source": "readme",
+            "value": "vision",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "ai-ml",
+            "source": "readme",
+            "value": "vla",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "coursework",
+            "source": "description",
+            "value": "learning",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "coursework",
+            "source": "readme",
+            "value": "course",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "coursework",
+            "source": "readme",
+            "value": "learning",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "coursework",
+            "source": "readme",
+            "value": "tutorial",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "hardware",
+            "source": "readme",
+            "value": "hardware",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "robotics",
+            "source": "description",
+            "value": "robotics",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "robotics",
+            "source": "readme",
+            "value": "robot",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "robotics",
+            "source": "readme",
+            "value": "robotics",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "robotics",
+            "source": "readme",
+            "value": "ros",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "robotics",
+            "source": "readme",
+            "value": "ros-2",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "api",
+            "weight": 0.7
+          },
+          {
+            "categoryId": "web-apps",
+            "source": "readme",
+            "value": "next",
+            "weight": 0.7
+          }
+        ]
+      },
+      "taxonomyAssignment": {
+        "categoryId": "ai-ml",
+        "categoryLabel": "AI & Machine Learning",
+        "secondaryTags": [
+          "artifact:library",
+          "platform:web",
+          "platform:cli",
+          "platform:server"
+        ],
+        "confidence": 0.963,
+        "method": "deterministic",
+        "evidence": [
+          {
+            "categoryId": "ai-ml",
+            "source": "description",
+            "value": "P1 exact taxonomy category ai-ml",
+            "weight": 0.963
           }
         ]
       }
@@ -2727,12 +2922,12 @@
       "description": "llama.cpp fork with additional SOTA quants and improved performance",
       "language": "C++",
       "topics": [],
-      "stars": 3666,
+      "stars": 3667,
       "forks": 605,
       "fork": false,
       "archived": false,
       "createdAt": "2024-06-27T06:01:47Z",
-      "updatedAt": "2026-12-28T17:59:55Z",
+      "updatedAt": "2026-12-29T05:23:32Z",
       "contribution": {
         "commits": 10,
         "pullRequests": 10,
@@ -2940,12 +3135,12 @@
         "cuda",
         "rust"
       ],
-      "stars": 15310,
+      "stars": 15312,
       "forks": 992,
       "fork": false,
       "archived": false,
       "createdAt": "2020-01-05T18:26:03Z",
-      "updatedAt": "2026-12-28T22:42:03Z",
+      "updatedAt": "2026-12-29T08:09:25Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 11,
@@ -2986,12 +3181,12 @@
         "styleguide",
         "ruff"
       ],
-      "stars": 52279,
+      "stars": 52293,
       "forks": 2882,
       "fork": false,
       "archived": false,
       "createdAt": "2022-08-09T17:17:44Z",
-      "updatedAt": "2026-12-28T23:18:03Z",
+      "updatedAt": "2026-12-29T08:43:54Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 3,
@@ -3030,12 +3225,12 @@
         "step",
         "wasm"
       ],
-      "stars": 23312,
-      "forks": 3449,
+      "stars": 23403,
+      "forks": 3461,
       "fork": false,
       "archived": false,
       "createdAt": "2026-10-07T18:57:48Z",
-      "updatedAt": "2026-12-28T22:58:36Z",
+      "updatedAt": "2026-12-29T08:48:57Z",
       "contribution": {
         "commits": 0,
         "pullRequests": 7,
@@ -3115,12 +3310,12 @@
       "description": "Beautiful, Modern & Opinionated Linux",
       "language": "Shell",
       "topics": [],
-      "stars": 49168,
-      "forks": 6867,
+      "stars": 49184,
+      "forks": 6873,
       "fork": false,
       "archived": false,
       "createdAt": "2025-06-01T07:26:22Z",
-      "updatedAt": "2026-12-28T22:54:21Z",
+      "updatedAt": "2026-12-29T08:05:17Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 19,
@@ -3151,12 +3346,12 @@
       "topics": [
         "ipsec"
       ],
-      "stars": 1023,
-      "forks": 278,
+      "stars": 1024,
+      "forks": 280,
       "fork": false,
       "archived": false,
       "createdAt": "2013-02-20T15:09:06Z",
-      "updatedAt": "2026-12-27T18:20:44Z",
+      "updatedAt": "2026-12-29T05:49:31Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 1,
@@ -3186,7 +3381,7 @@
       "language": "Shell",
       "topics": [],
       "stars": 313,
-      "forks": 237,
+      "forks": 240,
       "fork": false,
       "archived": false,
       "createdAt": "2025-07-27T13:21:00Z",
@@ -3405,6 +3600,11 @@
     },
     {
       "source": "group:ai-ml",
+      "target": "repository:lerobot",
+      "type": "membership"
+    },
+    {
+      "source": "group:ai-ml",
       "target": "repository:FreeToken",
       "type": "membership"
     },
@@ -3522,7 +3722,7 @@
   "classificationVersion": 1,
   "taxonomy": {
     "schemaVersion": 1,
-    "corpusFingerprint": "a4e218bd564aa584d10384e3585222162ea1a2cc089f4ad076295e2478cd10ae",
+    "corpusFingerprint": "d4f4b727dc4925f5a21c3d8f4b7730178fa8f42472cec519c21afa6cdf00e22b",
     "repositories": [
       {
         "repoId": 1286897302,
@@ -3577,7 +3777,7 @@
       {
         "repoId": 1337983299,
         "name": "interactive-project-map",
-        "contentHash": "b9656242f44d6f2653bc4e6c31514787d3fdb1a1f64a9060b6457d5a234c58b0"
+        "contentHash": "0f101c7f17889db1ea853aee88e989b895dfad462a650d323d9f2b576ffa0a9c"
       },
       {
         "repoId": 1340711269,
@@ -3687,7 +3887,7 @@
       {
         "repoId": 1487781496,
         "name": "isaac-radeon-bridge",
-        "contentHash": "08b7d27ef49f16291541be3add87d7ce06698eee9054c055589029f6305da334"
+        "contentHash": "e841d62d6fb8c7f12f70e98929855fbf205cdc42e9d711ac8f11be58705fe35a"
       },
       {
         "repoId": 1510860300,
@@ -3698,6 +3898,11 @@
         "repoId": 1513992008,
         "name": "osu-area-fit",
         "contentHash": "130d5d32ffa7363f27a60ba4192ee0ac0ccd1b209377d213e56769056175b59a"
+      },
+      {
+        "repoId": 1516146208,
+        "name": "lerobot",
+        "contentHash": "0b51c98102081fe6d15811885038bb2fda2c5bda7f849d404a1ef1c4221f21bc"
       }
     ],
     "categories": [
@@ -3934,13 +4139,13 @@
   "contributedRepositoryCount": 12,
   "externalContributions": {
     "window": {
-      "from": "2025-12-28T23:30:33.418Z",
-      "to": "2026-12-28T23:30:33.418Z"
+      "from": "2025-12-29T08:49:22.911Z",
+      "to": "2026-12-29T08:49:22.911Z"
     },
     "cap": 12,
-    "candidateRepositories": 27,
+    "candidateRepositories": 28,
     "includedRepositories": 12,
-    "omittedRepositories": 15,
+    "omittedRepositories": 16,
     "truncatedRepositories": 0
   }
 }
