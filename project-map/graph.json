@@ -1,6 +1,6 @@
 {
   "owner": "nekomario28",
-  "generatedAt": "2026-12-31T20:41:06.532Z",
+  "generatedAt": "2027-01-01T08:54:02.263Z",
   "repositoryCount": 37,
   "groupCount": 8,
   "nodes": [
@@ -3016,12 +3016,12 @@
       "description": "llama.cpp fork with additional SOTA quants and improved performance",
       "language": "C++",
       "topics": [],
-      "stars": 3684,
+      "stars": 3687,
       "forks": 608,
       "fork": false,
       "archived": false,
       "createdAt": "2024-06-27T06:01:47Z",
-      "updatedAt": "2026-12-31T15:42:07Z",
+      "updatedAt": "2027-01-01T01:25:46Z",
       "contribution": {
         "commits": 10,
         "pullRequests": 10,
@@ -3275,12 +3275,12 @@
         "styleguide",
         "ruff"
       ],
-      "stars": 52362,
-      "forks": 2889,
+      "stars": 52397,
+      "forks": 2891,
       "fork": false,
       "archived": false,
       "createdAt": "2022-08-09T17:17:44Z",
-      "updatedAt": "2026-12-31T20:39:52Z",
+      "updatedAt": "2027-01-01T08:49:28Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 3,
@@ -3319,12 +3319,12 @@
         "step",
         "wasm"
       ],
-      "stars": 23833,
-      "forks": 3542,
+      "stars": 23869,
+      "forks": 3546,
       "fork": false,
       "archived": false,
       "createdAt": "2026-10-07T18:57:48Z",
-      "updatedAt": "2026-12-31T20:34:43Z",
+      "updatedAt": "2027-01-01T08:45:43Z",
       "contribution": {
         "commits": 0,
         "pullRequests": 7,
@@ -3404,12 +3404,12 @@
       "description": "Beautiful, Modern & Opinionated Linux",
       "language": "Shell",
       "topics": [],
-      "stars": 49270,
-      "forks": 6909,
+      "stars": 49289,
+      "forks": 6920,
       "fork": false,
       "archived": false,
       "createdAt": "2025-06-01T07:26:22Z",
-      "updatedAt": "2026-12-31T20:21:19Z",
+      "updatedAt": "2027-01-01T07:24:46Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 19,
@@ -3474,12 +3474,12 @@
       "description": "Omarchy installer aka Gunner",
       "language": "Shell",
       "topics": [],
-      "stars": 313,
+      "stars": 314,
       "forks": 240,
       "fork": false,
       "archived": false,
       "createdAt": "2025-07-27T13:21:00Z",
-      "updatedAt": "2026-12-30T22:13:57Z",
+      "updatedAt": "2026-12-31T20:50:19Z",
       "contribution": {
         "commits": 1,
         "pullRequests": 4,
@@ -3821,7 +3821,7 @@
   "classificationVersion": 1,
   "taxonomy": {
     "schemaVersion": 1,
-    "corpusFingerprint": "53f2c9f803788eced59459da2d0c514c7fb528092bb4014ca425d854d948b9b8",
+    "corpusFingerprint": "a78e5b9421e3665139f4b46fe9445037a8733bd6b895b9cee35fe01b4fdf0e2e",
     "repositories": [
       {
         "repoId": 1286897302,
@@ -3876,7 +3876,7 @@
       {
         "repoId": 1337983299,
         "name": "interactive-project-map",
-        "contentHash": "89593aa8c83df892f4912e0d8a5024eb728d7654f3713b6b167f85d419d4fe32"
+        "contentHash": "ccee1ca7342ec38998bfeecf60fff260fa63ea643c3c68cf74bf32bd71ec790b"
       },
       {
         "repoId": 1340711269,
@@ -4243,8 +4243,8 @@
   "contributedRepositoryCount": 12,
   "externalContributions": {
     "window": {
-      "from": "2025-12-31T20:40:56.981Z",
-      "to": "2026-12-31T20:40:56.981Z"
+      "from": "2026-01-01T08:53:52.382Z",
+      "to": "2027-01-01T08:53:52.382Z"
     },
     "cap": 12,
     "candidateRepositories": 28,
