@@ -1,6 +1,6 @@
 {
   "owner": "nekomario28",
-  "generatedAt": "2027-01-01T21:00:03.782Z",
+  "generatedAt": "2027-01-02T08:28:51.143Z",
   "repositoryCount": 37,
   "groupCount": 8,
   "nodes": [
@@ -2671,7 +2671,7 @@
       "id": "group:hardware-embedded",
       "label": "Hardware & Embedded",
       "type": "group",
-      "repositoryCount": 2
+      "repositoryCount": 3
     },
     {
       "id": "repository:mobile-webcam-bridge",
@@ -2717,6 +2717,58 @@
           "artifact:application",
           "topic:device-integration",
           "platform:desktop",
+          "platform:mobile",
+          "platform:cli",
+          "platform:embedded"
+        ],
+        "confidence": 0.9,
+        "method": "deterministic",
+        "evidence": [
+          {
+            "categoryId": "hardware-embedded",
+            "source": "description",
+            "value": "P1 exact taxonomy category hardware-embedded",
+            "weight": 0.9
+          }
+        ]
+      }
+    },
+    {
+      "id": "repository:melba-wrapper-bootstrap",
+      "label": "melba-wrapper-bootstrap",
+      "type": "repository",
+      "url": "https://github.com/nekomario28/melba-wrapper-bootstrap",
+      "description": "Source-only bootstrap for the user-supplied ALAC decrypt service used by Melba",
+      "language": "Shell",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "createdAt": "2026-10-26T05:20:33Z",
+      "updatedAt": "2026-10-26T14:16:14Z",
+      "groupId": "hardware-embedded",
+      "groupLabel": "Hardware & Embedded",
+      "classification": {
+        "categoryId": "hardware",
+        "categoryLabel": "Hardware / Embedded",
+        "secondaryTags": [],
+        "confidence": 0.564,
+        "method": "deterministic",
+        "evidence": [
+          {
+            "categoryId": "hardware",
+            "source": "readme",
+            "value": "hardware",
+            "weight": 0.7
+          }
+        ]
+      },
+      "taxonomyAssignment": {
+        "categoryId": "hardware-embedded",
+        "categoryLabel": "Hardware & Embedded",
+        "secondaryTags": [
+          "artifact:service",
           "platform:mobile",
           "platform:cli",
           "platform:embedded"
@@ -2833,62 +2885,6 @@
       }
     },
     {
-      "id": "group:uncategorized",
-      "label": "Uncategorized",
-      "type": "group",
-      "repositoryCount": 2
-    },
-    {
-      "id": "repository:melba-wrapper-bootstrap",
-      "label": "melba-wrapper-bootstrap",
-      "type": "repository",
-      "url": "https://github.com/nekomario28/melba-wrapper-bootstrap",
-      "description": "Source-only bootstrap for the user-supplied ALAC decrypt service used by Melba",
-      "language": "Shell",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "createdAt": "2026-10-26T05:20:33Z",
-      "updatedAt": "2026-10-26T14:16:14Z",
-      "groupId": "uncategorized",
-      "groupLabel": "Uncategorized",
-      "classification": {
-        "categoryId": "uncategorized",
-        "categoryLabel": "Uncategorized",
-        "secondaryTags": [],
-        "confidence": 0,
-        "method": "deterministic",
-        "evidence": []
-      }
-    },
-    {
-      "id": "repository:io-budget",
-      "label": "io-budget",
-      "type": "repository",
-      "url": "https://github.com/nekomario28/io-budget",
-      "description": "One wall-clock budget for socket I/O, enforced below buffering layers, plus partial-frame retention that never loses a frame boundary",
-      "language": "Rust",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "createdAt": "2026-10-15T07:02:06Z",
-      "updatedAt": "2026-10-18T12:50:55Z",
-      "groupId": "uncategorized",
-      "groupLabel": "Uncategorized",
-      "classification": {
-        "categoryId": "uncategorized",
-        "categoryLabel": "Uncategorized",
-        "secondaryTags": [],
-        "confidence": 0,
-        "method": "deterministic",
-        "evidence": []
-      }
-    },
-    {
       "id": "group:game-development",
       "label": "Game Development",
       "type": "group",
@@ -2937,6 +2933,37 @@
             "weight": 0.9
           }
         ]
+      }
+    },
+    {
+      "id": "group:uncategorized",
+      "label": "Uncategorized",
+      "type": "group",
+      "repositoryCount": 1
+    },
+    {
+      "id": "repository:io-budget",
+      "label": "io-budget",
+      "type": "repository",
+      "url": "https://github.com/nekomario28/io-budget",
+      "description": "One wall-clock budget for socket I/O, enforced below buffering layers, plus partial-frame retention that never loses a frame boundary",
+      "language": "Rust",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "createdAt": "2026-10-15T07:02:06Z",
+      "updatedAt": "2026-10-18T12:50:55Z",
+      "groupId": "uncategorized",
+      "groupLabel": "Uncategorized",
+      "classification": {
+        "categoryId": "uncategorized",
+        "categoryLabel": "Uncategorized",
+        "secondaryTags": [],
+        "confidence": 0,
+        "method": "deterministic",
+        "evidence": []
       }
     },
     {
@@ -3016,12 +3043,12 @@
       "description": "llama.cpp fork with additional SOTA quants and improved performance",
       "language": "C++",
       "topics": [],
-      "stars": 3689,
+      "stars": 3693,
       "forks": 608,
       "fork": false,
       "archived": false,
       "createdAt": "2024-06-27T06:01:47Z",
-      "updatedAt": "2027-01-01T16:13:57Z",
+      "updatedAt": "2027-01-02T06:57:00Z",
       "contribution": {
         "commits": 10,
         "pullRequests": 10,
@@ -3229,12 +3256,12 @@
         "cuda",
         "rust"
       ],
-      "stars": 15318,
+      "stars": 15320,
       "forks": 992,
       "fork": false,
       "archived": false,
       "createdAt": "2020-01-05T18:26:03Z",
-      "updatedAt": "2027-01-01T18:23:01Z",
+      "updatedAt": "2027-01-02T05:00:58Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 11,
@@ -3275,12 +3302,12 @@
         "styleguide",
         "ruff"
       ],
-      "stars": 52414,
-      "forks": 2897,
+      "stars": 52425,
+      "forks": 2902,
       "fork": false,
       "archived": false,
       "createdAt": "2022-08-09T17:17:44Z",
-      "updatedAt": "2027-01-01T20:23:30Z",
+      "updatedAt": "2027-01-02T04:48:14Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 3,
@@ -3319,12 +3346,12 @@
         "step",
         "wasm"
       ],
-      "stars": 23915,
-      "forks": 3553,
+      "stars": 23969,
+      "forks": 3560,
       "fork": false,
       "archived": false,
       "createdAt": "2026-10-07T18:57:48Z",
-      "updatedAt": "2027-01-01T20:59:41Z",
+      "updatedAt": "2027-01-02T08:09:37Z",
       "contribution": {
         "commits": 0,
         "pullRequests": 7,
@@ -3404,12 +3431,12 @@
       "description": "Beautiful, Modern & Opinionated Linux",
       "language": "Shell",
       "topics": [],
-      "stars": 49314,
-      "forks": 6929,
+      "stars": 49328,
+      "forks": 6936,
       "fork": false,
       "archived": false,
       "createdAt": "2025-06-01T07:26:22Z",
-      "updatedAt": "2027-01-01T20:44:21Z",
+      "updatedAt": "2027-01-02T08:07:58Z",
       "contribution": {
         "commits": 2,
         "pullRequests": 19,
@@ -3475,7 +3502,7 @@
       "language": "Shell",
       "topics": [],
       "stars": 314,
-      "forks": 241,
+      "forks": 242,
       "fork": false,
       "archived": false,
       "createdAt": "2025-07-27T13:21:00Z",
@@ -3719,22 +3746,12 @@
     },
     {
       "source": "group:hardware-embedded",
-      "target": "repository:turing-smart-screen-python-owl",
-      "type": "membership"
-    },
-    {
-      "source": "user:nekomario28",
-      "target": "group:uncategorized",
-      "type": "ownership"
-    },
-    {
-      "source": "group:uncategorized",
       "target": "repository:melba-wrapper-bootstrap",
       "type": "membership"
     },
     {
-      "source": "group:uncategorized",
-      "target": "repository:io-budget",
+      "source": "group:hardware-embedded",
+      "target": "repository:turing-smart-screen-python-owl",
       "type": "membership"
     },
     {
@@ -3745,6 +3762,16 @@
     {
       "source": "group:game-development",
       "target": "repository:ProjExD_Group10",
+      "type": "membership"
+    },
+    {
+      "source": "user:nekomario28",
+      "target": "group:uncategorized",
+      "type": "ownership"
+    },
+    {
+      "source": "group:uncategorized",
+      "target": "repository:io-budget",
       "type": "membership"
     },
     {
@@ -3821,7 +3848,7 @@
   "classificationVersion": 1,
   "taxonomy": {
     "schemaVersion": 1,
-    "corpusFingerprint": "ac2123304b612d6107a72a83659416bbf564ceede3c97b4ead1579354871f45d",
+    "corpusFingerprint": "adf13e4e44363c86994bef229bb9c47a1dae0aa3cda6b2ddae963b0302ab85a3",
     "repositories": [
       {
         "repoId": 1286897302,
@@ -3971,7 +3998,7 @@
       {
         "repoId": 1433937159,
         "name": "melba-wrapper-bootstrap",
-        "contentHash": "0a3f37ae27edebaeb865378e5f9b071dcd5a70bb573d0e1b103d697fc61e3782"
+        "contentHash": "36685b8b7b2cdbfd0192c4442b91fdfa540c6a442a5bce5150f160e53f5ca42e"
       },
       {
         "repoId": 1433983984,
@@ -4243,8 +4270,8 @@
   "contributedRepositoryCount": 12,
   "externalContributions": {
     "window": {
-      "from": "2026-01-01T20:59:52.213Z",
-      "to": "2027-01-01T20:59:52.213Z"
+      "from": "2026-01-02T08:28:41.679Z",
+      "to": "2027-01-02T08:28:41.679Z"
     },
     "cap": 12,
     "candidateRepositories": 28,
