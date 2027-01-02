@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "contractId": "ipm-repository-assessment-artifact-v1",
   "owner": "nekomario28",
-  "generatedAt": "2027-01-01T21:00:03.782Z",
+  "generatedAt": "2027-01-02T08:28:51.143Z",
   "generatorRevision": "24460c1d28c5f90634b7aa0eb2156127971c0927",
   "taxonomyId": "ipm-standard-v1",
   "assessmentPolicyId": "ipm-repository-assessment-v1",
@@ -37,7 +37,7 @@
       },
       "acquisition": {
         "level": "L0",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "not-collected",
@@ -155,7 +155,7 @@
       },
       "acquisition": {
         "level": "L0",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "not-collected",
@@ -273,7 +273,7 @@
       },
       "acquisition": {
         "level": "L0",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "not-collected",
@@ -405,7 +405,7 @@
       },
       "acquisition": {
         "level": "L0",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "not-collected",
@@ -523,7 +523,7 @@
       },
       "acquisition": {
         "level": "L0",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "not-collected",
@@ -641,7 +641,7 @@
       },
       "acquisition": {
         "level": "L0",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "not-collected",
@@ -773,7 +773,7 @@
       },
       "acquisition": {
         "level": "L0",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "not-collected",
@@ -905,7 +905,7 @@
       },
       "acquisition": {
         "level": "L0",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "not-collected",
@@ -1037,7 +1037,7 @@
       },
       "acquisition": {
         "level": "L0",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "not-collected",
@@ -1169,7 +1169,7 @@
       },
       "acquisition": {
         "level": "L0",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "not-collected",
@@ -1301,7 +1301,7 @@
       },
       "acquisition": {
         "level": "L0",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "not-collected",
@@ -1433,7 +1433,7 @@
       },
       "acquisition": {
         "level": "L0",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "not-collected",
@@ -1565,7 +1565,7 @@
       },
       "acquisition": {
         "level": "L0",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "not-collected",
@@ -1683,7 +1683,7 @@
       },
       "acquisition": {
         "level": "L1",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "partial",
@@ -2252,7 +2252,7 @@
       },
       "acquisition": {
         "level": "L1",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "partial",
@@ -2553,7 +2553,7 @@
       },
       "acquisition": {
         "level": "L1",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "partial",
@@ -3110,7 +3110,7 @@
       },
       "acquisition": {
         "level": "L1",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "partial",
@@ -3443,7 +3443,7 @@
       },
       "acquisition": {
         "level": "L0",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "not-collected",
@@ -3575,7 +3575,7 @@
       },
       "acquisition": {
         "level": "L0",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "not-collected",
@@ -3707,7 +3707,7 @@
       },
       "acquisition": {
         "level": "L1",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "partial",
@@ -4288,7 +4288,7 @@
       },
       "acquisition": {
         "level": "L0",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "not-collected",
@@ -4420,7 +4420,7 @@
       },
       "acquisition": {
         "level": "L0",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "not-collected",
@@ -4538,7 +4538,7 @@
       },
       "acquisition": {
         "level": "L0",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "not-collected",
@@ -4656,7 +4656,7 @@
       },
       "acquisition": {
         "level": "L0",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "not-collected",
@@ -4788,7 +4788,7 @@
       },
       "acquisition": {
         "level": "L0",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "not-collected",
@@ -4920,7 +4920,7 @@
       },
       "acquisition": {
         "level": "L0",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "not-collected",
@@ -5038,7 +5038,7 @@
       },
       "acquisition": {
         "level": "L0",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "not-collected",
@@ -5170,7 +5170,7 @@
       },
       "acquisition": {
         "level": "L1",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "partial",
@@ -5541,7 +5541,7 @@
       },
       "acquisition": {
         "level": "L0",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "not-collected",
@@ -5659,7 +5659,7 @@
       },
       "acquisition": {
         "level": "L0",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "not-collected",
@@ -5791,7 +5791,7 @@
       },
       "acquisition": {
         "level": "L1",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "partial",
@@ -6303,7 +6303,7 @@
       },
       "acquisition": {
         "level": "L0",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "not-collected",
@@ -6323,6 +6323,124 @@
               "state": "observed",
               "raw": 1,
               "transformed": 0.6931471805599453,
+              "source": "stars",
+              "directQualityEffect": false
+            },
+            "reuseDerivativeInterest": {
+              "state": "observed",
+              "raw": 0,
+              "transformed": 0,
+              "source": "forks",
+              "interpretation": "reuse-derivative-interest",
+              "independentAdopterCount": null,
+              "directQualityEffect": false
+            },
+            "adoption": {
+              "dependents": {
+                "state": "unknown",
+                "raw": null,
+                "transformed": null
+              },
+              "downloads": {
+                "state": "unknown",
+                "raw": null,
+                "transformed": null
+              }
+            },
+            "researchDomainUptake": {
+              "citations": {
+                "state": "unknown",
+                "raw": null,
+                "transformed": null
+              }
+            },
+            "collaborationContext": {
+              "contributors": {
+                "state": "unknown",
+                "raw": null,
+                "transformed": null
+              },
+              "personalContributionInferred": false
+            }
+          },
+          "upstreamContext": null,
+          "attribution": {
+            "profile": "unresolved",
+            "requiresPersonalContributionGate": true,
+            "upstreamMetricsAreContextOnly": false,
+            "collaborationState": "unknown",
+            "lineageState": "original"
+          },
+          "compositeImpact": null,
+          "portfolioProminenceEffect": null
+        }
+      },
+      "scale": {
+        "state": "not-collected",
+        "value": null
+      },
+      "lifecycle": {
+        "state": "not-collected",
+        "value": null
+      },
+      "personalContribution": {
+        "state": "not-collected",
+        "value": null
+      },
+      "prominence": {
+        "state": "not-collected",
+        "value": null
+      },
+      "productionScore": null
+    },
+    {
+      "identity": {
+        "repositoryKey": "nekomario28/melba-wrapper-bootstrap",
+        "graphNodeId": "repository:melba-wrapper-bootstrap",
+        "owner": "nekomario28",
+        "name": "melba-wrapper-bootstrap",
+        "githubRepositoryId": null
+      },
+      "context": {
+        "category": {
+          "state": "observed",
+          "id": "hardware-embedded"
+        },
+        "artifacts": {
+          "state": "observed",
+          "values": [
+            "service"
+          ]
+        },
+        "lifecycle": "unknown",
+        "relation": {
+          "ownership": "owned",
+          "collaboration": "unknown",
+          "lineage": "original"
+        }
+      },
+      "acquisition": {
+        "level": "L0",
+        "observedAt": "2027-01-02T08:28:51.143Z"
+      },
+      "quality": {
+        "state": "not-collected",
+        "value": null
+      },
+      "impact": {
+        "state": "partial",
+        "value": {
+          "schemaVersion": 1,
+          "relation": {
+            "ownership": "owned",
+            "collaboration": "unknown",
+            "lineage": "original"
+          },
+          "projectSide": {
+            "recognition": {
+              "state": "observed",
+              "raw": 0,
+              "transformed": 0,
               "source": "stars",
               "directQualityEffect": false
             },
@@ -6421,7 +6539,7 @@
       },
       "acquisition": {
         "level": "L1",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "partial",
@@ -6926,238 +7044,6 @@
     },
     {
       "identity": {
-        "repositoryKey": "nekomario28/melba-wrapper-bootstrap",
-        "graphNodeId": "repository:melba-wrapper-bootstrap",
-        "owner": "nekomario28",
-        "name": "melba-wrapper-bootstrap",
-        "githubRepositoryId": null
-      },
-      "context": {
-        "category": {
-          "state": "unknown",
-          "id": null
-        },
-        "artifacts": {
-          "state": "unknown",
-          "values": []
-        },
-        "lifecycle": "unknown",
-        "relation": {
-          "ownership": "owned",
-          "collaboration": "unknown",
-          "lineage": "original"
-        }
-      },
-      "acquisition": {
-        "level": "L0",
-        "observedAt": "2027-01-01T21:00:03.782Z"
-      },
-      "quality": {
-        "state": "not-collected",
-        "value": null
-      },
-      "impact": {
-        "state": "partial",
-        "value": {
-          "schemaVersion": 1,
-          "relation": {
-            "ownership": "owned",
-            "collaboration": "unknown",
-            "lineage": "original"
-          },
-          "projectSide": {
-            "recognition": {
-              "state": "observed",
-              "raw": 0,
-              "transformed": 0,
-              "source": "stars",
-              "directQualityEffect": false
-            },
-            "reuseDerivativeInterest": {
-              "state": "observed",
-              "raw": 0,
-              "transformed": 0,
-              "source": "forks",
-              "interpretation": "reuse-derivative-interest",
-              "independentAdopterCount": null,
-              "directQualityEffect": false
-            },
-            "adoption": {
-              "dependents": {
-                "state": "unknown",
-                "raw": null,
-                "transformed": null
-              },
-              "downloads": {
-                "state": "unknown",
-                "raw": null,
-                "transformed": null
-              }
-            },
-            "researchDomainUptake": {
-              "citations": {
-                "state": "unknown",
-                "raw": null,
-                "transformed": null
-              }
-            },
-            "collaborationContext": {
-              "contributors": {
-                "state": "unknown",
-                "raw": null,
-                "transformed": null
-              },
-              "personalContributionInferred": false
-            }
-          },
-          "upstreamContext": null,
-          "attribution": {
-            "profile": "unresolved",
-            "requiresPersonalContributionGate": true,
-            "upstreamMetricsAreContextOnly": false,
-            "collaborationState": "unknown",
-            "lineageState": "original"
-          },
-          "compositeImpact": null,
-          "portfolioProminenceEffect": null
-        }
-      },
-      "scale": {
-        "state": "not-collected",
-        "value": null
-      },
-      "lifecycle": {
-        "state": "not-collected",
-        "value": null
-      },
-      "personalContribution": {
-        "state": "not-collected",
-        "value": null
-      },
-      "prominence": {
-        "state": "not-collected",
-        "value": null
-      },
-      "productionScore": null
-    },
-    {
-      "identity": {
-        "repositoryKey": "nekomario28/io-budget",
-        "graphNodeId": "repository:io-budget",
-        "owner": "nekomario28",
-        "name": "io-budget",
-        "githubRepositoryId": null
-      },
-      "context": {
-        "category": {
-          "state": "unknown",
-          "id": null
-        },
-        "artifacts": {
-          "state": "unknown",
-          "values": []
-        },
-        "lifecycle": "unknown",
-        "relation": {
-          "ownership": "owned",
-          "collaboration": "unknown",
-          "lineage": "original"
-        }
-      },
-      "acquisition": {
-        "level": "L0",
-        "observedAt": "2027-01-01T21:00:03.782Z"
-      },
-      "quality": {
-        "state": "not-collected",
-        "value": null
-      },
-      "impact": {
-        "state": "partial",
-        "value": {
-          "schemaVersion": 1,
-          "relation": {
-            "ownership": "owned",
-            "collaboration": "unknown",
-            "lineage": "original"
-          },
-          "projectSide": {
-            "recognition": {
-              "state": "observed",
-              "raw": 0,
-              "transformed": 0,
-              "source": "stars",
-              "directQualityEffect": false
-            },
-            "reuseDerivativeInterest": {
-              "state": "observed",
-              "raw": 0,
-              "transformed": 0,
-              "source": "forks",
-              "interpretation": "reuse-derivative-interest",
-              "independentAdopterCount": null,
-              "directQualityEffect": false
-            },
-            "adoption": {
-              "dependents": {
-                "state": "unknown",
-                "raw": null,
-                "transformed": null
-              },
-              "downloads": {
-                "state": "unknown",
-                "raw": null,
-                "transformed": null
-              }
-            },
-            "researchDomainUptake": {
-              "citations": {
-                "state": "unknown",
-                "raw": null,
-                "transformed": null
-              }
-            },
-            "collaborationContext": {
-              "contributors": {
-                "state": "unknown",
-                "raw": null,
-                "transformed": null
-              },
-              "personalContributionInferred": false
-            }
-          },
-          "upstreamContext": null,
-          "attribution": {
-            "profile": "unresolved",
-            "requiresPersonalContributionGate": true,
-            "upstreamMetricsAreContextOnly": false,
-            "collaborationState": "unknown",
-            "lineageState": "original"
-          },
-          "compositeImpact": null,
-          "portfolioProminenceEffect": null
-        }
-      },
-      "scale": {
-        "state": "not-collected",
-        "value": null
-      },
-      "lifecycle": {
-        "state": "not-collected",
-        "value": null
-      },
-      "personalContribution": {
-        "state": "not-collected",
-        "value": null
-      },
-      "prominence": {
-        "state": "not-collected",
-        "value": null
-      },
-      "productionScore": null
-    },
-    {
-      "identity": {
         "repositoryKey": "nekomario28/projexd_group10",
         "graphNodeId": "repository:ProjExD_Group10",
         "owner": "nekomario28",
@@ -7184,7 +7070,7 @@
       },
       "acquisition": {
         "level": "L1",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "partial",
@@ -7432,6 +7318,122 @@
     },
     {
       "identity": {
+        "repositoryKey": "nekomario28/io-budget",
+        "graphNodeId": "repository:io-budget",
+        "owner": "nekomario28",
+        "name": "io-budget",
+        "githubRepositoryId": null
+      },
+      "context": {
+        "category": {
+          "state": "unknown",
+          "id": null
+        },
+        "artifacts": {
+          "state": "unknown",
+          "values": []
+        },
+        "lifecycle": "unknown",
+        "relation": {
+          "ownership": "owned",
+          "collaboration": "unknown",
+          "lineage": "original"
+        }
+      },
+      "acquisition": {
+        "level": "L0",
+        "observedAt": "2027-01-02T08:28:51.143Z"
+      },
+      "quality": {
+        "state": "not-collected",
+        "value": null
+      },
+      "impact": {
+        "state": "partial",
+        "value": {
+          "schemaVersion": 1,
+          "relation": {
+            "ownership": "owned",
+            "collaboration": "unknown",
+            "lineage": "original"
+          },
+          "projectSide": {
+            "recognition": {
+              "state": "observed",
+              "raw": 0,
+              "transformed": 0,
+              "source": "stars",
+              "directQualityEffect": false
+            },
+            "reuseDerivativeInterest": {
+              "state": "observed",
+              "raw": 0,
+              "transformed": 0,
+              "source": "forks",
+              "interpretation": "reuse-derivative-interest",
+              "independentAdopterCount": null,
+              "directQualityEffect": false
+            },
+            "adoption": {
+              "dependents": {
+                "state": "unknown",
+                "raw": null,
+                "transformed": null
+              },
+              "downloads": {
+                "state": "unknown",
+                "raw": null,
+                "transformed": null
+              }
+            },
+            "researchDomainUptake": {
+              "citations": {
+                "state": "unknown",
+                "raw": null,
+                "transformed": null
+              }
+            },
+            "collaborationContext": {
+              "contributors": {
+                "state": "unknown",
+                "raw": null,
+                "transformed": null
+              },
+              "personalContributionInferred": false
+            }
+          },
+          "upstreamContext": null,
+          "attribution": {
+            "profile": "unresolved",
+            "requiresPersonalContributionGate": true,
+            "upstreamMetricsAreContextOnly": false,
+            "collaborationState": "unknown",
+            "lineageState": "original"
+          },
+          "compositeImpact": null,
+          "portfolioProminenceEffect": null
+        }
+      },
+      "scale": {
+        "state": "not-collected",
+        "value": null
+      },
+      "lifecycle": {
+        "state": "not-collected",
+        "value": null
+      },
+      "personalContribution": {
+        "state": "not-collected",
+        "value": null
+      },
+      "prominence": {
+        "state": "not-collected",
+        "value": null
+      },
+      "productionScore": null
+    },
+    {
+      "identity": {
         "repositoryKey": "nekomario28/interactive-project-map",
         "graphNodeId": "repository:interactive-project-map",
         "owner": "nekomario28",
@@ -7458,7 +7460,7 @@
       },
       "acquisition": {
         "level": "L1",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "partial",
@@ -7739,7 +7741,7 @@
       },
       "acquisition": {
         "level": "L0",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "not-collected",
@@ -7757,8 +7759,8 @@
           "projectSide": {
             "recognition": {
               "state": "observed",
-              "raw": 3689,
-              "transformed": 8.213381737034572,
+              "raw": 3693,
+              "transformed": 8.214465160759186,
               "source": "stars",
               "directQualityEffect": false
             },
@@ -7927,7 +7929,7 @@
       },
       "acquisition": {
         "level": "L0",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "not-collected",
@@ -8115,7 +8117,7 @@
       },
       "acquisition": {
         "level": "L0",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "not-collected",
@@ -8303,7 +8305,7 @@
       },
       "acquisition": {
         "level": "L0",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "not-collected",
@@ -8491,7 +8493,7 @@
       },
       "acquisition": {
         "level": "L0",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "not-collected",
@@ -8509,8 +8511,8 @@
           "projectSide": {
             "recognition": {
               "state": "observed",
-              "raw": 15318,
-              "transformed": 9.636849167012697,
+              "raw": 15320,
+              "transformed": 9.636979715315753,
               "source": "stars",
               "directQualityEffect": false
             },
@@ -8679,7 +8681,7 @@
       },
       "acquisition": {
         "level": "L0",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "not-collected",
@@ -8697,15 +8699,15 @@
           "projectSide": {
             "recognition": {
               "state": "observed",
-              "raw": 52414,
-              "transformed": 10.866948088886673,
+              "raw": 52425,
+              "transformed": 10.867157930457058,
               "source": "stars",
               "directQualityEffect": false
             },
             "reuseDerivativeInterest": {
               "state": "observed",
-              "raw": 2897,
-              "transformed": 7.971776122880628,
+              "raw": 2902,
+              "transformed": 7.97349996402463,
               "source": "forks",
               "interpretation": "reuse-derivative-interest",
               "independentAdopterCount": null,
@@ -8867,7 +8869,7 @@
       },
       "acquisition": {
         "level": "L0",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "not-collected",
@@ -8885,15 +8887,15 @@
           "projectSide": {
             "recognition": {
               "state": "observed",
-              "raw": 23915,
-              "transformed": 10.082302970000795,
+              "raw": 23969,
+              "transformed": 10.08455832742843,
               "source": "stars",
               "directQualityEffect": false
             },
             "reuseDerivativeInterest": {
               "state": "observed",
-              "raw": 3553,
-              "transformed": 8.175829008714597,
+              "raw": 3560,
+              "transformed": 8.177796683277778,
               "source": "forks",
               "interpretation": "reuse-derivative-interest",
               "independentAdopterCount": null,
@@ -9054,7 +9056,7 @@
       },
       "acquisition": {
         "level": "L0",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "not-collected",
@@ -9242,7 +9244,7 @@
       },
       "acquisition": {
         "level": "L0",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "not-collected",
@@ -9260,15 +9262,15 @@
           "projectSide": {
             "recognition": {
               "state": "observed",
-              "raw": 49314,
-              "transformed": 10.805983573388094,
+              "raw": 49328,
+              "transformed": 10.806267422382335,
               "source": "stars",
               "directQualityEffect": false
             },
             "reuseDerivativeInterest": {
               "state": "observed",
-              "raw": 6929,
-              "transformed": 8.84361509218395,
+              "raw": 6936,
+              "transformed": 8.844624683385302,
               "source": "forks",
               "interpretation": "reuse-derivative-interest",
               "independentAdopterCount": null,
@@ -9430,7 +9432,7 @@
       },
       "acquisition": {
         "level": "L0",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "not-collected",
@@ -9618,7 +9620,7 @@
       },
       "acquisition": {
         "level": "L0",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "not-collected",
@@ -9643,8 +9645,8 @@
             },
             "reuseDerivativeInterest": {
               "state": "observed",
-              "raw": 241,
-              "transformed": 5.488937726156687,
+              "raw": 242,
+              "transformed": 5.493061443340548,
               "source": "forks",
               "interpretation": "reuse-derivative-interest",
               "independentAdopterCount": null,
@@ -9806,7 +9808,7 @@
       },
       "acquisition": {
         "level": "L0",
-        "observedAt": "2027-01-01T21:00:03.782Z"
+        "observedAt": "2027-01-02T08:28:51.143Z"
       },
       "quality": {
         "state": "not-collected",
